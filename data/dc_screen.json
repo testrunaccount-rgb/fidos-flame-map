@@ -12,6 +12,7 @@
 "lon": -120.64151,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "08477460442"
 ],
@@ -51,6 +52,7 @@
 "lon": -121.78317,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00035491576",
 "00161126131",
@@ -95,6 +97,7 @@
 "lon": -121.88798,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00451413811"
 ],
@@ -129,6 +132,7 @@
 "lon": -121.89165,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "08897151054"
 ],
@@ -165,6 +169,7 @@
 "lon": -121.94742,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12550746951"
 ],
@@ -202,6 +207,7 @@
 "lon": -121.94434,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00224998784",
 "00358455179",
@@ -242,6 +248,7 @@
 "lon": -121.95374,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01460855151"
 ],
@@ -278,6 +285,7 @@
 "lon": -121.94684,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01314010354"
 ],
@@ -314,6 +322,7 @@
 "lon": -121.9588,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00224174031"
 ],
@@ -350,6 +359,7 @@
 "lon": -121.9624,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00040608200",
 "12437277166"
@@ -389,6 +399,7 @@
 "lon": -121.95536,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00888253616",
 "01344376232"
@@ -428,6 +439,7 @@
 "lon": -121.94776,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00209087373",
 "01314012931"
@@ -467,6 +479,7 @@
 "lon": -121.96976,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00038305568",
 "00460159928"
@@ -507,6 +520,7 @@
 "lon": -121.88843,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460076753"
 ],
@@ -546,6 +560,7 @@
 "lon": -121.95411,
 "n_features": 10,
 "n_buildings": 10,
+"fp_kind": "mapped",
 "osm_ids": [
 "00209073635",
 "00209073636",
@@ -599,6 +614,7 @@
 "lon": -121.94853,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00209076412"
 ],
@@ -636,6 +652,7 @@
 "lon": -121.97348,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00038305431",
 "00038305611",
@@ -677,6 +694,7 @@
 "lon": -121.9581,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00209073657"
 ],
@@ -713,6 +731,7 @@
 "lon": -121.95523,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00037947313",
 "00037947314",
@@ -754,6 +773,7 @@
 "lon": -121.97139,
 "n_features": 7,
 "n_buildings": 7,
+"fp_kind": "mapped",
 "osm_ids": [
 "00054173383",
 "00054173753",
@@ -805,6 +825,7 @@
 "lon": -121.94991,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00209105766"
 ],
@@ -840,6 +861,7 @@
 "lon": -121.98603,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00271893323"
 ],
@@ -879,6 +901,7 @@
 "lon": -121.95811,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00209073647"
 ],
@@ -915,6 +938,7 @@
 "lon": -121.98781,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00037877544"
 ],
@@ -954,6 +978,7 @@
 "lon": -121.98854,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00205823968",
 "00205823970",
@@ -999,6 +1024,7 @@
 "lon": -121.96539,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01460847458"
 ],
@@ -1038,6 +1064,7 @@
 "lon": -121.89154,
 "n_features": 5,
 "n_buildings": 3,
+"fp_kind": "mixed",
 "osm_ids": [
 "00460159925",
 "00553223628",
@@ -1082,6 +1109,7 @@
 "lon": -121.96195,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00209117217"
 ],
@@ -1120,6 +1148,7 @@
 "lon": -121.96599,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01065780801"
 ],
@@ -1159,6 +1188,7 @@
 "lon": -121.91624,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00299388896"
 ],
@@ -1198,6 +1228,7 @@
 "lon": -121.97836,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00054121151",
 "00058708529"
@@ -1239,6 +1270,7 @@
 "lon": -121.98098,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00054119665",
 "00054119667"
@@ -1278,6 +1310,7 @@
 "lon": -121.96596,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01351049826"
 ],
@@ -1317,6 +1350,7 @@
 "lon": -122.01456,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00390287635"
 ],
@@ -1355,6 +1389,7 @@
 "lon": -121.94308,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00224139416"
 ],
@@ -1394,6 +1429,7 @@
 "lon": -122.01458,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00099813512"
 ],
@@ -1434,6 +1470,7 @@
 "lon": -121.92031,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00384310269"
 ],
@@ -1471,6 +1508,7 @@
 "lon": -121.92211,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00384310259"
 ],
@@ -1509,6 +1547,7 @@
 "lon": -121.04004,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01296163129"
 ],
@@ -1548,6 +1587,7 @@
 "lon": -122.18074,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00978632013"
 ],
@@ -1583,6 +1623,7 @@
 "lon": -121.93102,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00383728972"
 ],
@@ -1622,6 +1663,7 @@
 "lon": -122.16078,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00132746406"
 ],
@@ -1658,6 +1700,7 @@
 "lon": -121.9038,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00358946546"
 ],
@@ -1697,6 +1740,7 @@
 "lon": -122.39794,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00289620443"
 ],
@@ -1736,6 +1780,7 @@
 "lon": -122.394,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10780794741"
 ],
@@ -1772,6 +1817,7 @@
 "lon": -122.39031,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00192307107",
 "00460085343"
@@ -1812,6 +1858,7 @@
 "lon": -122.25982,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "05146323411"
 ],
@@ -1848,6 +1895,7 @@
 "lon": -122.04374,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10880725408"
 ],
@@ -1886,6 +1934,7 @@
 "lon": -122.06721,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00780063735"
 ],
@@ -1925,6 +1974,7 @@
 "lon": -122.2731,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00464371693"
 ],
@@ -1965,6 +2015,7 @@
 "lon": -121.27744,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00933393863"
 ],
@@ -2004,6 +2055,7 @@
 "lon": -121.48622,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00194049551"
 ],
@@ -2044,6 +2096,7 @@
 "lon": -121.49876,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00190868312"
 ],
@@ -2085,6 +2138,7 @@
 "lon": -121.49061,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00032560290",
 "00032560292"
@@ -2127,6 +2181,7 @@
 "lon": -123.32863,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "02590601520"
 ],
@@ -2164,6 +2219,7 @@
 "lon": -123.05595,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11526819452"
 ],
@@ -2200,6 +2256,7 @@
 "lon": -122.61593,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01365213539"
 ],
@@ -2238,6 +2295,7 @@
 "lon": -123.00186,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00733721782"
 ],
@@ -2274,6 +2332,7 @@
 "lon": -123.03369,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00965755845"
 ],
@@ -2310,6 +2369,7 @@
 "lon": -122.93181,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00325096144"
 ],
@@ -2347,6 +2407,7 @@
 "lon": -122.93739,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00052059176"
 ],
@@ -2384,6 +2445,7 @@
 "lon": -122.93952,
 "n_features": 6,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "00860433344",
 "00899634245",
@@ -2432,6 +2494,7 @@
 "lon": -122.94931,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01114969101"
 ],
@@ -2468,6 +2531,7 @@
 "lon": -122.93347,
 "n_features": 6,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "00729192992",
 "00909742340",
@@ -2516,6 +2580,7 @@
 "lon": -117.15895,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00531709017"
 ],
@@ -2554,6 +2619,7 @@
 "lon": -117.07089,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "02607827436"
 ],
@@ -2589,6 +2655,7 @@
 "lon": -117.12993,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00031800424"
 ],
@@ -2630,6 +2697,7 @@
 "lon": -117.16934,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00031803515"
 ],
@@ -2667,6 +2735,7 @@
 "lon": -117.23885,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00930540164"
 ],
@@ -2703,6 +2772,7 @@
 "lon": -117.8441,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00492699069"
 ],
@@ -2742,6 +2812,7 @@
 "lon": -117.8058,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00441502816"
 ],
@@ -2781,6 +2852,7 @@
 "lon": -117.50302,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11924506303"
 ],
@@ -2820,6 +2892,7 @@
 "lon": -118.38463,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00424945852"
 ],
@@ -2859,6 +2932,7 @@
 "lon": -118.38631,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00424945736"
 ],
@@ -2896,6 +2970,7 @@
 "lon": -118.38644,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00424945845"
 ],
@@ -2935,6 +3010,7 @@
 "lon": -118.25674,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00428021796",
 "00428021816",
@@ -2975,6 +3051,7 @@
 "lon": -118.23564,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00030666790",
 "13042311881"
@@ -3015,6 +3092,7 @@
 "lon": -118.34379,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460212563"
 ],
@@ -3050,6 +3128,7 @@
 "lon": -118.11402,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00472954201"
 ],
@@ -3089,6 +3168,7 @@
 "lon": -119.48331,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01320683840"
 ],
@@ -3123,6 +3203,7 @@
 "lon": -119.47613,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "01116775094",
 "06685432442"
@@ -3160,6 +3241,7 @@
 "lon": -119.48485,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01116775095"
 ],
@@ -3194,6 +3276,7 @@
 "lon": -119.54828,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00464097467",
 "00775412072",
@@ -3231,6 +3314,7 @@
 "lon": -119.5438,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00775412066",
 "00775412067",
@@ -3268,6 +3352,7 @@
 "lon": -119.53658,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01210199365",
 "01210199366",
@@ -3305,6 +3390,7 @@
 "lon": -121.32855,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00752001022"
 ],
@@ -3339,6 +3425,7 @@
 "lon": -120.86588,
 "n_features": 5,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00019993392",
 "00397914434",
@@ -3383,6 +3470,7 @@
 "lon": -120.88638,
 "n_features": 8,
 "n_buildings": 7,
+"fp_kind": "mapped",
 "osm_ids": [
 "00019988712",
 "00321385147",
@@ -3430,6 +3518,7 @@
 "lon": -119.63416,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01280344157",
 "01386017492",
@@ -3472,6 +3561,7 @@
 "lon": -119.65571,
 "n_features": 6,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460070144",
 "00592171280",
@@ -3518,6 +3608,7 @@
 "lon": -119.69135,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00914613836",
 "00914616809",
@@ -3566,6 +3657,7 @@
 "lon": -119.61967,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01386017490",
 "01386017491"
@@ -3605,6 +3697,7 @@
 "lon": -119.63005,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460070145",
 "00460070147",
@@ -3646,6 +3739,7 @@
 "lon": -122.76587,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00480762078"
 ],
@@ -3684,6 +3778,7 @@
 "lon": -121.2013,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00231769626"
 ],
@@ -3723,6 +3818,7 @@
 "lon": -121.2024,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00700431553"
 ],
@@ -3763,6 +3859,7 @@
 "lon": -122.68056,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00369452572",
 "03732415309"
@@ -3802,6 +3899,7 @@
 "lon": -122.8755,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00369728508"
 ],
@@ -3838,6 +3936,7 @@
 "lon": -122.89196,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00328702750"
 ],
@@ -3876,6 +3975,7 @@
 "lon": -122.89745,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00328702378"
 ],
@@ -3914,6 +4014,7 @@
 "lon": -122.89155,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00328703598",
 "00328703599"
@@ -3954,6 +4055,7 @@
 "lon": -122.91221,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01019812125"
 ],
@@ -3991,6 +4093,7 @@
 "lon": -122.91709,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00471691760"
 ],
@@ -4028,6 +4131,7 @@
 "lon": -122.91883,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00734323663",
 "01153935548",
@@ -4068,6 +4172,7 @@
 "lon": -122.91849,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01465196735"
 ],
@@ -4105,6 +4210,7 @@
 "lon": -120.21738,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00814061068",
 "00814061069",
@@ -4146,6 +4252,7 @@
 "lon": -122.62504,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00943987942"
 ],
@@ -4182,6 +4289,7 @@
 "lon": -120.21413,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00813688319",
 "00813688320"
@@ -4221,6 +4329,7 @@
 "lon": -120.20769,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01071772119"
 ],
@@ -4260,6 +4369,7 @@
 "lon": -120.20771,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01173537116"
 ],
@@ -4298,6 +4408,7 @@
 "lon": -120.21382,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01173537117"
 ],
@@ -4336,6 +4447,7 @@
 "lon": -122.27968,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00634635617",
 "00634638463",
@@ -4377,6 +4489,7 @@
 "lon": -122.28967,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00205724881",
 "00205724885",
@@ -4422,6 +4535,7 @@
 "lon": -122.29369,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00337126739",
 "00337126741",
@@ -4462,6 +4576,7 @@
 "lon": -122.33929,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00223928497",
 "00359930465"
@@ -4500,6 +4615,7 @@
 "lon": -122.33646,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00231664575"
 ],
@@ -4537,6 +4653,7 @@
 "lon": -122.34829,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00417682780",
 "00417682781"
@@ -4575,6 +4692,7 @@
 "lon": -122.35669,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00223783259"
 ],
@@ -4612,6 +4730,7 @@
 "lon": -122.31732,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00221201212"
 ],
@@ -4645,6 +4764,7 @@
 "lon": -122.28956,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00589360530"
 ],
@@ -4681,6 +4801,7 @@
 "lon": -122.30169,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00396296733"
 ],
@@ -4716,6 +4837,7 @@
 "lon": -122.28416,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00842544718"
 ],
@@ -4753,6 +4875,7 @@
 "lon": -122.19153,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "13527396782"
 ],
@@ -4791,6 +4914,7 @@
 "lon": -122.48055,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00376627431"
 ],
@@ -4828,6 +4952,7 @@
 "lon": -115.00905,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00844359205",
 "00844359206",
@@ -4869,6 +4994,7 @@
 "lon": -115.14721,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01034475557"
 ],
@@ -4908,6 +5034,7 @@
 "lon": -115.13988,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "13311012216"
 ],
@@ -4946,6 +5073,7 @@
 "lon": -115.21414,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00617194689"
 ],
@@ -4984,6 +5112,7 @@
 "lon": -115.22107,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00585998678",
 "00984796364"
@@ -5024,6 +5153,7 @@
 "lon": -115.21185,
 "n_features": 5,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00172739950",
 "00172739953",
@@ -5070,6 +5200,7 @@
 "lon": -115.22156,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01263819877",
 "01421212901"
@@ -5109,6 +5240,7 @@
 "lon": -115.07719,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00254583328",
 "01017460713",
@@ -5152,6 +5284,7 @@
 "lon": -115.08339,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00254756938"
 ],
@@ -5190,6 +5323,7 @@
 "lon": -115.14314,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01379421123"
 ],
@@ -5229,6 +5363,7 @@
 "lon": -115.06267,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01013396352"
 ],
@@ -5266,6 +5401,7 @@
 "lon": -115.14706,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01235846520"
 ],
@@ -5304,6 +5440,7 @@
 "lon": -115.10126,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00746278786"
 ],
@@ -5342,6 +5479,7 @@
 "lon": -116.26751,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01178649864",
 "01455915217",
@@ -5384,6 +5522,7 @@
 "lon": -119.26861,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01386017495",
 "01386017496"
@@ -5422,6 +5561,7 @@
 "lon": -119.36407,
 "n_features": 6,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "00706776322",
 "01252196822",
@@ -5468,6 +5608,7 @@
 "lon": -119.34099,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01280344153",
 "01374895921",
@@ -5508,6 +5649,7 @@
 "lon": -119.60639,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00697417726",
 "00914616810",
@@ -5551,6 +5693,7 @@
 "lon": -119.32042,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01126159710",
 "01126159711",
@@ -5597,6 +5740,7 @@
 "lon": -119.22933,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196820",
 "01252196821",
@@ -5638,6 +5782,7 @@
 "lon": -119.26771,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00697413741"
 ],
@@ -5679,6 +5824,7 @@
 "lon": -119.2678,
 "n_features": 10,
 "n_buildings": 10,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460070135",
 "00460070136",
@@ -5730,6 +5876,7 @@
 "lon": -119.60512,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196816",
 "01252196817",
@@ -5771,6 +5918,7 @@
 "lon": -117.53715,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00876020641"
 ],
@@ -5809,6 +5957,7 @@
 "lon": -119.81925,
 "n_features": 19,
 "n_buildings": 16,
+"fp_kind": "mapped",
 "osm_ids": [
 "00283051469",
 "00283051470",
@@ -5872,6 +6021,7 @@
 "lon": -119.86598,
 "n_features": 10,
 "n_buildings": 8,
+"fp_kind": "mapped",
 "osm_ids": [
 "00283051487",
 "00337127824",
@@ -5923,6 +6073,7 @@
 "lon": -119.88771,
 "n_features": 10,
 "n_buildings": 9,
+"fp_kind": "mapped",
 "osm_ids": [
 "00410408073",
 "00410408074",
@@ -5973,6 +6124,7 @@
 "lon": -120.15987,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01173822721",
 "01173822722",
@@ -6015,6 +6167,7 @@
 "lon": -120.19173,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460167186",
 "00460167187",
@@ -6060,6 +6213,7 @@
 "lon": -106.72917,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01235255415"
 ],
@@ -6094,6 +6248,7 @@
 "lon": -110.30475,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01042260902"
 ],
@@ -6131,6 +6286,7 @@
 "lon": -110.78742,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00843314844"
 ],
@@ -6168,6 +6324,7 @@
 "lon": -111.88234,
 "n_features": 8,
 "n_buildings": 8,
+"fp_kind": "mapped",
 "osm_ids": [
 "00300959970",
 "00781370600",
@@ -6223,6 +6380,7 @@
 "lon": -111.88652,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00300952513",
 "00300959969"
@@ -6266,6 +6424,7 @@
 "lon": -111.6717,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00152163711",
 "00152163722"
@@ -6307,6 +6466,7 @@
 "lon": -111.84054,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "07737996606"
 ],
@@ -6345,6 +6505,7 @@
 "lon": -111.62949,
 "n_features": 6,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00808979618",
 "00827888890",
@@ -6392,6 +6553,7 @@
 "lon": -111.60432,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00300974499",
 "00567575425",
@@ -6433,6 +6595,7 @@
 "lon": -111.80969,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "07578821329"
 ],
@@ -6472,6 +6635,7 @@
 "lon": -111.61234,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01356594646"
 ],
@@ -6511,6 +6675,7 @@
 "lon": -111.64753,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01015704066"
 ],
@@ -6550,6 +6715,7 @@
 "lon": -111.63524,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "13019681063"
 ],
@@ -6589,6 +6755,7 @@
 "lon": -111.67591,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00518921099",
 "01372772726"
@@ -6630,6 +6797,7 @@
 "lon": -111.84097,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00828228235"
 ],
@@ -6669,6 +6837,7 @@
 "lon": -111.89923,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00220518160"
 ],
@@ -6708,6 +6877,7 @@
 "lon": -111.83931,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00530982335"
 ],
@@ -6747,6 +6917,7 @@
 "lon": -111.7284,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "07821940847"
 ],
@@ -6786,6 +6957,7 @@
 "lon": -111.75278,
 "n_features": 2,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "07557854384",
 "07557868585"
@@ -6828,6 +7000,7 @@
 "lon": -111.95249,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00940821791"
 ],
@@ -6867,6 +7040,7 @@
 "lon": -111.97008,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11666916913"
 ],
@@ -6906,6 +7080,7 @@
 "lon": -111.85899,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00543117031"
 ],
@@ -6944,6 +7119,7 @@
 "lon": -111.97734,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11938614120"
 ],
@@ -6984,6 +7160,7 @@
 "lon": -112.0479,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00290307022"
 ],
@@ -7022,6 +7199,7 @@
 "lon": -111.97115,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11938631189"
 ],
@@ -7061,6 +7239,7 @@
 "lon": -112.00943,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00244490839"
 ],
@@ -7100,6 +7279,7 @@
 "lon": -112.04133,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00131891022"
 ],
@@ -7138,6 +7318,7 @@
 "lon": -112.0343,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00210917861"
 ],
@@ -7177,6 +7358,7 @@
 "lon": -111.71917,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00836947535"
 ],
@@ -7217,6 +7399,7 @@
 "lon": -111.97668,
 "n_features": 2,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00685011021",
 "01357825755"
@@ -7258,6 +7441,7 @@
 "lon": -112.36482,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00795384117",
 "01091128478"
@@ -7300,6 +7484,7 @@
 "lon": -111.99712,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01132632705"
 ],
@@ -7339,6 +7524,7 @@
 "lon": -111.99753,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01315636714"
 ],
@@ -7377,6 +7563,7 @@
 "lon": -112.35999,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00468707940"
 ],
@@ -7418,6 +7605,7 @@
 "lon": -112.37706,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00938592711"
 ],
@@ -7456,6 +7644,7 @@
 "lon": -112.37392,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01283734104"
 ],
@@ -7496,6 +7685,7 @@
 "lon": -112.07062,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00151179323",
 "01052182309"
@@ -7536,6 +7726,7 @@
 "lon": -111.91398,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10798644674"
 ],
@@ -7574,6 +7765,7 @@
 "lon": -111.90188,
 "n_features": 2,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10796113031",
 "10796113033"
@@ -7615,6 +7807,7 @@
 "lon": -111.88435,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10938672218"
 ],
@@ -7655,6 +7848,7 @@
 "lon": -111.8961,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11018926315"
 ],
@@ -7694,6 +7888,7 @@
 "lon": -112.11117,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00155739337"
 ],
@@ -7734,6 +7929,7 @@
 "lon": -112.11171,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11113161710"
 ],
@@ -7773,6 +7969,7 @@
 "lon": -112.09836,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00157362579"
 ],
@@ -7812,6 +8009,7 @@
 "lon": -106.7799,
 "n_features": 6,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00578412815",
 "00626785488",
@@ -7857,6 +8055,7 @@
 "lon": -106.61803,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00169170979"
 ],
@@ -7895,6 +8094,7 @@
 "lon": -106.54268,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00014930068",
 "00706081342"
@@ -7933,6 +8133,7 @@
 "lon": -106.61535,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12387534800"
 ],
@@ -7970,6 +8171,7 @@
 "lon": -106.64899,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "09808044840"
 ],
@@ -8009,6 +8211,7 @@
 "lon": -106.65265,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "09808044830"
 ],
@@ -8047,6 +8250,7 @@
 "lon": -106.65367,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "06625492701"
 ],
@@ -8086,6 +8290,7 @@
 "lon": -106.58935,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "01825907839"
 ],
@@ -8124,6 +8329,7 @@
 "lon": -105.95658,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00318069356"
 ],
@@ -8159,6 +8365,7 @@
 "lon": -113.54475,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00835601088"
 ],
@@ -8199,6 +8406,7 @@
 "lon": -104.78853,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01083841125"
 ],
@@ -8236,6 +8444,7 @@
 "lon": -104.78727,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00400540223"
 ],
@@ -8273,6 +8482,7 @@
 "lon": -104.78638,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00813532303"
 ],
@@ -8310,6 +8520,7 @@
 "lon": -104.87793,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00465530450"
 ],
@@ -8347,6 +8558,7 @@
 "lon": -104.86025,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00453969917",
 "00453969923"
@@ -8385,6 +8597,7 @@
 "lon": -104.97933,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00052958203"
 ],
@@ -8420,6 +8633,7 @@
 "lon": -104.99437,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00089784186",
 "12112236372"
@@ -8459,6 +8673,7 @@
 "lon": -104.98324,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00426586135"
 ],
@@ -8496,6 +8711,7 @@
 "lon": -105.0207,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00845775548"
 ],
@@ -8534,6 +8750,7 @@
 "lon": -109.529,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00611308188"
 ],
@@ -8572,6 +8789,7 @@
 "lon": -112.01772,
 "n_features": 6,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "01024051963",
 "01024051997",
@@ -8616,6 +8834,7 @@
 "lon": -111.72788,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12112382397"
 ],
@@ -8656,6 +8875,7 @@
 "lon": -112.04901,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00240724127",
 "00931732650"
@@ -8697,6 +8917,7 @@
 "lon": -111.98605,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00355926681"
 ],
@@ -8736,6 +8957,7 @@
 "lon": -111.88504,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01056658555"
 ],
@@ -8774,6 +8996,7 @@
 "lon": -111.95484,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00729696933"
 ],
@@ -8813,6 +9036,7 @@
 "lon": -111.92029,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01121188409"
 ],
@@ -8851,6 +9075,7 @@
 "lon": -111.30424,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00903642490"
 ],
@@ -8889,6 +9114,7 @@
 "lon": -105.61048,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01414729942"
 ],
@@ -8923,6 +9149,7 @@
 "lon": -111.78209,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00290101976"
 ],
@@ -8963,6 +9190,7 @@
 "lon": -105.82064,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01417637306"
 ],
@@ -9002,6 +9230,7 @@
 "lon": -113.29267,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00758426349"
 ],
@@ -9039,6 +9268,7 @@
 "lon": -117.09593,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00335468616"
 ],
@@ -9077,6 +9307,7 @@
 "lon": -117.42,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00444683815"
 ],
@@ -9114,6 +9345,7 @@
 "lon": -98.39163,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01460861317"
 ],
@@ -9152,6 +9384,7 @@
 "lon": -98.80367,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00639176155",
 "00639176157",
@@ -9195,6 +9428,7 @@
 "lon": -98.80637,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01010260675"
 ],
@@ -9232,6 +9466,7 @@
 "lon": -98.78781,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01010260674",
 "01344366214",
@@ -9272,6 +9507,7 @@
 "lon": -98.48691,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00102129663"
 ],
@@ -9309,6 +9545,7 @@
 "lon": -98.50652,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00319857331"
 ],
@@ -9346,6 +9583,7 @@
 "lon": -98.64069,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00254742608",
 "00254742609",
@@ -9388,6 +9626,7 @@
 "lon": -98.65314,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01081973944"
 ],
@@ -9425,6 +9664,7 @@
 "lon": -98.63871,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01344369104"
 ],
@@ -9463,6 +9703,7 @@
 "lon": -98.71411,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01432637060",
 "01432637061",
@@ -9499,6 +9740,7 @@
 "lon": -98.68811,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00509611432"
 ],
@@ -9536,6 +9778,7 @@
 "lon": -98.67195,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00509611437",
 "00509611438",
@@ -9578,6 +9821,7 @@
 "lon": -98.68705,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00509611426",
 "00509611429"
@@ -9613,6 +9857,7 @@
 "lon": -98.68955,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00509611423"
 ],
@@ -9649,6 +9894,7 @@
 "lon": -98.68006,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00509611436"
 ],
@@ -9685,6 +9931,7 @@
 "lon": -98.69195,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00364289073",
 "00364289074"
@@ -9723,6 +9970,7 @@
 "lon": -98.69656,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00364289077"
 ],
@@ -9760,6 +10008,7 @@
 "lon": -98.54133,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01310628998"
 ],
@@ -9795,6 +10044,7 @@
 "lon": -98.46265,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01296723872"
 ],
@@ -9832,6 +10082,7 @@
 "lon": -97.7124,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00383888101"
 ],
@@ -9869,6 +10120,7 @@
 "lon": -97.71348,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00383888914",
 "00577628941"
@@ -9908,6 +10160,7 @@
 "lon": -97.70704,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00379204643"
 ],
@@ -9945,6 +10198,7 @@
 "lon": -97.69976,
 "n_features": 4,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00379204766",
 "00455171103",
@@ -9986,6 +10240,7 @@
 "lon": -97.69578,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00379204279"
 ],
@@ -10023,6 +10278,7 @@
 "lon": -97.61896,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01221574918"
 ],
@@ -10062,6 +10318,7 @@
 "lon": -97.71267,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00382785871"
 ],
@@ -10099,6 +10356,7 @@
 "lon": -97.69607,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00379205427"
 ],
@@ -10136,6 +10394,7 @@
 "lon": -97.7221,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00379199519"
 ],
@@ -10173,6 +10432,7 @@
 "lon": -97.7236,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00379195054"
 ],
@@ -10209,6 +10469,7 @@
 "lon": -97.69618,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00384396017"
 ],
@@ -10245,6 +10506,7 @@
 "lon": -97.5916,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00570397131"
 ],
@@ -10282,6 +10544,7 @@
 "lon": -97.08019,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01450418654"
 ],
@@ -10322,6 +10585,7 @@
 "lon": -103.44862,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01455361421"
 ],
@@ -10357,6 +10621,7 @@
 "lon": -97.73123,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01301559332"
 ],
@@ -10396,6 +10661,7 @@
 "lon": -97.06191,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00844386860",
 "00844386861",
@@ -10436,6 +10702,7 @@
 "lon": -96.80217,
 "n_features": 6,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "00850965775",
 "01426525212",
@@ -10477,6 +10744,7 @@
 "lon": -97.07486,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01443620406"
 ],
@@ -10515,6 +10783,7 @@
 "lon": -97.31971,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01227550179"
 ],
@@ -10553,6 +10822,7 @@
 "lon": -96.81948,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00028544618",
 "12112238944"
@@ -10592,6 +10862,7 @@
 "lon": -96.86859,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00465032201"
 ],
@@ -10628,6 +10899,7 @@
 "lon": -96.85735,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00465042594"
 ],
@@ -10666,6 +10938,7 @@
 "lon": -96.87306,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00290703004"
 ],
@@ -10703,6 +10976,7 @@
 "lon": -96.8736,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00465032631"
 ],
@@ -10740,6 +11014,7 @@
 "lon": -96.87375,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00465032487"
 ],
@@ -10777,6 +11052,7 @@
 "lon": -96.88438,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00465032484"
 ],
@@ -10815,6 +11091,7 @@
 "lon": -97.04104,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00025706343"
 ],
@@ -10853,6 +11130,7 @@
 "lon": -96.87891,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00465032380",
 "01461896928"
@@ -10893,6 +11171,7 @@
 "lon": -96.98195,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01177794153"
 ],
@@ -10928,6 +11207,7 @@
 "lon": -96.98279,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00526806006"
 ],
@@ -10965,6 +11245,7 @@
 "lon": -97.15661,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00989325195"
 ],
@@ -11001,6 +11282,7 @@
 "lon": -97.25672,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00500820007",
 "00673145182",
@@ -11044,6 +11326,7 @@
 "lon": -97.2592,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00507673437"
 ],
@@ -11085,6 +11368,7 @@
 "lon": -97.24615,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00815078625"
 ],
@@ -11123,6 +11407,7 @@
 "lon": -97.24529,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00507673418"
 ],
@@ -11160,6 +11445,7 @@
 "lon": -96.81513,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00714120969"
 ],
@@ -11200,6 +11486,7 @@
 "lon": -98.52473,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00747985149"
 ],
@@ -11235,6 +11522,7 @@
 "lon": -97.64975,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "06401035673"
 ],
@@ -11272,6 +11560,7 @@
 "lon": -99.30019,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00581234765"
 ],
@@ -11310,6 +11599,7 @@
 "lon": -104.52197,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00476609221"
 ],
@@ -11346,6 +11636,7 @@
 "lon": -104.83359,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00778989332"
 ],
@@ -11381,6 +11672,7 @@
 "lon": -104.83755,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00377545385"
 ],
@@ -11419,6 +11711,7 @@
 "lon": -104.83243,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00200989527"
 ],
@@ -11457,6 +11750,7 @@
 "lon": -104.84699,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00292506449",
 "00292506452"
@@ -11496,6 +11790,7 @@
 "lon": -104.84316,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11400893880"
 ],
@@ -11534,6 +11829,7 @@
 "lon": -104.84883,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12112270180"
 ],
@@ -11572,6 +11868,7 @@
 "lon": -104.71275,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00916046040"
 ],
@@ -11607,6 +11904,7 @@
 "lon": -99.03833,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01092757323"
 ],
@@ -11643,6 +11941,7 @@
 "lon": -104.8255,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01455907959"
 ],
@@ -11679,6 +11978,7 @@
 "lon": -104.90445,
 "n_features": 16,
 "n_buildings": 13,
+"fp_kind": "mapped",
 "osm_ids": [
 "00231047065",
 "00414055237",
@@ -11735,6 +12035,7 @@
 "lon": -104.0685,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01268789798"
 ],
@@ -11772,6 +12073,7 @@
 "lon": -98.57244,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01422191450"
 ],
@@ -11812,6 +12114,7 @@
 "lon": -95.44333,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00671838900"
 ],
@@ -11851,6 +12154,7 @@
 "lon": -95.75545,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00714776107"
 ],
@@ -11889,6 +12193,7 @@
 "lon": -95.57078,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00587103676"
 ],
@@ -11924,6 +12229,7 @@
 "lon": -95.56325,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00543316327"
 ],
@@ -11960,6 +12266,7 @@
 "lon": -95.56399,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00543404966"
 ],
@@ -11995,6 +12302,7 @@
 "lon": -95.86368,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00487170215"
 ],
@@ -12030,6 +12338,7 @@
 "lon": -95.48629,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00744177375",
 "09190480200"
@@ -12068,6 +12377,7 @@
 "lon": -94.79677,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01457383500"
 ],
@@ -12102,6 +12412,7 @@
 "lon": -96.51329,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01450422488"
 ],
@@ -12140,6 +12451,7 @@
 "lon": -96.79317,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01426525184"
 ],
@@ -12176,6 +12488,7 @@
 "lon": -96.79157,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "01426525217",
 "01426525218",
@@ -12217,6 +12530,7 @@
 "lon": -96.7985,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00030827429",
 "13465438761"
@@ -12258,6 +12572,7 @@
 "lon": -96.78281,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "06856057098"
 ],
@@ -12296,6 +12611,7 @@
 "lon": -96.79457,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00471658485"
 ],
@@ -12335,6 +12651,7 @@
 "lon": -96.71284,
 "n_features": 8,
 "n_buildings": 8,
+"fp_kind": "mapped",
 "osm_ids": [
 "00597876719",
 "00597876721",
@@ -12384,6 +12701,7 @@
 "lon": -96.65427,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01300765126"
 ],
@@ -12422,6 +12740,7 @@
 "lon": -96.7525,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00548184239"
 ],
@@ -12459,6 +12778,7 @@
 "lon": -96.66165,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00597835788"
 ],
@@ -12496,6 +12816,7 @@
 "lon": -96.66635,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00650412346"
 ],
@@ -12533,6 +12854,7 @@
 "lon": -96.6761,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00483286527",
 "00931729011"
@@ -12568,6 +12890,7 @@
 "lon": -96.68263,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00254773884",
 "00254773897"
@@ -12606,6 +12929,7 @@
 "lon": -96.66095,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00373913881"
 ],
@@ -12644,6 +12968,7 @@
 "lon": -96.65662,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00483307714",
 "00590213770"
@@ -12683,6 +13008,7 @@
 "lon": -96.65995,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00590213771"
 ],
@@ -12721,6 +13047,7 @@
 "lon": -96.7255,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00549418041"
 ],
@@ -12759,6 +13086,7 @@
 "lon": -96.40285,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00726150321"
 ],
@@ -12797,6 +13125,7 @@
 "lon": -95.51242,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01387080629"
 ],
@@ -12833,6 +13162,7 @@
 "lon": -95.85415,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00946014659"
 ],
@@ -12868,6 +13198,7 @@
 "lon": -95.83828,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12793428582"
 ],
@@ -12906,6 +13237,7 @@
 "lon": -95.91003,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00195664350"
 ],
@@ -12946,6 +13278,7 @@
 "lon": -94.77029,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00502927599"
 ],
@@ -12984,6 +13317,7 @@
 "lon": -94.76837,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01024384322"
 ],
@@ -13020,6 +13354,7 @@
 "lon": -94.86447,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00598263496"
 ],
@@ -13057,6 +13392,7 @@
 "lon": -94.86019,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01392657385"
 ],
@@ -13092,6 +13428,7 @@
 "lon": -94.86769,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00598261190"
 ],
@@ -13129,6 +13466,7 @@
 "lon": -94.75523,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00880052062"
 ],
@@ -13164,6 +13502,7 @@
 "lon": -94.57998,
 "n_features": 2,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "09861806598",
 "09922928085"
@@ -13203,6 +13542,7 @@
 "lon": -94.68505,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00288909509"
 ],
@@ -13239,6 +13579,7 @@
 "lon": -94.67586,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00195165330"
 ],
@@ -13274,6 +13615,7 @@
 "lon": -94.67803,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00195165374"
 ],
@@ -13312,6 +13654,7 @@
 "lon": -94.67347,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00195165354"
 ],
@@ -13348,6 +13691,7 @@
 "lon": -94.68479,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00195169261"
 ],
@@ -13383,6 +13727,7 @@
 "lon": -94.59556,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01126774147",
 "01184066765",
@@ -13423,6 +13768,7 @@
 "lon": -93.99738,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01371348227"
 ],
@@ -13460,6 +13806,7 @@
 "lon": -96.14055,
 "n_features": 8,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00714941629",
 "00795853621",
@@ -13506,6 +13853,7 @@
 "lon": -96.14505,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00942557184"
 ],
@@ -13543,6 +13891,7 @@
 "lon": -96.15591,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01237494981"
 ],
@@ -13580,6 +13929,7 @@
 "lon": -96.14498,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00844394357",
 "01237493975"
@@ -13619,6 +13969,7 @@
 "lon": -96.15143,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01312801354"
 ],
@@ -13656,6 +14007,7 @@
 "lon": -96.08339,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00421273622"
 ],
@@ -13693,6 +14045,7 @@
 "lon": -95.80261,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01073720219",
 "01073720220",
@@ -13733,6 +14086,7 @@
 "lon": -95.79043,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01287260560",
 "01287260561"
@@ -13773,6 +14127,7 @@
 "lon": -95.80366,
 "n_features": 11,
 "n_buildings": 11,
+"fp_kind": "mapped",
 "osm_ids": [
 "01073720208",
 "01073720209",
@@ -13823,6 +14178,7 @@
 "lon": -96.0849,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01235150788"
 ],
@@ -13860,6 +14216,7 @@
 "lon": -95.87802,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01226436454",
 "01226436457"
@@ -13898,6 +14255,7 @@
 "lon": -96.14762,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00607753694"
 ],
@@ -13933,6 +14291,7 @@
 "lon": -95.8645,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00191655977",
 "00578438011"
@@ -13973,6 +14332,7 @@
 "lon": -95.93785,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00818167571"
 ],
@@ -14011,6 +14371,7 @@
 "lon": -95.9365,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00256728809"
 ],
@@ -14047,6 +14408,7 @@
 "lon": -96.05034,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00166431620"
 ],
@@ -14084,6 +14446,7 @@
 "lon": -96.02851,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00405034574",
 "00405034584"
@@ -14122,6 +14485,7 @@
 "lon": -96.09133,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01339825480",
 "01422101108",
@@ -14163,6 +14527,7 @@
 "lon": -96.79471,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00545895086"
 ],
@@ -14201,6 +14566,7 @@
 "lon": -96.80919,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00239032142"
 ],
@@ -14237,6 +14603,7 @@
 "lon": -96.84433,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00019390019"
 ],
@@ -14275,6 +14642,7 @@
 "lon": -91.17255,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "03468203102"
 ],
@@ -14315,6 +14683,7 @@
 "lon": -90.09185,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01459880367"
 ],
@@ -14353,6 +14722,7 @@
 "lon": -92.44472,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00388148510"
 ],
@@ -14389,6 +14759,7 @@
 "lon": -90.03417,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01077131079"
 ],
@@ -14428,6 +14799,7 @@
 "lon": -90.03487,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01386926534"
 ],
@@ -14466,6 +14838,7 @@
 "lon": -90.15645,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01381264361"
 ],
@@ -14505,6 +14878,7 @@
 "lon": -91.74091,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01020721870"
 ],
@@ -14541,6 +14915,7 @@
 "lon": -88.70306,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01450788161"
 ],
@@ -14578,6 +14953,7 @@
 "lon": -90.19679,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00042323063",
 "00253682978"
@@ -14618,6 +14994,7 @@
 "lon": -90.25539,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00617511179"
 ],
@@ -14656,6 +15033,7 @@
 "lon": -89.9487,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01133944585"
 ],
@@ -14691,6 +15069,7 @@
 "lon": -92.28862,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00553884511"
 ],
@@ -14728,6 +15107,7 @@
 "lon": -88.24203,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00138260136"
 ],
@@ -14767,6 +15147,7 @@
 "lon": -93.78838,
 "n_features": 6,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00830885773",
 "00830885774",
@@ -14812,6 +15193,7 @@
 "lon": -93.72061,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01368776076",
 "01368776077",
@@ -14852,6 +15234,7 @@
 "lon": -93.71183,
 "n_features": 9,
 "n_buildings": 8,
+"fp_kind": "mapped",
 "osm_ids": [
 "00013924557",
 "00830881731",
@@ -14900,6 +15283,7 @@
 "lon": -93.86345,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01173569101",
 "01375475071",
@@ -14941,6 +15325,7 @@
 "lon": -93.82744,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00438077632",
 "00871745265",
@@ -14983,6 +15368,7 @@
 "lon": -93.52801,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00944024849",
 "00944024851"
@@ -15020,6 +15406,7 @@
 "lon": -93.63101,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00104082694"
 ],
@@ -15058,6 +15445,7 @@
 "lon": -93.9244,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01318322780"
 ],
@@ -15097,6 +15485,7 @@
 "lon": -90.48241,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00342664739"
 ],
@@ -15134,6 +15523,7 @@
 "lon": -93.45579,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01202051225",
 "01227883682"
@@ -15174,6 +15564,7 @@
 "lon": -93.51144,
 "n_features": 8,
 "n_buildings": 7,
+"fp_kind": "mapped",
 "osm_ids": [
 "00438078069",
 "00438078070",
@@ -15227,6 +15618,7 @@
 "lon": -91.58708,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00837139011"
 ],
@@ -15264,6 +15656,7 @@
 "lon": -87.97596,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01154349280"
 ],
@@ -15302,6 +15695,7 @@
 "lon": -88.21709,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00124088810"
 ],
@@ -15341,6 +15735,7 @@
 "lon": -88.24692,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01426146790"
 ],
@@ -15379,6 +15774,7 @@
 "lon": -88.2436,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00199252950"
 ],
@@ -15419,6 +15815,7 @@
 "lon": -88.09489,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00530024353"
 ],
@@ -15455,6 +15852,7 @@
 "lon": -87.97284,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00243242167"
 ],
@@ -15493,6 +15891,7 @@
 "lon": -88.72857,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01019770124",
 "01312792611",
@@ -15534,6 +15933,7 @@
 "lon": -88.21951,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00343593591"
 ],
@@ -15571,6 +15971,7 @@
 "lon": -87.96718,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00377212693"
 ],
@@ -15607,6 +16008,7 @@
 "lon": -87.96469,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00384690290"
 ],
@@ -15643,6 +16045,7 @@
 "lon": -88.0068,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01154636644",
 "01271571726",
@@ -15688,6 +16091,7 @@
 "lon": -87.95791,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00377345296",
 "00713433204"
@@ -15728,6 +16132,7 @@
 "lon": -87.97352,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00383545769"
 ],
@@ -15766,6 +16171,7 @@
 "lon": -87.96334,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00128499684",
 "00713428715"
@@ -15806,6 +16212,7 @@
 "lon": -87.95776,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00863162820"
 ],
@@ -15843,6 +16250,7 @@
 "lon": -87.95129,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00174242795",
 "00377032058",
@@ -15883,6 +16291,7 @@
 "lon": -87.95521,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00377032061"
 ],
@@ -15919,6 +16328,7 @@
 "lon": -87.96519,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00863162822"
 ],
@@ -15955,6 +16365,7 @@
 "lon": -87.9742,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01219083552",
 "01219083554"
@@ -15994,6 +16405,7 @@
 "lon": -88.13389,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00998245264"
 ],
@@ -16034,6 +16446,7 @@
 "lon": -87.95285,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00317466755"
 ],
@@ -16072,6 +16485,7 @@
 "lon": -87.91841,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00919948160"
 ],
@@ -16107,6 +16521,7 @@
 "lon": -88.73398,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00758306877"
 ],
@@ -16147,6 +16562,7 @@
 "lon": -87.97786,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00664938835"
 ],
@@ -16186,6 +16602,7 @@
 "lon": -89.43674,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00447803368"
 ],
@@ -16220,6 +16637,7 @@
 "lon": -89.39228,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "13226718075"
 ],
@@ -16258,6 +16676,7 @@
 "lon": -87.96106,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "09721703993"
 ],
@@ -16296,6 +16715,7 @@
 "lon": -88.21667,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01011125238"
 ],
@@ -16335,6 +16755,7 @@
 "lon": -87.95398,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "08165754026"
 ],
@@ -16372,6 +16793,7 @@
 "lon": -88.81652,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01453996659"
 ],
@@ -16412,6 +16834,7 @@
 "lon": -89.7214,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01211362828"
 ],
@@ -16445,6 +16868,7 @@
 "lon": -89.57481,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00850342266"
 ],
@@ -16485,6 +16909,7 @@
 "lon": -92.52212,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00718465287"
 ],
@@ -16523,6 +16948,7 @@
 "lon": -88.34488,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00766768556"
 ],
@@ -16559,6 +16985,7 @@
 "lon": -93.06263,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01333289545",
 "01454573842",
@@ -16597,6 +17024,7 @@
 "lon": -93.59883,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00052227492"
 ],
@@ -16636,6 +17064,7 @@
 "lon": -91.92,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01157356188"
 ],
@@ -16672,6 +17101,7 @@
 "lon": -93.25465,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00063619642"
 ],
@@ -16709,6 +17139,7 @@
 "lon": -93.14746,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00131874718"
 ],
@@ -16747,6 +17178,7 @@
 "lon": -93.28029,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00045448535"
 ],
@@ -16782,6 +17214,7 @@
 "lon": -93.09562,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01391966326"
 ],
@@ -16821,6 +17254,7 @@
 "lon": -93.38713,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01343100173"
 ],
@@ -16860,6 +17294,7 @@
 "lon": -92.13043,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01307072785"
 ],
@@ -16898,6 +17333,7 @@
 "lon": -85.45585,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00626281456"
 ],
@@ -16935,6 +17371,7 @@
 "lon": -84.88357,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00958153769",
 "00958153770"
@@ -16974,6 +17411,7 @@
 "lon": -86.91146,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00836908998"
 ],
@@ -17011,6 +17449,7 @@
 "lon": -84.52265,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01472128597"
 ],
@@ -17048,6 +17487,7 @@
 "lon": -84.52362,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01472128598"
 ],
@@ -17084,6 +17524,7 @@
 "lon": -84.4152,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00278560778"
 ],
@@ -17122,6 +17563,7 @@
 "lon": -84.61608,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01097502168"
 ],
@@ -17159,6 +17601,7 @@
 "lon": -84.61124,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01258702591"
 ],
@@ -17196,6 +17639,7 @@
 "lon": -84.58122,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00713410334"
 ],
@@ -17234,6 +17678,7 @@
 "lon": -84.57974,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00975064000"
 ],
@@ -17272,6 +17717,7 @@
 "lon": -84.58535,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00578435601",
 "00975064004"
@@ -17311,6 +17757,7 @@
 "lon": -84.39133,
 "n_features": 2,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "08109664813",
 "12331366645"
@@ -17350,6 +17797,7 @@
 "lon": -84.38374,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00536784688"
 ],
@@ -17387,6 +17835,7 @@
 "lon": -84.36686,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "04879481820"
 ],
@@ -17425,6 +17874,7 @@
 "lon": -84.42066,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00269847438",
 "01007825570"
@@ -17464,6 +17914,7 @@
 "lon": -84.48162,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00284044002"
 ],
@@ -17500,6 +17951,7 @@
 "lon": -84.67591,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00545704217"
 ],
@@ -17535,6 +17987,7 @@
 "lon": -84.31955,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00269166415"
 ],
@@ -17572,6 +18025,7 @@
 "lon": -84.27302,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00635022480"
 ],
@@ -17610,6 +18064,7 @@
 "lon": -84.27398,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01012918195"
 ],
@@ -17645,6 +18100,7 @@
 "lon": -84.26432,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00891031651"
 ],
@@ -17683,6 +18139,7 @@
 "lon": -84.26745,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00034770750"
 ],
@@ -17721,6 +18178,7 @@
 "lon": -84.25175,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00039083797"
 ],
@@ -17759,6 +18217,7 @@
 "lon": -84.25088,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00039083830"
 ],
@@ -17796,6 +18255,7 @@
 "lon": -84.2357,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00039083541"
 ],
@@ -17833,6 +18293,7 @@
 "lon": -84.23739,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00615593145"
 ],
@@ -17870,6 +18331,7 @@
 "lon": -84.21497,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01282332209"
 ],
@@ -17908,6 +18370,7 @@
 "lon": -86.6731,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00408012357"
 ],
@@ -17946,6 +18409,7 @@
 "lon": -86.69188,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00961071564"
 ],
@@ -17984,6 +18448,7 @@
 "lon": -86.62832,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00018518989",
 "01160814413",
@@ -18026,6 +18491,7 @@
 "lon": -85.74826,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00714889192",
 "00844371952",
@@ -18068,6 +18534,7 @@
 "lon": -86.81557,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00942604537"
 ],
@@ -18106,6 +18573,7 @@
 "lon": -86.85569,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00819981908"
 ],
@@ -18143,6 +18611,7 @@
 "lon": -86.83338,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01210515186"
 ],
@@ -18181,6 +18650,7 @@
 "lon": -86.80849,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12112295055"
 ],
@@ -18218,6 +18688,7 @@
 "lon": -86.79153,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00826001605"
 ],
@@ -18253,6 +18724,7 @@
 "lon": -86.6378,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00819981888"
 ],
@@ -18288,6 +18760,7 @@
 "lon": -86.76415,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00533842335"
 ],
@@ -18323,6 +18796,7 @@
 "lon": -84.31057,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10648552506"
 ],
@@ -18361,6 +18835,7 @@
 "lon": -86.78368,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00894425613"
 ],
@@ -18395,6 +18870,7 @@
 "lon": -88.32007,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01459680304"
 ],
@@ -18433,6 +18909,7 @@
 "lon": -86.37031,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01213758201",
 "01294595615",
@@ -18475,6 +18952,7 @@
 "lon": -87.26001,
 "n_features": 5,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00708931343",
 "00844389014",
@@ -18520,6 +18998,7 @@
 "lon": -87.54712,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01254161871"
 ],
@@ -18558,6 +19037,7 @@
 "lon": -85.73335,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00330276516"
 ],
@@ -18595,6 +19075,7 @@
 "lon": -85.50724,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00329551673"
 ],
@@ -18632,6 +19113,7 @@
 "lon": -86.5007,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00203432103"
 ],
@@ -18669,6 +19151,7 @@
 "lon": -84.5179,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00046128119"
 ],
@@ -18706,6 +19189,7 @@
 "lon": -84.41211,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00036897140"
 ],
@@ -18741,6 +19225,7 @@
 "lon": -84.44946,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12112201416"
 ],
@@ -18778,6 +19263,7 @@
 "lon": -84.31158,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00031250931"
 ],
@@ -18815,6 +19301,7 @@
 "lon": -84.56613,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01346610234"
 ],
@@ -18854,6 +19341,7 @@
 "lon": -84.22188,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00095349317"
 ],
@@ -18891,6 +19379,7 @@
 "lon": -85.94133,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00349925359"
 ],
@@ -18925,6 +19414,7 @@
 "lon": -83.72376,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00138643160"
 ],
@@ -18963,6 +19453,7 @@
 "lon": -86.91535,
 "n_features": 2,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "07264976228",
 "07264976991"
@@ -19002,6 +19493,7 @@
 "lon": -83.19957,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00821081357",
 "00821081358",
@@ -19044,6 +19536,7 @@
 "lon": -83.20182,
 "n_features": 6,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196805",
 "01252196806",
@@ -19088,6 +19581,7 @@
 "lon": -83.21432,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01280344148",
 "01386016636"
@@ -19128,6 +19622,7 @@
 "lon": -87.52019,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00978934687"
 ],
@@ -19166,6 +19661,7 @@
 "lon": -83.63836,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01377162298"
 ],
@@ -19205,6 +19701,7 @@
 "lon": -87.66901,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00209786637"
 ],
@@ -19243,6 +19740,7 @@
 "lon": -87.64551,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00210222970"
 ],
@@ -19281,6 +19779,7 @@
 "lon": -87.61834,
 "n_features": 4,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00156520409",
 "10910879064",
@@ -19325,6 +19824,7 @@
 "lon": -87.6413,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00841813139"
 ],
@@ -19362,6 +19862,7 @@
 "lon": -87.64014,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00152449872"
 ],
@@ -19400,6 +19901,7 @@
 "lon": -87.63344,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10537283366"
 ],
@@ -19439,6 +19941,7 @@
 "lon": -87.62995,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00149379943"
 ],
@@ -19478,6 +19981,7 @@
 "lon": -87.63147,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11098469355"
 ],
@@ -19517,6 +20021,7 @@
 "lon": -87.63594,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10945121336"
 ],
@@ -19555,6 +20060,7 @@
 "lon": -87.91748,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01217649348",
 "01217649350"
@@ -19594,6 +20100,7 @@
 "lon": -87.91824,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00578443547"
 ],
@@ -19632,6 +20139,7 @@
 "lon": -87.85924,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00409296605"
 ],
@@ -19669,6 +20177,7 @@
 "lon": -83.62763,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11815482844"
 ],
@@ -19704,6 +20213,7 @@
 "lon": -83.44414,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00773848531"
 ],
@@ -19741,6 +20251,7 @@
 "lon": -83.19821,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00812630939"
 ],
@@ -19777,6 +20288,7 @@
 "lon": -83.07699,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00071187940"
 ],
@@ -19812,6 +20324,7 @@
 "lon": -83.06976,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00903236619"
 ],
@@ -19847,6 +20360,7 @@
 "lon": -83.26267,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00377585075"
 ],
@@ -19884,6 +20398,7 @@
 "lon": -84.64299,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00544536822"
 ],
@@ -19923,6 +20438,7 @@
 "lon": -84.66609,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00545060574"
 ],
@@ -19962,6 +20478,7 @@
 "lon": -82.98839,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "08641856300"
 ],
@@ -19999,6 +20516,7 @@
 "lon": -83.7796,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00755540694"
 ],
@@ -20036,6 +20554,7 @@
 "lon": -82.35116,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00523886201"
 ],
@@ -20075,6 +20594,7 @@
 "lon": -82.53998,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12112380995"
 ],
@@ -20116,6 +20636,7 @@
 "lon": -82.36834,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01085608797"
 ],
@@ -20151,6 +20672,7 @@
 "lon": -81.83485,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01034230196"
 ],
@@ -20185,6 +20707,7 @@
 "lon": -81.56455,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00958728802"
 ],
@@ -20224,6 +20747,7 @@
 "lon": -81.39344,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00609126465"
 ],
@@ -20261,6 +20785,7 @@
 "lon": -82.29978,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00429782814",
 "08017899486"
@@ -20299,6 +20824,7 @@
 "lon": -81.58172,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12112266917"
 ],
@@ -20338,6 +20864,7 @@
 "lon": -81.66243,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00497151852"
 ],
@@ -20375,6 +20902,7 @@
 "lon": -83.70034,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01054387470",
 "01054387471",
@@ -20415,6 +20943,7 @@
 "lon": -81.84263,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "01312295357"
 ],
@@ -20451,6 +20980,7 @@
 "lon": -84.19856,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00392324240"
 ],
@@ -20489,6 +21019,7 @@
 "lon": -84.05927,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00387378765",
 "00387379196",
@@ -20531,6 +21062,7 @@
 "lon": -80.93687,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00215630401"
 ],
@@ -20567,6 +21099,7 @@
 "lon": -80.91621,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00516686211"
 ],
@@ -20604,6 +21137,7 @@
 "lon": -80.92812,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00838817907"
 ],
@@ -20642,6 +21176,7 @@
 "lon": -80.92636,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00838817943"
 ],
@@ -20680,6 +21215,7 @@
 "lon": -81.39501,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00715098032"
 ],
@@ -20717,6 +21253,7 @@
 "lon": -81.82475,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460089167",
 "00460089168",
@@ -20758,6 +21295,7 @@
 "lon": -80.57017,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00923167491"
 ],
@@ -20792,6 +21330,7 @@
 "lon": -80.76578,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01307920829"
 ],
@@ -20831,6 +21370,7 @@
 "lon": -81.26181,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00014593270",
 "00116005354",
@@ -20872,6 +21412,7 @@
 "lon": -81.54651,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00009474864"
 ],
@@ -20910,6 +21451,7 @@
 "lon": -83.3767,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00904453635"
 ],
@@ -20946,6 +21488,7 @@
 "lon": -82.67876,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01456953254"
 ],
@@ -20983,6 +21526,7 @@
 "lon": -82.69113,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196824"
 ],
@@ -21020,6 +21564,7 @@
 "lon": -82.99616,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196814",
 "01281982556"
@@ -21062,6 +21607,7 @@
 "lon": -83.12586,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01386016642"
 ],
@@ -21100,6 +21646,7 @@
 "lon": -83.12463,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01386016643",
 "01447049070",
@@ -21140,6 +21687,7 @@
 "lon": -83.17553,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196808",
 "01252196809",
@@ -21183,6 +21731,7 @@
 "lon": -83.12742,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01411056682"
 ],
@@ -21220,6 +21769,7 @@
 "lon": -83.13426,
 "n_features": 6,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460067225",
 "00673532692",
@@ -21265,6 +21815,7 @@
 "lon": -82.76593,
 "n_features": 13,
 "n_buildings": 12,
+"fp_kind": "mapped",
 "osm_ids": [
 "00844391357",
 "00844391358",
@@ -21328,6 +21879,7 @@
 "lon": -82.75099,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196813"
 ],
@@ -21367,6 +21919,7 @@
 "lon": -82.74054,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01386016634"
 ],
@@ -21404,6 +21957,7 @@
 "lon": -82.74891,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00802160675"
 ],
@@ -21443,6 +21997,7 @@
 "lon": -82.74115,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01386016635"
 ],
@@ -21480,6 +22035,7 @@
 "lon": -82.75034,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00671301768"
 ],
@@ -21519,6 +22075,7 @@
 "lon": -83.00191,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00551387747",
 "01462886682"
@@ -21556,6 +22113,7 @@
 "lon": -82.75083,
 "n_features": 5,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460067220",
 "00562775657",
@@ -21603,6 +22161,7 @@
 "lon": -82.72749,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196803",
 "01252196804"
@@ -21642,6 +22201,7 @@
 "lon": -82.73181,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196802",
 "01386016629",
@@ -21683,6 +22243,7 @@
 "lon": -82.7514,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01020374278",
 "01281982572",
@@ -21727,6 +22288,7 @@
 "lon": -82.81022,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00547156394",
 "00547277699"
@@ -21768,6 +22330,7 @@
 "lon": -82.80495,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00547156405"
 ],
@@ -21806,6 +22369,7 @@
 "lon": -82.7471,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01427613544",
 "01427613545",
@@ -21849,6 +22413,7 @@
 "lon": -82.80075,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00723117951"
 ],
@@ -21888,6 +22453,7 @@
 "lon": -83.04586,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01319724559"
 ],
@@ -21924,6 +22490,7 @@
 "lon": -80.04253,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00537807168"
 ],
@@ -21960,6 +22527,7 @@
 "lon": -80.19012,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00168129695"
 ],
@@ -21998,6 +22566,7 @@
 "lon": -81.52197,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01278541792"
 ],
@@ -22035,6 +22604,7 @@
 "lon": -80.63309,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01210421871"
 ],
@@ -22072,6 +22642,7 @@
 "lon": -82.71903,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00383796776"
 ],
@@ -22107,6 +22678,7 @@
 "lon": -81.6328,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01238705019"
 ],
@@ -22143,6 +22715,7 @@
 "lon": -81.80285,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01292169104",
 "01382205749"
@@ -22181,6 +22754,7 @@
 "lon": -81.6836,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00491914767"
 ],
@@ -22218,6 +22792,7 @@
 "lon": -81.65778,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00923148801"
 ],
@@ -22254,6 +22829,7 @@
 "lon": -78.81238,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "09736262934"
 ],
@@ -22291,6 +22867,7 @@
 "lon": -78.74921,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00916148870"
 ],
@@ -22329,6 +22906,7 @@
 "lon": -79.03072,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01109643936"
 ],
@@ -22365,6 +22943,7 @@
 "lon": -78.9448,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00832622369"
 ],
@@ -22402,6 +22981,7 @@
 "lon": -80.42343,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "03406476814"
 ],
@@ -22440,6 +23020,7 @@
 "lon": -80.28692,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01017518460"
 ],
@@ -22478,6 +23059,7 @@
 "lon": -80.04216,
 "n_features": 10,
 "n_buildings": 9,
+"fp_kind": "mapped",
 "osm_ids": [
 "00610827836",
 "00626226408",
@@ -22527,6 +23109,7 @@
 "lon": -78.9437,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01320038649"
 ],
@@ -22566,6 +23149,7 @@
 "lon": -78.66236,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00233888384"
 ],
@@ -22604,6 +23188,7 @@
 "lon": -78.78399,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00758278314"
 ],
@@ -22641,6 +23226,7 @@
 "lon": -78.82914,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12112361725"
 ],
@@ -22679,6 +23265,7 @@
 "lon": -78.85156,
 "n_features": 2,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "07324132050",
 "07324132051"
@@ -22718,6 +23305,7 @@
 "lon": -78.32813,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00830138727"
 ],
@@ -22756,6 +23344,7 @@
 "lon": -78.93853,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10567817971"
 ],
@@ -22794,6 +23383,7 @@
 "lon": -78.37655,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00675108684"
 ],
@@ -22832,6 +23422,7 @@
 "lon": -79.14271,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "05225685660"
 ],
@@ -22869,6 +23460,7 @@
 "lon": -78.8568,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00876120402"
 ],
@@ -22907,6 +23499,7 @@
 "lon": -77.97819,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00450078003"
 ],
@@ -22945,6 +23538,7 @@
 "lon": -77.82596,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01380114462",
 "01380114463"
@@ -22981,6 +23575,7 @@
 "lon": -77.67445,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00225745958"
 ],
@@ -23020,6 +23615,7 @@
 "lon": -77.58563,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01287260553"
 ],
@@ -23059,6 +23655,7 @@
 "lon": -77.58252,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196815"
 ],
@@ -23098,6 +23695,7 @@
 "lon": -77.59488,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00046831933"
 ],
@@ -23137,6 +23735,7 @@
 "lon": -77.58634,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01464257783"
 ],
@@ -23176,6 +23775,7 @@
 "lon": -77.55843,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00490997243",
 "00490997244",
@@ -23218,6 +23818,7 @@
 "lon": -77.54482,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00996723585",
 "00996723586",
@@ -23265,6 +23866,7 @@
 "lon": -77.54101,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00667573133",
 "00996723587",
@@ -23308,6 +23910,7 @@
 "lon": -77.62127,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01280340214",
 "01287260554",
@@ -23347,6 +23950,7 @@
 "lon": -77.60996,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "13154826379"
 ],
@@ -23385,6 +23989,7 @@
 "lon": -77.54832,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460059465",
 "00460060340",
@@ -23429,6 +24034,7 @@
 "lon": -77.5398,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00045776978",
 "00045776979",
@@ -23471,6 +24077,7 @@
 "lon": -77.58288,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00019787207",
 "01447029365"
@@ -23512,6 +24119,7 @@
 "lon": -77.64876,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00222672860"
 ],
@@ -23550,6 +24158,7 @@
 "lon": -77.6527,
 "n_features": 5,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00697021948",
 "00697021949",
@@ -23595,6 +24204,7 @@
 "lon": -78.29096,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00840582927"
 ],
@@ -23633,6 +24243,7 @@
 "lon": -77.52625,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00693385812",
 "00714622339",
@@ -23676,6 +24287,7 @@
 "lon": -77.55732,
 "n_features": 7,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00897226569",
 "00897226573",
@@ -23726,6 +24338,7 @@
 "lon": -77.54951,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01319637945"
 ],
@@ -23762,6 +24375,7 @@
 "lon": -77.5216,
 "n_features": 8,
 "n_buildings": 7,
+"fp_kind": "mapped",
 "osm_ids": [
 "00545396372",
 "00693381106",
@@ -23812,6 +24426,7 @@
 "lon": -77.50575,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00990537858"
 ],
@@ -23850,6 +24465,7 @@
 "lon": -77.49759,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00693390022",
 "00693390023",
@@ -23893,6 +24509,7 @@
 "lon": -77.48035,
 "n_features": 18,
 "n_buildings": 15,
+"fp_kind": "mapped",
 "osm_ids": [
 "00300969614",
 "00300969615",
@@ -23960,6 +24577,7 @@
 "lon": -77.48081,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00300970759",
 "00300970761",
@@ -24006,6 +24624,7 @@
 "lon": -77.53741,
 "n_features": 6,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00909455922",
 "01292897241",
@@ -24055,6 +24674,7 @@
 "lon": -77.5394,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00706726088",
 "00710070925",
@@ -24096,6 +24716,7 @@
 "lon": -77.53475,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01460776174"
 ],
@@ -24133,6 +24754,7 @@
 "lon": -77.54622,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01443922527",
 "01443922528",
@@ -24173,6 +24795,7 @@
 "lon": -77.54976,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01333205262"
 ],
@@ -24207,6 +24830,7 @@
 "lon": -77.55857,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01333205263"
 ],
@@ -24241,6 +24865,7 @@
 "lon": -77.5601,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01128589933",
 "01128589934"
@@ -24279,6 +24904,7 @@
 "lon": -77.56371,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00886330269",
 "00986829280"
@@ -24319,6 +24945,7 @@
 "lon": -77.56511,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01443922535"
 ],
@@ -24356,6 +24983,7 @@
 "lon": -77.41152,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00178331621"
 ],
@@ -24392,6 +25020,7 @@
 "lon": -78.22532,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "06793837329"
 ],
@@ -24428,6 +25057,7 @@
 "lon": -80.31775,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "03406467087"
 ],
@@ -24467,6 +25097,7 @@
 "lon": -77.53334,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01000784035",
 "01059030596",
@@ -24508,6 +25139,7 @@
 "lon": -77.53004,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01059037050",
 "01059037051"
@@ -24549,6 +25181,7 @@
 "lon": -77.53751,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01059036248"
 ],
@@ -24586,6 +25219,7 @@
 "lon": -77.53185,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00224100721"
 ],
@@ -24625,6 +25259,7 @@
 "lon": -77.51899,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01134911640",
 "01134911641",
@@ -24671,6 +25306,7 @@
 "lon": -77.51745,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01090837713"
 ],
@@ -24710,6 +25346,7 @@
 "lon": -77.51665,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01287260559"
 ],
@@ -24747,6 +25384,7 @@
 "lon": -77.51876,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01181391921",
 "01181391922"
@@ -24787,6 +25425,7 @@
 "lon": -77.53865,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01304357577"
 ],
@@ -24823,6 +25462,7 @@
 "lon": -77.51062,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00045583050",
 "01227539675"
@@ -24863,6 +25503,7 @@
 "lon": -77.49335,
 "n_features": 6,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460056017",
 "00544596573",
@@ -24911,6 +25552,7 @@
 "lon": -77.47842,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00701931820",
 "00989735623",
@@ -24954,6 +25596,7 @@
 "lon": -77.4858,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196826"
 ],
@@ -24993,6 +25636,7 @@
 "lon": -77.49143,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01317733642"
 ],
@@ -25030,6 +25674,7 @@
 "lon": -77.45598,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01188680253",
 "01188680254"
@@ -25068,6 +25713,7 @@
 "lon": -77.46082,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01344901567",
 "01344901568"
@@ -25105,6 +25751,7 @@
 "lon": -77.47199,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01381994242"
 ],
@@ -25141,6 +25788,7 @@
 "lon": -77.46286,
 "n_features": 43,
 "n_buildings": 38,
+"fp_kind": "mixed",
 "osm_ids": [
 "00234722029",
 "00298126010",
@@ -25231,6 +25879,7 @@
 "lon": -77.47527,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00300969250",
 "01088241977"
@@ -25271,6 +25920,7 @@
 "lon": -77.45822,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00793087858"
 ],
@@ -25310,6 +25960,7 @@
 "lon": -77.4534,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mixed",
 "osm_ids": [
 "00234722720",
 "00796933516",
@@ -25353,6 +26004,7 @@
 "lon": -77.45257,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01088203906",
 "01088203907"
@@ -25394,6 +26046,7 @@
 "lon": -77.47553,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01188691868"
 ],
@@ -25433,6 +26086,7 @@
 "lon": -77.45764,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00610977485"
 ],
@@ -25472,6 +26126,7 @@
 "lon": -77.45866,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460053030",
 "00556599693",
@@ -25517,6 +26172,7 @@
 "lon": -77.45025,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00701930929",
 "00701930930"
@@ -25558,6 +26214,7 @@
 "lon": -77.44542,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00380282154"
 ],
@@ -25596,6 +26253,7 @@
 "lon": -80.19308,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00435518280"
 ],
@@ -25635,6 +26293,7 @@
 "lon": -80.23003,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00435531451"
 ],
@@ -25671,6 +26330,7 @@
 "lon": -80.1933,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00741629998"
 ],
@@ -25711,6 +26371,7 @@
 "lon": -77.4387,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00257581364"
 ],
@@ -25748,6 +26409,7 @@
 "lon": -77.49513,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01227614670"
 ],
@@ -25786,6 +26448,7 @@
 "lon": -77.4999,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00882977350"
 ],
@@ -25826,6 +26489,7 @@
 "lon": -77.49901,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00996899489"
 ],
@@ -25866,6 +26530,7 @@
 "lon": -77.50544,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00996899486",
 "00996899487",
@@ -25911,6 +26576,7 @@
 "lon": -77.50398,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01269259655"
 ],
@@ -25948,6 +26614,7 @@
 "lon": -77.5121,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "01134911642",
 "01287260558",
@@ -25990,6 +26657,7 @@
 "lon": -77.19627,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00260996040"
 ],
@@ -26024,6 +26692,7 @@
 "lon": -77.45396,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00258343744",
 "00258343748",
@@ -26065,6 +26734,7 @@
 "lon": -77.45361,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "01252196797",
 "01252196798"
@@ -26104,6 +26774,7 @@
 "lon": -77.47268,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00251716328",
 "00258519934",
@@ -26145,6 +26816,7 @@
 "lon": -77.42649,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "01343764880",
 "01343764881",
@@ -26185,6 +26857,7 @@
 "lon": -77.42469,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01426663253"
 ],
@@ -26220,6 +26893,7 @@
 "lon": -77.22039,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00368724474",
 "00368724479"
@@ -26259,6 +26933,7 @@
 "lon": -77.22588,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00156468497",
 "07985753364"
@@ -26296,6 +26971,7 @@
 "lon": -77.21358,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00239147724"
 ],
@@ -26333,6 +27009,7 @@
 "lon": -77.21158,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00239147373",
 "09669639033"
@@ -26372,6 +27049,7 @@
 "lon": -77.37237,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00079818498"
 ],
@@ -26409,6 +27087,7 @@
 "lon": -77.36442,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00079298926",
 "01134104431"
@@ -26450,6 +27129,7 @@
 "lon": -77.32765,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00079158387",
 "00079159494"
@@ -26490,6 +27170,7 @@
 "lon": -77.02915,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "00751881301"
 ],
@@ -26528,6 +27209,7 @@
 "lon": -77.37742,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00221897579"
 ],
@@ -26565,6 +27247,7 @@
 "lon": -77.44425,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00273895868"
 ],
@@ -26603,6 +27286,7 @@
 "lon": -77.42584,
 "n_features": 8,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "00273896089",
 "00273896096",
@@ -26654,6 +27338,7 @@
 "lon": -77.41779,
 "n_features": 7,
 "n_buildings": 6,
+"fp_kind": "mapped",
 "osm_ids": [
 "00817338831",
 "00817338832",
@@ -26703,6 +27388,7 @@
 "lon": -77.44205,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460056018",
 "00697020849",
@@ -26748,6 +27434,7 @@
 "lon": -77.43518,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01276518679"
 ],
@@ -26788,6 +27475,7 @@
 "lon": -77.44767,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00299929061"
 ],
@@ -26826,6 +27514,7 @@
 "lon": -77.44868,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460056023",
 "00460056024"
@@ -26866,6 +27555,7 @@
 "lon": -77.4348,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01188680255"
 ],
@@ -26904,6 +27594,7 @@
 "lon": -77.44152,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00465062052",
 "00465062053"
@@ -26945,6 +27636,7 @@
 "lon": -77.43681,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460056019",
 "00460056020"
@@ -26986,6 +27678,7 @@
 "lon": -77.45051,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00299927846"
 ],
@@ -27024,6 +27717,7 @@
 "lon": -77.41111,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00701924667",
 "00701924668",
@@ -27068,6 +27762,7 @@
 "lon": -77.44813,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00299946152",
 "00460175664"
@@ -27105,6 +27800,7 @@
 "lon": -77.43393,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01276518687"
 ],
@@ -27143,6 +27839,7 @@
 "lon": -77.43548,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00794147657",
 "00958662382"
@@ -27184,6 +27881,7 @@
 "lon": -77.44988,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00696985482",
 "00701923200"
@@ -27224,6 +27922,7 @@
 "lon": -77.43025,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01344901575"
 ],
@@ -27262,6 +27961,7 @@
 "lon": -77.43969,
 "n_features": 5,
 "n_buildings": 5,
+"fp_kind": "mapped",
 "osm_ids": [
 "00059294476",
 "00701924664",
@@ -27308,6 +28008,7 @@
 "lon": -77.44945,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01025002889"
 ],
@@ -27347,6 +28048,7 @@
 "lon": -77.43886,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00793087859",
 "00852039781",
@@ -27392,6 +28094,7 @@
 "lon": -77.43375,
 "n_features": 4,
 "n_buildings": 4,
+"fp_kind": "mapped",
 "osm_ids": [
 "00048242814",
 "00048242816",
@@ -27436,6 +28139,7 @@
 "lon": -77.41374,
 "n_features": 6,
 "n_buildings": 5,
+"fp_kind": "mixed",
 "osm_ids": [
 "00052094269",
 "00052094270",
@@ -27485,6 +28189,7 @@
 "lon": -77.43403,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00435817145",
 "00983627455"
@@ -27527,6 +28232,7 @@
 "lon": -77.41977,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00744496741",
 "00744496750"
@@ -27568,6 +28274,7 @@
 "lon": -77.4287,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00930849744",
 "00984953813",
@@ -27611,6 +28318,7 @@
 "lon": -76.96432,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00093210344"
 ],
@@ -27649,6 +28357,7 @@
 "lon": -76.11593,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00930043986"
 ],
@@ -27687,6 +28396,7 @@
 "lon": -66.10899,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "10014176940"
 ],
@@ -27726,6 +28436,7 @@
 "lon": -66.05169,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00365941471"
 ],
@@ -27763,6 +28474,7 @@
 "lon": -77.22646,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01132541700"
 ],
@@ -27802,6 +28514,7 @@
 "lon": -77.23646,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00014997588",
 "00762116506",
@@ -27844,6 +28557,7 @@
 "lon": -77.24589,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00708155014"
 ],
@@ -27884,6 +28598,7 @@
 "lon": -77.23829,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00688722307"
 ],
@@ -27922,6 +28637,7 @@
 "lon": -76.92591,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00363017375"
 ],
@@ -27961,6 +28677,7 @@
 "lon": -76.85141,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01143804764"
 ],
@@ -27997,6 +28714,7 @@
 "lon": -76.60643,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00016282459"
 ],
@@ -28034,6 +28752,7 @@
 "lon": -76.68285,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00610845529"
 ],
@@ -28071,6 +28790,7 @@
 "lon": -76.62553,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00336387583"
 ],
@@ -28111,6 +28831,7 @@
 "lon": -76.59167,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11168593094"
 ],
@@ -28149,6 +28870,7 @@
 "lon": -76.60649,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "09669340912"
 ],
@@ -28187,6 +28909,7 @@
 "lon": -76.62039,
 "n_features": 2,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "09669405859",
 "11168593074"
@@ -28225,6 +28948,7 @@
 "lon": -76.55174,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00931369845"
 ],
@@ -28262,6 +28986,7 @@
 "lon": -76.81155,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "11167641842"
 ],
@@ -28300,6 +29025,7 @@
 "lon": -75.19532,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00607483487"
 ],
@@ -28336,6 +29062,7 @@
 "lon": -75.16083,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00334264478"
 ],
@@ -28374,6 +29101,7 @@
 "lon": -75.33972,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "13409186015"
 ],
@@ -28413,6 +29141,7 @@
 "lon": -75.42088,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01109881281"
 ],
@@ -28450,6 +29179,7 @@
 "lon": -75.40864,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00366049843"
 ],
@@ -28487,6 +29217,7 @@
 "lon": -75.47763,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01178609569"
 ],
@@ -28525,6 +29256,7 @@
 "lon": -74.10158,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00459188722"
 ],
@@ -28563,6 +29295,7 @@
 "lon": -74.66885,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12708029111"
 ],
@@ -28599,6 +29332,7 @@
 "lon": -75.65431,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00777196805"
 ],
@@ -28637,6 +29371,7 @@
 "lon": -75.45757,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00296374269"
 ],
@@ -28676,6 +29411,7 @@
 "lon": -74.68282,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00758580536"
 ],
@@ -28713,6 +29449,7 @@
 "lon": -74.44309,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00187574082"
 ],
@@ -28752,6 +29489,7 @@
 "lon": -74.54802,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "mapped",
 "osm_ids": [
 "00936368014"
 ],
@@ -28787,6 +29525,7 @@
 "lon": -74.7056,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00761185667"
 ],
@@ -28826,6 +29565,7 @@
 "lon": -74.55341,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460182335"
 ],
@@ -28865,6 +29605,7 @@
 "lon": -74.55554,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460182337"
 ],
@@ -28901,6 +29642,7 @@
 "lon": -74.54566,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460182320"
 ],
@@ -28939,6 +29681,7 @@
 "lon": -74.53749,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00998933389"
 ],
@@ -28976,6 +29719,7 @@
 "lon": -74.53839,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00989352911",
 "00998933381"
@@ -29015,6 +29759,7 @@
 "lon": -74.67033,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00612045611"
 ],
@@ -29052,6 +29797,7 @@
 "lon": -74.4961,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00002744301",
 "00204460812"
@@ -29093,6 +29839,7 @@
 "lon": -74.34732,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00204316962"
 ],
@@ -29132,6 +29879,7 @@
 "lon": -74.49203,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00204460799"
 ],
@@ -29170,6 +29918,7 @@
 "lon": -74.45974,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00204460835"
 ],
@@ -29208,6 +29957,7 @@
 "lon": -74.45725,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00204460681",
 "12452254071"
@@ -29247,6 +29997,7 @@
 "lon": -74.48401,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00362662493"
 ],
@@ -29285,6 +30036,7 @@
 "lon": -74.45851,
 "n_features": 3,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00204460903",
 "00204460950",
@@ -29326,6 +30078,7 @@
 "lon": -74.70998,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00756382879",
 "00756382880"
@@ -29362,6 +30115,7 @@
 "lon": -74.57388,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00618339179"
 ],
@@ -29399,6 +30153,7 @@
 "lon": -74.51939,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00714943309"
 ],
@@ -29435,6 +30190,7 @@
 "lon": -74.24351,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00729376485"
 ],
@@ -29472,6 +30228,7 @@
 "lon": -74.17408,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00247427998",
 "00247428943"
@@ -29512,6 +30269,7 @@
 "lon": -74.28548,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00015884451"
 ],
@@ -29549,6 +30307,7 @@
 "lon": -74.00482,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12766117170"
 ],
@@ -29587,6 +30346,7 @@
 "lon": -74.17393,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00387208881"
 ],
@@ -29625,6 +30385,7 @@
 "lon": -74.00591,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00289884123"
 ],
@@ -29662,6 +30423,7 @@
 "lon": -74.00844,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12221880448"
 ],
@@ -29699,6 +30461,7 @@
 "lon": -74.00446,
 "n_features": 2,
 "n_buildings": 1,
+"fp_kind": "mixed",
 "osm_ids": [
 "00250052753",
 "12221811811"
@@ -29738,6 +30501,7 @@
 "lon": -74.02526,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00279410762",
 "00279410766"
@@ -29777,6 +30541,7 @@
 "lon": -74.06909,
 "n_features": 3,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00193611211",
 "00193611216",
@@ -29820,6 +30585,7 @@
 "lon": -74.07592,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00193611219"
 ],
@@ -29857,6 +30623,7 @@
 "lon": -74.0724,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00193611192",
 "00714139865"
@@ -29897,6 +30664,7 @@
 "lon": -74.07501,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12471740457"
 ],
@@ -29936,6 +30704,7 @@
 "lon": -74.06527,
 "n_features": 4,
 "n_buildings": 3,
+"fp_kind": "mapped",
 "osm_ids": [
 "00354590432",
 "00451491797",
@@ -29978,6 +30747,7 @@
 "lon": -74.06871,
 "n_features": 2,
 "n_buildings": 2,
+"fp_kind": "mapped",
 "osm_ids": [
 "00193612533",
 "00451497833"
@@ -30018,6 +30788,7 @@
 "lon": -74.03114,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00095782052"
 ],
@@ -30058,6 +30829,7 @@
 "lon": -74.13419,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00452116337"
 ],
@@ -30097,6 +30869,7 @@
 "lon": -74.12675,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460177088"
 ],
@@ -30135,6 +30908,7 @@
 "lon": -74.12451,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00460182351"
 ],
@@ -30174,6 +30948,7 @@
 "lon": -74.14022,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00818790301"
 ],
@@ -30212,6 +30987,7 @@
 "lon": -73.8979,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00802054282"
 ],
@@ -30247,6 +31023,7 @@
 "lon": -73.98749,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01238955720"
 ],
@@ -30286,6 +31063,7 @@
 "lon": -73.97576,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01238955733"
 ],
@@ -30325,6 +31103,7 @@
 "lon": -73.98965,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01383913490"
 ],
@@ -30364,6 +31143,7 @@
 "lon": -72.88335,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00459188725"
 ],
@@ -30400,6 +31180,7 @@
 "lon": -74.15292,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00472761713"
 ],
@@ -30437,6 +31218,7 @@
 "lon": -73.97184,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "01092283612"
 ],
@@ -30474,6 +31256,7 @@
 "lon": -73.51672,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00878795698"
 ],
@@ -30512,6 +31295,7 @@
 "lon": -73.38865,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00571010571"
 ],
@@ -30549,6 +31333,7 @@
 "lon": -73.1473,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00122665255"
 ],
@@ -30585,6 +31370,7 @@
 "lon": -72.80101,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00959969621"
 ],
@@ -30621,6 +31407,7 @@
 "lon": -72.58986,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "08767284091"
 ],
@@ -30660,6 +31447,7 @@
 "lon": -73.75275,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00069827429"
 ],
@@ -30698,6 +31486,7 @@
 "lon": -73.81866,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "12682482760"
 ],
@@ -30737,6 +31526,7 @@
 "lon": -73.7592,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00871694597"
 ],
@@ -30775,6 +31565,7 @@
 "lon": -71.07976,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00029827954"
 ],
@@ -30812,6 +31603,7 @@
 "lon": -71.30442,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00214321737"
 ],
@@ -30850,6 +31642,7 @@
 "lon": -71.2086,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00211832626"
 ],
@@ -30887,6 +31680,7 @@
 "lon": -70.95059,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00589070714"
 ],
@@ -30925,6 +31719,7 @@
 "lon": -70.80804,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00087058670"
 ],
@@ -30961,6 +31756,7 @@
 "lon": -70.95247,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00079056848"
 ],
@@ -30997,6 +31793,7 @@
 "lon": -70.26138,
 "n_features": 1,
 "n_buildings": 0,
+"fp_kind": "point",
 "osm_ids": [
 "07171975407"
 ],
@@ -31035,6 +31832,7 @@
 "lon": -69.92315,
 "n_features": 1,
 "n_buildings": 1,
+"fp_kind": "mapped",
 "osm_ids": [
 "00667796922"
 ],

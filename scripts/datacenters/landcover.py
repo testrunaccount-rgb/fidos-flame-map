@@ -55,8 +55,10 @@ def read_mosaic(W, S, E, N):
                 with rasterio.open(WC_URL.format(tile=_tile_name(lat0, lon0))) as src:
                     win = rasterio.windows.Window(a0 - tc0, b0 - tr0, a1 - a0, b1 - b0)
                     out[b0 - r0:b1 - r0, a0 - c0:a1 - c0] = src.read(1, window=win)
-            except rasterio.errors.RasterioIOError:
-                pass  # ocean-only tiles do not exist; leave as no-data
+            except rasterio.errors.RasterioIOError as e:
+                if "404" not in str(e):
+                    raise  # a failed read is not missing data; screen_atlas retries, then records an error
+                # ocean-only tiles do not exist (HTTP 404); leave as no-data
     return out, Affine(RES, 0, -180 + c0 * RES, 0, -RES, 90 - r0 * RES)
 
 

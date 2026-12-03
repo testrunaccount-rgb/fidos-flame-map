@@ -218,12 +218,16 @@
   .ringlbl.approx{color:#f05252}
   .ringlbl{color:#e3a72f;font-weight:700;font-size:11px;line-height:14px;text-align:center;white-space:nowrap;
       text-shadow:0 0 3px #000,0 0 2px #000}
+  /* phones: brings the report back after "Switch to satellite" stepped aside to show the map */
+  .peekback{display:none;position:absolute;z-index:800;top:50px;right:10px;background:var(--accent);color:#fff;
+      border:0;border-radius:9px;padding:7px 12px;font-size:12px;font-weight:700;cursor:pointer;box-shadow:var(--shadow)}
 
   /* ---------- mobile ---------- */
   #mobtabs{display:none}
   @media (max-width:860px){
     #app{grid-template-columns:1fr;grid-template-rows:52vh 1fr}
-    #side{order:2;border-right:none;border-top:1px solid var(--line)}
+    /* z-index above Leaflet's controls (1000), so the full-screen detail panel isn't painted over by them */
+    #side{order:2;border-right:none;border-top:1px solid var(--line);z-index:1100}
     #mapwrap{order:1}
     header{padding:10px 14px 8px}
     .statgrid{grid-template-columns:repeat(4,1fr);gap:5px}
@@ -308,7 +312,7 @@
           <option value="harm">Reported animal harm only</option>
           <option value="crop">Borders cropland</option>
           <option value="grass">Borders rural grassland</option>
-          <option value="all">All screened data centers</option>
+          <option value="all">All sites on this layer</option>
         </select>
         <select id="dstate"><option value="">All states</option></select>
         <select id="dop"><option value="">All operators</option></select>
@@ -348,6 +352,7 @@
   <div id="mapwrap">
     <div id="map"></div>
     <div class="basetog" id="basetog"><button data-b="map" class="on">Map</button><button data-b="sat">Satellite</button></div>
+    <button class="peekback" id="peekback">← Back to the report</button>
     <div class="legend min" id="legend"></div>
     <div class="mapnote" id="mapnote"></div>
   </div>
@@ -370,6 +375,9 @@ let ROWS=[], selId=null, theme='dark', mode='labs';
 let DC=[], dcMarkers={}, dcSel=null, dcRings=[], Diamond=null;
 const $=id=>document.getElementById(id);
 const esc=s=>(s==null?'':String(s)).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* links in the data-center layer must be http(s) (the labs layer's source list doesn't use this yet) */
+const safeUrl=u=>typeof u==='string'&&/^https?:\/\//i.test(u)?u:'';
+const isPhone=()=>window.matchMedia('(max-width:860px)').matches;
 
 /* ---------------- type normalization (the data has a freeform tail) ---------------- */
 const TYPES={
@@ -472,8 +480,7 @@ function markerStyle(r,sel){
           color:sel?'#ffffff':(r.nviol?'#f05252':'rgba(0,0,0,.55)'),
           weight:sel?2.5:(r.nviol?2:1)};
 }
-function buildMarkers(){
-  canvas=L.canvas({padding:.4});
+function buildMarkers(){ // `canvas` is created in init(), before the map
   for(const r of ROWS){
     const m=L.circleMarker([r.lat,r.lon],{renderer:canvas,...markerStyle(r,false)});
     m.bindTooltip(esc(r.name),{className:'fftip',direction:'top',offset:[0,-6]});
@@ -534,25 +541,50 @@ function renderVerdict(){
   const v=$('verdict');
   if(!origin){v.style.display='none';return;}
   const rad=+$('radius').value;
-  const fmt=d=>d<10?d.toFixed(1):Math.round(d);
-  const labs=ROWS.filter(r=>r._d!=null&&r._d<=rad);
+  const fac=n=>`facilit${n===1?'y':'ies'}`;
+  // Research labs. The count follows the lab filters, as the list does; when filters hide some, say so.
+  const labsAll=ROWS.filter(r=>r._d!=null&&r._d<=rad), labs=labsAll.filter(rowMatches);
+  const nAll=labsAll.length, nLab=labs.length, filtered=nLab!==nAll;
   const nviol=labs.filter(r=>r.nviol).length;
-  const dcs=DC.filter(r=>r.tier!=='none'&&r._d!=null&&r._d<=rad);
-  const nfarm=dcs.filter(r=>r.adj).length, nharm=dcs.filter(r=>r.tier==='harm').length;
-  const near=a=>Math.min(...a.map(r=>r._d));
-  const harmTxt=nharm?`${nharm} with reported animal harm`:'';
-  const labLine=labs.length?`${labs.length} research facilit${labs.length===1?'y':'ies'}`:'no known research facilities';
-  const dcLine=nfarm?`${nfarm} data center${nfarm===1?'':'s'} beside farmland${nharm?` (${harmTxt})`:''}`
-    :nharm?`${nharm} data center${nharm===1?'':'s'} with reported animal harm`:'no data centers beside farmland';
+  const labLine=!nAll?'no known research facilities'
+    :filtered?`${nLab} of ${nAll} research ${fac(nAll)} (matching your lab filters)`:`${nAll} research ${fac(nAll)}`;
+  // Data centers. Sites beside farmland and sites with reported harm are counted separately: a report at an
+  // approximate location is not a farmland-adjacent site, and it is in range when any part of its area is.
+  const inR=r=>r._d!=null&&dcReach(r)<=rad;
+  const farm=DC.filter(r=>r.adj&&inR(r)), nfarm=farm.length, farmHarm=farm.filter(r=>r.tier==='harm').length;
+  const other=DC.filter(r=>!r.adj&&r.tier==='harm'&&inR(r)), nother=other.length, nApprox=other.filter(dcApprox).length;
+  const farmTxt=`${nfarm} data center${nfarm===1?'':'s'} beside farmland`;
+  const farmHarmTxt=!farmHarm?'':nfarm===1?'with reported animal harm':`${farmHarm} with reported animal harm`;
+  const otherTxt=!nother?'':`${nother} ${nfarm?'other ':''}site${nother===1?'':'s'} with reported animal harm`
+    +(!nApprox?'':nApprox<nother?' (some locations approximate)':` (location${nother===1?'':'s'} approximate)`);
+  const dcLine=nfarm?`${farmTxt}${farmHarm?` (${farmHarmTxt})`:''}${nother?` · ${otherTxt}`:''}`
+    :nother?otherTxt:'no data centers beside farmland';
   let h3,p;
   if(mode==='dc'){
-    h3=nfarm?`${nfarm} data center${nfarm===1?'':'s'} beside farmland within ${rad} mi`
-      :nharm?`${nharm} data center${nharm===1?'':'s'} with reported animal harm within ${rad} mi`
+    h3=nfarm?`${farmTxt} within ${rad} mi`
+      :nother?`${nother} site${nother===1?'':'s'} with reported animal harm within ${rad} mi`
       :`No farmland-adjacent data centers within ${rad} mi`;
-    p=`${esc(origin.label)}${dcs.length?` · nearest ${fmt(near(dcs))} mi away${nfarm&&nharm?` · ${harmTxt}`:''}`:''}`;
+    const parts=[esc(origin.label)];
+    if(nfarm){
+      parts.push(`nearest ${fmtMi(Math.min(...farm.map(r=>r._d)))} mi away`);
+      if(farmHarm) parts.push(farmHarmTxt);
+      if(nother) parts.push(`plus ${otherTxt}`);
+    }else if(nother){
+      const n=other.reduce((a,b)=>dcReach(a)<=dcReach(b)?a:b);
+      parts.push(!dcApprox(n)?`nearest ${fmtMi(n._d)} mi away`
+        :dcReach(n)<0.05?'this address is inside the approximate area of the nearest report'
+        :`the nearest report's approximate area begins about ${fmtMi(dcReach(n))} mi away`);
+    }
+    p=parts.join(' · ');
+    // the list below follows the data-center filters; when they narrow it, say how many sites it shows
+    if((DF.view!=='farm'&&DF.view!=='all')||DF.st||DF.op||DF.harm||DF.q){
+      const n=DC.filter(dcMatches).length; p+=` · ${n} site${n===1?'':'s'} match${n===1?'es':''} your filters`;}
   }else{
-    h3=labs.length?`${labs.length} facilit${labs.length===1?'y':'ies'} within ${rad} mi`:`No known facilities within ${rad} mi`;
-    p=`${esc(origin.label)}${labs.length?` · nearest ${fmt(near(labs))} mi away${nviol?` · ${nviol} with recorded AWA violations`:''}`:' — remember: rodent-only labs are often invisible to public records.'}`;
+    h3=!nAll?`No known facilities within ${rad} mi`
+      :filtered?`${nLab} of ${nAll} ${fac(nAll)} within ${rad} mi match${nLab===1?'es':''} your filters`
+      :`${nAll} ${fac(nAll)} within ${rad} mi`;
+    p=`${esc(origin.label)}${nLab?` · nearest ${fmtMi(Math.min(...labs.map(r=>r._d)))} mi away${nviol?` · ${nviol} with recorded AWA violations`:''}`
+      :nAll?'':' — remember: rodent-only labs are often invisible to public records.'}`;
   }
   v.style.display='block';
   v.innerHTML=`<button class="vx" id="vclose" title="Clear screening">✕</button><h3>${h3}</h3><p>${p}</p>
@@ -641,12 +673,13 @@ function openDetail(id,fly){
     ${r.cls!=='D'?`<a href="https://aphis.my.site.com/PublicSearchTool/s/" target="_blank" rel="noopener noreferrer">USDA APHIS search ↗</a>`:''}
   </div></div>`;
   $('dbody').innerHTML=h;
-  $('dbody').scrollTop=0;
   $('detail').classList.add('open');
+  $('dbody').scrollTop=0; // after showing it: a hidden panel ignores this and restores the old offset
   document.querySelectorAll('.item').forEach(el=>el.classList.toggle('sel',el.dataset.id===id));
 }
 function closeDetail(rerender){
   $('detail').classList.remove('open');
+  $('peekback').style.display='none';
   if(mode==='dc'){
     if(dcSel&&dcMarkers[dcSel]){const r=DC.find(x=>x.id===dcSel);dcMarkers[dcSel].setStyle(dcStyle(r,false));}
     dcSel=null; clearRings();
@@ -679,8 +712,9 @@ async function screen(){
 function drawOrigin(){
   if(pin)map.removeLayer(pin); if(ring)map.removeLayer(ring);
   const rad=+$('radius').value;
-  pin=L.marker([origin.lat,origin.lon]).addTo(map);
-  ring=L.circle([origin.lat,origin.lon],{radius:rad*1609.34,color:'var(--accent)',weight:1.4,
+  pin=L.marker([origin.lat,origin.lon],{interactive:false,keyboard:false}).addTo(map);
+  // same canvas as the markers, and not interactive: otherwise the circle takes every click inside it
+  ring=L.circle([origin.lat,origin.lon],{renderer:canvas,interactive:false,radius:rad*1609.34,weight:1.4,
     color:'#ff6d3d',fillColor:'#ff6d3d',fillOpacity:.05}).addTo(map);
   map.fitBounds(ring.getBounds(),{padding:[30,30]});
 }
@@ -787,9 +821,14 @@ const LCC=[['crop','Cropland','#e3a72f'],['grass','Grassland / pasture','#9bbf4a
   ['built','Built-up','#94a3b8'],['snow','Snow / ice','#e2e8f0'],['mangrove','Mangrove','#0f766e'],['moss','Moss / lichen','#a3a380']];
 const DF={q:'',view:'farm',st:'',op:'',harm:'',sort:'harm'};
 const DC_ATTR='sites: PNNL IM3 / <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OSM contributors</a> (ODbL) · © ESA WorldCover';
-const pct=x=>`${Math.round(x||0)}%`;
+const pct1=x=>`${(+x||0).toFixed(1).replace(/\.0$/,'')}%`; // one decimal: never rounds a share up to a threshold
 const fmtMi=d=>d<10?d.toFixed(1):String(Math.round(d));
 const cropQ=r=>((r.lc&&r.lc.q)||{}).crop||0;
+/* Screening distance. A report with an approximate location is an area, not a point: it is in range when
+   any part of that area is, and the distance shown (≈) is to the edge of that area. */
+const dcApprox=r=>r.loc_prec==='area';
+const dcReach=r=>Math.max(0,r._d-(dcApprox(r)?(r.loc_r||0)/1609.34:0)); // miles to the site, or to the edge of its area
+const dcDist=r=>r._d==null?9e9:dcReach(r);
 
 /* canvas diamond marker, so data centers read differently from the round lab markers */
 function initDiamond(){
@@ -832,16 +871,16 @@ function dcMatches(r){
   if(DF.op&&r.op!==DF.op) return false;
   if(DF.harm&&!(r.harms||[]).some(h=>h.t===DF.harm)) return false;
   if(DF.q&&!r._hay.includes(DF.q.toLowerCase())) return false;
-  if(origin&&r._d!=null&&r._d> +$('radius').value) return false;
+  if(origin&&r._d!=null&&dcReach(r)> +$('radius').value) return false;
   return true;
 }
 function dcRows(){
   const rows=DC.filter(dcMatches), s=DF.sort;
   rows.sort((a,b)=>{
-    if(s==='dist'&&origin) return (a._d??9e9)-(b._d??9e9);
+    if(s==='dist'&&origin) return dcDist(a)-dcDist(b);
     if(s==='crop') return cropQ(b)-cropQ(a);
     if(s==='name') return a.name.localeCompare(b.name);
-    return (TIER_ORDER[a.tier]-TIER_ORDER[b.tier])||(origin?(a._d??9e9)-(b._d??9e9):cropQ(b)-cropQ(a));
+    return (TIER_ORDER[a.tier]-TIER_ORDER[b.tier])||(origin?dcDist(a)-dcDist(b):cropQ(b)-cropQ(a));
   });
   return rows;
 }
@@ -872,40 +911,44 @@ function renderDC(){
       <h3><span class="diamond" style="background:${t.color}"></span><span>${esc(r.name)}</span></h3>
       <div class="meta">
         <span>${esc(r.county||r.city||'?')}, ${esc(r.st)}</span>
-        ${origin&&r._d!=null?`<span class="bdg dist">${fmtMi(r._d)} mi</span>`:''}
+        ${origin&&r._d!=null?(dcApprox(r)?`<span class="bdg dist" title="The location is approximate: this is the distance to the edge of the area the report covers">${dcReach(r)<0.05?'inside the area':`≈ ${fmtMi(dcReach(r))} mi`}</span>`
+          :`<span class="bdg dist">${fmtMi(r._d)} mi</span>`):''}
         ${r.tier==='harm'?`<span class="bdg viol">⚠ ${esc(ht.slice(0,2).join(' · ')||'reported harm')}</span>`:''}
         ${r.loc_prec==='area'?'<span class="bdg pend" title="The sources don\'t identify the exact site">approx. location</span>':''}
-        ${q.crop>=1?`<span class="bdg crop">${pct(q.crop)} cropland ≤¼ mi</span>`:''}
-        ${r.adj==='grass'?`<span class="bdg grass">${pct(q.grass)} grassland ≤¼ mi</span>`:''}
+        ${q.crop>=1?`<span class="bdg crop">${pct1(q.crop)} cropland ≤¼ mi</span>`:''}
+        ${r.adj==='grass'?`<span class="bdg grass">${pct1(q.grass)} grassland ≤¼ mi</span>`:''}
         ${r.op?`<span>${esc(r.op)}</span>`:''}
       </div></div>`;
   }).join('')+(rows.length>cap?`<div class="empty">…and ${(rows.length-cap).toLocaleString()} more — refine filters to see them all.</div>`:'');
   list.querySelectorAll('.item').forEach(el=>el.onclick=()=>openDC(el.dataset.id,true));
 }
 function clearRings(){for(const l of dcRings) map.removeLayer(l); dcRings=[];}
-function ringRadius(r){return Math.sqrt(Math.max(r.acres||5,1)*4046.86/Math.PI);} // footprint ≈ circle of equal area
+/* The rings are a guide, not the measured area: land cover is measured outward from the footprint's real
+   outline, while a ring is drawn around the site's centre as if the footprint were a circle of equal area. */
+function ringRadius(r){return Math.sqrt(Math.max(r.acres??5,1)*4046.86/Math.PI);}
 function viewRadius(r){return r.loc_prec==='area'?(r.loc_r||1000):ringRadius(r)+1609.3;}
-function drawRings(r){
+function drawRings(r){ // every circle goes on the markers' canvas and is not interactive (see init)
   clearRings();
   if(r.loc_prec==='area'){ // exact site unknown: show the approximate area instead of distance rings
     const R=r.loc_r||1000;
-    dcRings.push(L.circle([r.lat,r.lon],{radius:R,color:'#f05252',weight:1.4,dashArray:'4 6',
+    dcRings.push(L.circle([r.lat,r.lon],{renderer:canvas,radius:R,color:'#f05252',weight:1.4,dashArray:'4 6',
       fillColor:'#f05252',fillOpacity:.06,interactive:false}).addTo(map));
     dcRings.push(L.marker([r.lat+R/111320,r.lon],{interactive:false,keyboard:false,
       icon:L.divIcon({className:'ringlbl approx',html:'approximate area',iconSize:[110,14],iconAnchor:[55,7]})}).addTo(map));
     return;
   }
   const fr=ringRadius(r);
-  for(const [d,lab] of [[402.3,'¼ mi'],[1609.3,'1 mi']]){
+  for(const [d,lab] of [[402.3,'≈ ¼ mi'],[1609.3,'≈ 1 mi']]){
     const R=fr+d;
-    dcRings.push(L.circle([r.lat,r.lon],{radius:R,color:'#e3a72f',weight:1.4,dashArray:'6 6',fill:false,interactive:false}).addTo(map));
+    dcRings.push(L.circle([r.lat,r.lon],{renderer:canvas,radius:R,color:'#e3a72f',weight:1.4,dashArray:'6 6',fill:false,interactive:false}).addTo(map));
     dcRings.push(L.marker([r.lat+R/111320,r.lon],{interactive:false,keyboard:false,
-      icon:L.divIcon({className:'ringlbl',html:lab,iconSize:[44,14],iconAnchor:[22,7]})}).addTo(map));
+      icon:L.divIcon({className:'ringlbl',html:lab,iconSize:[56,14],iconAnchor:[28,7]})}).addTo(map));
   }
 }
 function srcLink(o){
-  if(!o||!o.u) return o&&o.o?esc(o.o):'';
-  return `<a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.o||o.u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0])}</a>${o.pd?` · ${esc(o.pd)}`:''}`;
+  const u=o&&safeUrl(o.u);
+  if(!u) return o&&o.o?esc(o.o):'';
+  return `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(o.o||u.replace(/^https?:\/\/(www\.)?/i,'').split('/')[0])}</a>${o.pd?` · ${esc(o.pd)}`:''}`;
 }
 function lcBar(sh){
   if(!sh) return '<span style="color:var(--muted)">no land-cover data</span>';
@@ -915,23 +958,44 @@ function lcBlock(r){
   if(r.loc_prec==='area'||!r.lc) return `<p class="prose">The sources don't pin down the exact site, so the land
     around it isn't measured. The dashed circle on the map shows the approximate area${r.loc_r?` (a radius of
     about ${fmtMi(r.loc_r/1609.3)} mi)`:''}. <a href="#" class="tosat">Switch to satellite</a> to look around.</p>`;
-  const lc=r.lc||{}, q=lc.q||{}, mi=lc.mi||{};
+  const lc=r.lc||{}, q=lc.q||{}, mi=lc.mi||{}, R=(window.FFDC&&window.FFDC.rule)||{}, pt=r.fp==='point';
+  // crop_m runs from the footprint edge; where the atlas has only a point, that edge is a nominal 60 m circle
+  const field=lc.crop_m==null?'':pt?`; the nearest field is within about ${esc(lc.crop_m+60)} m of an atlas point`
+    :lc.crop_m<=15?', and fields run right up to the footprint':`; the nearest field is about ${esc(lc.crop_m)} m away`;
+  // a near miss (10%+ cropland, no field within the rule's distance) is decided by the field distance: show it
+  const cropNear=(q.crop||0)>=R.crop_q_pct_with_field, nearF=lc.crop_m==null
+    ?`no cropland field of ${esc(R.min_field_ha)}+ ha lies within about a mile`
+    :`the nearest field of ${esc(R.min_field_ha)}+ ha is about ${esc(pt?lc.crop_m+60:lc.crop_m)} m from ${pt?'an atlas point':'the footprint'}`;
   let v;
-  if(r.adj==='crop') v=`<b style="color:var(--dc-crop)">Borders cropland.</b> ${pct(q.crop)} of the land within a quarter mile of the facility is cropland${lc.crop_m!=null?(lc.crop_m<=15?', and fields run right up to the footprint':`; the nearest field is about ${lc.crop_m} m away`):''}.`;
-  else if(r.adj==='grass') v=`<b style="color:var(--dc-grass)">Borders rural grassland.</b> ${pct(q.grass)} of the land within a quarter mile is open grassland in a largely rural area (≤ 15% built-up within a mile). In farm country that is usually pasture, hay or range — satellite land cover cannot confirm grazing.`;
-  else v=`The land cover here did not meet the farmland-adjacency rule: cropland is ${pct(q.crop)} and grassland ${pct(q.grass)} of the land within a quarter mile.`;
+  if(r.adj==='crop') v=`<b style="color:var(--dc-crop)">Borders cropland.</b> ${pct1(q.crop)} of the area within a quarter mile of the facility is cropland${field}.`;
+  else if(r.adj==='grass') v=`<b style="color:var(--dc-grass)">Borders rural grassland.</b> ${pct1(q.grass)} of the area within a quarter mile is open grassland, in a largely rural setting (${pct1(mi.built)} built-up within a mile; the rule allows up to ${esc(R.grass_max_built_mi_pct)}%). In farm country that is usually pasture, hay or range — satellite land cover cannot confirm grazing.`;
+  else if((q.grass||0)>=R.grass_q_pct&&(mi.built||0)>R.grass_max_built_mi_pct)
+    v=`Not counted as beside farmland. Grassland is ${pct1(q.grass)} of the area within a quarter mile, but ${pct1(mi.built)} of the area within a mile is built-up. That is over the ${esc(R.grass_max_built_mi_pct)}% limit the rule uses for a rural setting, so it isn't counted as possible pasture. Cropland is ${pct1(q.crop)}${cropNear?`, but ${nearF}`:''} (the cropland rule needs ${esc(R.crop_q_pct)}%, or ${esc(R.crop_q_pct_with_field)}% with a field of ${esc(R.min_field_ha)}+ ha within ${esc(R.crop_field_m)} m).`;
+  else v=`Not counted as beside farmland. Within a quarter mile, cropland is ${pct1(q.crop)} of the area${cropNear?`, but ${nearF}`:''} (the rule needs ${esc(R.crop_q_pct)}%, or ${esc(R.crop_q_pct_with_field)}% with a field of ${esc(R.min_field_ha)}+ ha within ${esc(R.crop_field_m)} m) and grassland is ${pct1(q.grass)} (the rule needs ${esc(R.grass_q_pct)}% in a rural setting).`;
+  const fpNote=!r.atlas?' The footprint is estimated.'
+    :pt?' The atlas has only point markers here, so a nominal 60 m circle around each stands in for the footprint.'
+    :r.fp==='mixed'?' The atlas also has point markers here, so a nominal 60 m circle around each is part of the footprint.':'';
   const keys=LCC.filter(([k])=>(q[k]||0)>=1||(mi[k]||0)>=1);
   return `<p class="prose">${v}</p>
     <div class="lcrow"><span>within ¼ mi</span>${lcBar(lc.q)}</div>
     <div class="lcrow"><span>within 1 mi</span>${lcBar(lc.mi)}</div>
-    <div class="lckey">${keys.map(([k,l,c])=>`<span><i style="background:${c}"></i>${l} ${pct(q[k])} · ${pct(mi[k])}</span>`).join('')}</div>
-    <p class="prose" style="color:var(--muted);font-size:11.5px;margin-top:7px">Share of mapped land within ¼ mile · within 1 mile of the facility footprint (ESA WorldCover 2021, 10 m satellite land cover)${r.atlas?'':'; footprint estimated'}. <a href="#" class="tosat">Switch to satellite</a> to see the fields.</p>`;
+    <div class="lckey">${keys.map(([k,l,c])=>`<span><i style="background:${c}"></i>${l} ${pct1(q[k])} · ${pct1(mi[k])}</span>`).join('')}</div>
+    <p class="prose" style="color:var(--muted);font-size:11.5px;margin-top:7px">Shares are of the mapped area (open water included) within ¼ mile · within 1 mile of the facility footprint, from ESA WorldCover 2021 (10 m satellite land cover).${fpNote} The rings on the map are a guide: they are drawn around the site's centre as if the footprint were a circle of the same area. <a href="#" class="tosat">Switch to satellite</a> to see the fields.</p>`;
+}
+function footprintTxt(r){
+  if(r.acres==null) return '';
+  const a=r.acres<0.05?'under 0.1 acres':`~${esc(Number(r.acres).toLocaleString())} acres`;
+  if(!r.atlas) return `${a} (estimated)`;
+  if(r.fp==='point') return 'No mapped outline. The atlas has only point markers for this site, so land cover is measured from a nominal 60 m circle around each.';
+  if(r.fp==='mixed') return `${a} (mapped outline plus a nominal 60 m circle around each atlas point)`;
+  return `${a} (mapped building / campus outline)`;
 }
 function openDC(id,fly){
   const r=DC.find(x=>x.id===id); if(!r) return;
   if(r.tier==='none'&&DF.view!=='all'){DF.view='all';$('dview').value='all';}
   if(dcSel&&dcMarkers[dcSel]){const p=DC.find(x=>x.id===dcSel); if(p) dcMarkers[dcSel].setStyle(dcStyle(p,false));}
   dcSel=id;
+  $('peekback').style.display='none';
   const m=dcMarkers[id];
   if(m){if(!map.hasLayer(m)) m.addTo(map); m.setStyle(dcStyle(r,true)); m.bringToFront();}
   drawRings(r);
@@ -953,7 +1017,7 @@ function openDC(id,fly){
   if(r.note) h+=`<div class="callout">⚠ ${esc(r.note)}</div>`;
   if((r.harms||[]).length){
     h+=`<div class="sec"><h4>What neighbors have reported</h4>
-      <p class="prose" style="color:var(--muted);font-size:11.5px">First-hand accounts as published by the outlets and records cited — <b>reports, not findings</b>. Unless a finding is noted, no veterinarian, court or agency has established that the facility caused them.${r.qchk==='excerpt'?' Quotes were taken from search excerpts of each article; [brackets] replace private names.':''}</p>
+      <p class="prose" style="color:var(--muted);font-size:11.5px">Accounts as published by the outlets and records cited — <b>reports, not findings</b>. Each entry says who gave the account, including where an outlet relays what neighbors said. Unless a finding is noted, we found no veterinarian, court or agency finding that the facility caused them.${r.qchk==='excerpt'?' Quotes were taken from search excerpts of each article; [brackets] replace private names.':''}</p>
       ${r.harms.map(x=>`<div class="harmitem"><div class="ht">${esc(HARM[x.t]||x.t)}${x.sp?` · ${esc(x.sp)}`:''}${x.d?` · ${esc(x.d)}`:''}</div>
         <div>${esc(x.s)}</div>${x.q?`<div class="quote">“${esc(x.q)}”</div>`:''}<div class="hsrc">${srcLink(x)}</div></div>`).join('')}
     </div>`;
@@ -970,11 +1034,11 @@ function openDC(id,fly){
     ${kv('Operator',esc(r.operator||''))}
     ${kv('Parent',esc(r.parent||''))}
     ${kv('Location',esc(r.loc||''))}
-    ${kv('Footprint',r.acres?`~${Number(r.acres).toLocaleString()} acres ${r.atlas?'(mapped buildings / campus)':'(estimated)'}`:'')}
-    ${kv('Buildings mapped',r.atlas&&r.nb?String(r.nb):'')}
+    ${kv('Footprint',footprintTxt(r))}
+    ${kv('Buildings mapped',r.atlas&&r.nb?esc(r.nb):'')}
     ${kv('Also mapped as',(r.names||[]).filter(n=>n!==r.name).map(esc).join(' · '))}
   </div></div>`;
-  const src=[...new Set([...(r.src||[]),...[r.harms,r.noise,r.actions,r.resp].flatMap(a=>(a||[]).map(x=>x.u))].filter(Boolean))];
+  const src=[...new Set([...(r.src||[]),...[r.harms,r.noise,r.actions,r.resp].flatMap(a=>(a||[]).map(x=>x.u))].filter(safeUrl))];
   h+=`<div class="sec"><h4>Record provenance</h4><div class="kv">
     ${kv('Location',r.atlas?'PNNL IM3 Open Source Data Center Atlas (from OpenStreetMap)':esc(r.loc_src||'curated from the sources below'))}
     ${kv('Land cover','ESA WorldCover 2021 v200 (10 m)')}
@@ -987,25 +1051,27 @@ function openDC(id,fly){
     <a href="https://www.openstreetmap.org/?mlat=${r.lat}&amp;mlon=${r.lon}#map=15/${r.lat}/${r.lon}" target="_blank" rel="noopener noreferrer">OpenStreetMap ↗</a>
   </div></div>`;
   $('dbody').innerHTML=h;
-  $('dbody').scrollTop=0;
   $('detail').classList.add('open');
+  $('dbody').scrollTop=0; // after showing it: a hidden panel ignores this and restores the old offset
   document.querySelectorAll('.item').forEach(el=>el.classList.toggle('sel',el.dataset.id===id));
 }
 function dcMethodologyHTML(){
   const D=window.FFDC, c=D.counts||{}, R=D.rule||{}, ev=D.evidence||[], uv=D.unverified||[];
   const nAdj=k=>DC.filter(r=>r.adj===k).length, nApprox=DC.filter(r=>r.loc_prec==='area').length;
-  const cite=o=>o.u?` <a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.o||'source')}</a>${o.pd?` · ${esc(o.pd)}`:''}`
+  const cite=o=>safeUrl(o.u)?` <a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.o||'source')}</a>${o.pd?` · ${esc(o.pd)}`:''}`
     :o.o?` <span style="color:var(--muted)">(${esc(o.o)})</span>`:'';
+  const nPoint=DC.filter(r=>r.atlas&&r.fp==='point').length, nMixed=DC.filter(r=>r.atlas&&r.fp==='mixed').length;
   return `
   <p><b>Data centers × farmland</b> maps U.S. data centers — cloud, AI and crypto-mining — built directly
   beside agricultural land, and the places where neighbors have publicly reported that a facility is
-  harming their animals: frightened and agitated livestock and pets, hens that stopped laying, animal deaths.</p>
+  harming animals: frightened and agitated livestock and pets, hens that stopped laying, animal deaths.</p>
   <p>No verified report of livestock <b>stillbirths</b> tied to a specific data center has been found so far —
   see <i>Claims we could not verify</i> below. If you have one documented by a news outlet or a public
   record, it belongs on this map.</p>
-  <div class="warn"><b>Read every report as a report.</b> Entries marked with a red diamond are first-hand
-  accounts published by news outlets or in public records (lawsuits, hearings). They are <b>allegations, not
-  findings</b>: unless a record says so, no veterinarian, court or agency has established that the facility
+  <div class="warn"><b>Read every report as a report.</b> Entries marked with a red diamond are accounts
+  published by news outlets or in public records (lawsuits, hearings). Most are first-hand; where an outlet
+  relays what neighbors said, or doesn't identify the exact site, the entry says so. They are <b>allegations, not
+  findings</b>: unless a record says so, we found no veterinarian, court or agency finding that the facility
   caused the harm described. They are mapped because they are on the public record — and because the people
   and animals living beside these sites have few other ways to be heard.</div>
   <h3>What's in it right now</h3>
@@ -1013,7 +1079,7 @@ function dcMethodologyHTML(){
     <tr><td>Data-center sites screened</td><td><b>${(D.n_screened||0).toLocaleString()}</b> — every U.S. site in the PNNL IM3 Open Source Data Center Atlas</td></tr>
     <tr><td>Border cropland</td><td><b>${nAdj('crop')}</b></td></tr>
     <tr><td>Border rural grassland (possible pasture / range)</td><td><b>${nAdj('grass')}</b></td></tr>
-    <tr><td>With published reports of animal harm</td><td><b>${c.harm||0}</b>${nApprox?` — ${nApprox} at an approximate location, because the sources don't identify the exact site`:''}</td></tr>
+    <tr><td>With published reports of animal harm</td><td><b>${c.harm||0}</b>${nApprox?` — ${nApprox} at an approximate location, because the sources don't identify the exact site. Those ${nApprox} are added to the atlas's sites and are not screened for land cover.`:''}</td></tr>
     <tr><td>Generated</td><td>${esc(D.generated)}${D.reports_reviewed?` · reports reviewed ${esc(D.reports_reviewed)}`:''}</td></tr>
   </table>
   <h3>How “beside farmland” is measured</h3>
@@ -1023,22 +1089,25 @@ function dcMethodologyHTML(){
         Buildings within ~100 m of each other are merged into one site.</li>
     <li><b>Land cover.</b> <a href="https://esa-worldcover.org/" target="_blank" rel="noopener noreferrer">ESA WorldCover 2021</a>
         (10 m satellite land cover) is measured outward from each site's mapped footprint — within ¼ mile and
-        within 1 mile.</li>
-    <li><b>Borders cropland</b> when cropland is at least ${R.crop_q_pct}% of the land within ¼ mile — or a field of
-        ${R.min_field_ha}+ hectares lies within ${R.crop_field_m} m and cropland is at least ${R.crop_q_pct_with_field}% within ¼ mile.</li>
-    <li><b>Borders rural grassland</b> when grassland is at least ${R.grass_q_pct}% of the land within ¼ mile and the
-        area is no more than ${R.grass_max_built_mi_pct}% built-up within a mile. In farm country that is usually
-        pasture, hay or range, but a satellite cannot see whether animals graze there — so it is labeled
-        “possible pasture.”</li>
+        within 1 mile. Each share is a share of the mapped area, open water included.${nPoint?` At ${nPoint} sites the
+        atlas has only point markers, so a nominal 60 m circle around each stands in for the footprint.`:''}${nMixed?` At ${nMixed}
+        more, such circles are added to the mapped outlines.`:''} The rings drawn on the
+        map are a guide: they circle the site's centre as if the footprint were a circle of the same area.</li>
+    <li><b>Borders cropland</b> when cropland is at least ${esc(R.crop_q_pct)}% of the area within ¼ mile — or a field of
+        ${esc(R.min_field_ha)}+ hectares lies within ${esc(R.crop_field_m)} m and cropland is at least ${esc(R.crop_q_pct_with_field)}% within ¼ mile.</li>
+    <li><b>Borders rural grassland</b> when the site doesn't border cropland, grassland is at least ${esc(R.grass_q_pct)}% of
+        the area within ¼ mile, and no more than ${esc(R.grass_max_built_mi_pct)}% of the area within a mile is built-up.
+        In farm country that is usually pasture, hay or range, but a satellite cannot see whether animals graze
+        there — so it is labeled “possible pasture.”</li>
   </ol>
   <h3>How animal-harm reports are vetted</h3>
   <ul>
     <li>Only accounts published by a named news outlet or in a public record (court filing, public hearing,
         government document) — not anonymous social-media posts.</li>
-    <li>Each entry carries a short verbatim quote, the outlet, the date and a link, so anyone can check it.</li>
-    <li>Private individuals are described by role (“a neighboring goat owner”), never named — the same scope
+    <li>Each entry carries a short quote, the outlet, the date and a link, so anyone can check it.</li>
+    <li>Private individuals are described by role (“a neighboring farmer”), never named — the same scope
         line the research-facility registry enforces.</li>
-    <li>Company responses and denials are included where they were reported, and so are neighbors who
+    <li>Company responses and denials are included where we found them, and so are neighbors who
         say their animals were not affected.</li>
     <li>“Sourcing: high / medium / low” rates how well an account is documented (several outlets, a lawsuit,
         a regulator) — <i>not</i> how likely it is that the facility caused the harm.</li>
@@ -1100,7 +1169,7 @@ function renderLegend(){
       <div class="lbody">${['harm','crop','grass','none'].map(k=>
         `<div class="lrow"><span class="diamond" style="background:${DCT[k].color}"></span>${DCT[k].label}</div>`).join('')}
         <div class="lrow"><span class="diamond" style="background:transparent;outline:1.5px dashed ${DCT.harm.color};outline-offset:-1px"></span>Approximate location</div>
-        <div class="lrow" style="margin-top:4px"><span style="display:inline-block;width:14px;border-top:2px dashed #e3a72f"></span>¼-mile &amp; 1-mile rings</div></div>`;
+        <div class="lrow" style="margin-top:4px"><span style="display:inline-block;width:14px;border-top:2px dashed #e3a72f"></span>¼-mile &amp; 1-mile rings (approx.)</div></div>`;
   }else{
     const tcount={};
     for(const r of ROWS) tcount[r._t]=(tcount[r._t]||0)+1;
@@ -1121,7 +1190,7 @@ function renderChrome(){
       Mice, rats &amp; birds are AWA-exempt, so this map is a <i>floor, not a ceiling</i>.
       <a href="#" id="aboutlink">Methodology &amp; caveats</a>`;
   $('mapnote').innerHTML=mode==='dc'
-    ?`<b>Read carefully:</b> red diamonds mark sites where neighbors have publicly reported harm to their
+    ?`<b>Read carefully:</b> red diamonds mark sites where neighbors have publicly reported harm to
       animals — accounts cited to news &amp; public records, not veterinary findings. Farmland adjacency is
       measured from satellite land cover. OpenStreetMap misses many rural sites: absence is not evidence of absence.`
     :`<b>Data caveat:</b> the Animal Welfare Act exempts mice, rats &amp; birds
@@ -1139,7 +1208,7 @@ function setSortOptions(){
 }
 function setMode(m){
   if(m===mode||(m==='dc'&&!DC.length)) return;
-  if($('detail').classList.contains('open')) closeDetail(false);
+  if($('detail').classList.contains('open')||dcSel) closeDetail(false); // dcSel alone: a phone showing the map
   if(mode==='dc') DF.q=$('q').value.trim(); else F.q=$('q').value.trim();
   mode=m;
   document.querySelectorAll('.modetab').forEach(b=>{const on=b.dataset.mode===m;
@@ -1178,6 +1247,7 @@ function openAbout(e){
   $('mtitle').textContent=mode==='dc'?'About the data centers × farmland layer':'About this dataset';
   $('mbody').innerHTML=mode==='dc'?dcMethodologyHTML():methodologyHTML();
   $('modalback').classList.add('open');
+  $('modalback').scrollTop=0; // the backdrop is the scroller; start each methodology at its top
   const ms=$('mswitch');
   if(ms) ms.onclick=ev=>{ev.preventDefault();$('modalback').classList.remove('open');setMode(mode==='dc'?'labs':'dc');openAbout();};
 }
@@ -1186,6 +1256,8 @@ function initDC(){
   if(!D||!D.sites||!D.sites.length){document.querySelector('.modetab[data-mode="dc"]').disabled=true;return;}
   initDiamond();
   DC=D.sites;
+  if(!Array.isArray(DC)||DC.some(r=>!r||!Number.isFinite(r.lat)||!Number.isFinite(r.lon)))
+    throw new Error('a site has no valid coordinates');
   for(const r of DC){
     r._d=null;
     r._hay=[r.name,r.operator,r.op,r.county,r.city,r.st,(r.names||[]).join(' '),(r.animals||[]).join(' ')]
@@ -1214,7 +1286,18 @@ function initDC(){
     Object.assign(DF,{q:'',view:'farm',st:'',op:'',harm:'',sort:origin?'dist':'harm'});
     $('q').value='';$('dview').value='farm';$('dstate').value='';$('dop').value='';$('dharm').value='';
     $('sortsel').value=DF.sort;render();};
-  $('dbody').addEventListener('click',e=>{const a=e.target.closest('.tosat');if(a){e.preventDefault();setBase('sat');}});
+  $('dbody').addEventListener('click',e=>{const a=e.target.closest('.tosat');if(a){e.preventDefault();setBase('sat');peekMap();}});
+  $('peekback').onclick=()=>{if(dcSel){$('detail').classList.add('open');$('peekback').style.display='none';}};
+}
+/* On a phone the report covers the whole screen, so the rings and the satellite view would never be seen.
+   "Switch to satellite" therefore steps the report aside: the site stays selected with its rings, and a
+   button on the map brings the report back. */
+function peekMap(){
+  if(!isPhone()||!dcSel) return;
+  const r=DC.find(x=>x.id===dcSel); if(!r) return;
+  $('detail').classList.remove('open');
+  $('peekback').style.display='block';
+  map.fitBounds(L.latLng(r.lat,r.lon).toBounds(2*viewRadius(r)),{padding:[24,24]});
 }
 
 /* ---------------- boot ---------------- */
@@ -1229,11 +1312,21 @@ function init(){
   try{const t=localStorage.getItem('ff_theme'); if(t) theme=t;}catch(e){}
   setTheme(theme);
 
-  map=L.map('map',{zoomControl:true,preferCanvas:true,worldCopyJump:true}).setView([38.5,-96.5],5);
+  // One canvas for every vector layer: markers, rings and the screening circle. A layer drawn on any other
+  // renderer makes Leaflet stack a second canvas over this one, and the top canvas swallows every click and
+  // hover meant for the markers underneath. Making it the map's default renderer covers layers added later.
+  canvas=L.canvas({padding:.4});
+  map=L.map('map',{zoomControl:true,preferCanvas:true,renderer:canvas,worldCopyJump:true}).setView([38.5,-96.5],5);
   tiles=L.tileLayer(tileURL(),{attribution:'© OpenStreetMap · © CARTO · data: USDA APHIS, NIH RePORTER',
     subdomains:'abcd',maxZoom:19}).addTo(map);
   buildMarkers();
-  initDC();
+  try{initDC();}
+  catch(e){ // a malformed data-center record must not take the research-labs layer down with it
+    console.error('data-center layer disabled:',e);
+    DC=[]; dcMarkers={};
+    document.querySelector('.modetab[data-mode="dc"]').disabled=true;
+    $('tabn-dc').textContent='unavailable';
+  }
   $('tabn-labs').textContent=`${ROWS.length.toLocaleString()} facilities`;
   renderStats();
 
@@ -1288,11 +1381,12 @@ function init(){
   // permalink restore: #f=<lab id> · #dc=<data-center id> · #layer=dc
   const hsh=location.hash;
   const mdc=hsh.match(/#dc=([^&]+)/), mfa=hsh.match(/#f=([^&]+)/);
+  const dec=s=>{try{return decodeURIComponent(s);}catch(e){return null;}}; // a mangled link opens the map, no error
   if(DC.length&&(mdc||/#layer=dc/.test(hsh))){
     setMode('dc');
-    if(mdc){const id=decodeURIComponent(mdc[1]); if(DC.some(r=>r.id===id)) openDC(id,true);}
-  }else if(mfa){const id=decodeURIComponent(mfa[1]);
-    if(ROWS.some(r=>r.id===id)){openDetail(id,true);}}
+    if(mdc){const id=dec(mdc[1]); if(id&&DC.some(r=>r.id===id)) openDC(id,true);}
+  }else if(mfa){const id=dec(mfa[1]);
+    if(id&&ROWS.some(r=>r.id===id)){openDetail(id,true);}}
 }
 
 /* Boot at the very end, after every declaration is initialized (TDZ lesson). */

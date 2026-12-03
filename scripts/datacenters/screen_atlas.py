@@ -4,7 +4,9 @@ Input : IM3 Open Source Data Center Atlas GeoPackage (PNNL; derived from OpenStr
 Output: data/dc_screen.json — one record per physical site with ESA WorldCover land-cover metrics.
 
 Sites: atlas features (points, buildings, campuses) whose footprints lie within ~100 m of each
-other are merged into one site (points get a nominal 60 m-radius footprint).
+other are merged into one site. A point has no mapped outline, so it gets a nominal 60 m-radius
+footprint. fp_kind says what a site's footprint is made of: "mapped" (outlines only), "mixed"
+(outlines plus nominal circles for points) or "point" (nominal circles only).
 
 usage: python scripts/datacenters/screen_atlas.py path/to/im3_open_source_data_center_atlas_v2026.02.09.gpkg
 """
@@ -47,6 +49,9 @@ for sid, grp in atlas.groupby("site"):
         "st": pick(grp.state_abb), "county": pick(grp.county),
         "lat": round(c.y, 5), "lon": round(c.x, 5),
         "n_features": int(len(grp)), "n_buildings": int((grp.layer == "building").sum()),
+        # what the footprint is made of: outlines only, outlines plus point circles, or point circles only
+        "fp_kind": (lambda pt: "point" if pt.all() else "mixed" if pt.any() else "mapped")(
+            alb.geom_type.loc[grp.index] == "Point"),
         "osm_ids": sorted(set(grp.id.astype(str)))[:40],
         "names": sorted({n for n in grp.name if isinstance(n, str) and n.strip()})[:12],
         "_foot": foot_ll,
@@ -71,5 +76,5 @@ with ThreadPoolExecutor(max_workers=6) as ex:
 for s in sites:
     s.pop("_foot")
 sites.sort(key=lambda s: s["sid"])
-json.dump({"source": GPKG.rsplit("/", 1)[-1], "join_m": JOIN_M, "sites": sites}, open(OUT, "w"), indent=0)
+json.dump({"source": GPKG.rsplit("/", 1)[-1], "join_m": JOIN_M, "sites": sites}, open(OUT, "w", encoding="utf-8"), indent=0)
 print("wrote", OUT, len(sites), "sites", f"{time.time()-t0:.0f}s", file=sys.stderr)
