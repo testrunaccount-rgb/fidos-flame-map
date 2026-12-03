@@ -4,7 +4,8 @@ Input : IM3 Open Source Data Center Atlas GeoPackage (PNNL; derived from OpenStr
 Output: data/dc_screen.json — one record per physical site with ESA WorldCover land-cover metrics.
 
 Sites: atlas features (points, buildings, campuses) whose footprints lie within ~100 m of each
-other are merged into one site. A point has no mapped outline, so it gets a nominal 60 m-radius
+other are merged into one site, chaining through neighbours; a multi-part campus is one feature, so all
+of it, and everything near any of its parts, is one site. A point has no mapped outline, so it gets a nominal 60 m-radius
 footprint. fp_kind says what a site's footprint is made of: "mapped" (outlines only), "mixed"
 (outlines plus nominal circles for points) or "point" (nominal circles only).
 
@@ -12,14 +13,16 @@ usage: python scripts/datacenters/screen_atlas.py path/to/im3_open_source_data_c
 """
 import json, sys, collections, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-import geopandas as gpd, pandas as pd
+import geopandas as gpd, numpy as np, pandas as pd
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
 from shapely.ops import unary_union
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from landcover import measure
 
 GPKG = sys.argv[1]
 OUT = sys.argv[2] if len(sys.argv) > 2 else "data/dc_screen.json"
-JOIN_M = 50  # buffer per side -> features within ~100 m merge
+JOIN_M = 50  # features within 2 x JOIN_M (~100 m) of each other merge into one site
 
 parts = []
 for lyr in ("point", "building", "campus"):
@@ -29,9 +32,12 @@ atlas = atlas.drop_duplicates(subset=["layer", "id"]).reset_index(drop=True)  # 
 
 alb = atlas.to_crs(5070)
 fp = alb.geometry.where(alb.geom_type != "Point", alb.geometry.buffer(60))
-blobs = gpd.GeoDataFrame(geometry=list(getattr(u := fp.buffer(JOIN_M).union_all(), "geoms", [u])), crs=5070)
-atlas["site"] = gpd.sjoin(gpd.GeoDataFrame(geometry=fp.representative_point(), crs=5070), blobs,
-                          how="left", predicate="within")["index_right"].values
+# Link every pair of features whose footprints lie within 2 x JOIN_M of each other; each connected group
+# is one site. Grouping whole features matters for multi-part campuses: assigning features to merged
+# buffer areas instead split Project Alluvion, whose two parts lie 127 m apart, into two sites.
+i, j = fp.sindex.query(fp, predicate="dwithin", distance=2 * JOIN_M)
+atlas["site"] = connected_components(coo_matrix((np.ones(len(i)), (i, j)), shape=(len(fp), len(fp))),
+                                     directed=False)[1]
 
 def pick(vals):
     vals = [v for v in vals if isinstance(v, str) and v.strip()]

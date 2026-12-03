@@ -4,7 +4,7 @@ These scripts build the map's second layer: U.S. data centers built beside farml
 
 | File | What it is |
 | --- | --- |
-| `screen_atlas.py` | Measures the land cover around every site in the PNNL IM3 Open Source Data Center Atlas and writes `data/dc_screen.json`. Each atlas point gets a nominal 60 m circle as its footprint, and `fp_kind` records what a site's footprint is made of: `"mapped"` (building or campus outlines only), `"mixed"` (outlines plus point circles) or `"point"` (point circles only). |
+| `screen_atlas.py` | Measures the land cover around every site in the PNNL IM3 Open Source Data Center Atlas and writes `data/dc_screen.json`. Atlas features within about 100 m of each other are merged into one site; a campus mapped in several parts stays one site. Each atlas point gets a nominal 60 m circle as its footprint, and `fp_kind` records what a site's footprint is made of: `"mapped"` (building or campus outlines only), `"mixed"` (outlines plus point circles) or `"point"` (point circles only). |
 | `landcover.py` | Reads ESA WorldCover 2021 (10 m) from its public S3 GeoTIFFs. It returns the land-cover shares within ¼ mile and 1 mile of a footprint, and the distance to the nearest cropland field of 2 ha or more. |
 | `build_layer.py` | Checks `data/dc_reports.json`, classifies each site and merges the reports. Writes `datacenters_data.js`, which the map loads, and `datacenters_farmland.csv`, the public download. It stops with a list of problems if a report is malformed, and stops if a site's land cover could not be measured. |
 

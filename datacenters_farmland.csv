@@ -15,14 +15,13 @@ osm-916046040,crop,cropland,Unnamed data center,,CO,Arapahoe County,39.72948,-10
 osm-438078069,crop,cropland,Altoona Meta Data Center,Meta,IA,Polk County,41.66969,-93.51144,609.5,mapped building or campus outline,42.0,24.0,18.4,50.0,20.2,14.9,7,,,,,,,,yes,site
 osm-1318322780,crop,cropland,Apple,Apple,IA,Dallas County,41.61685,-93.9244,7.2,mapped building or campus outline,49.8,34.3,8.9,83.1,10.0,4.6,7,,,,,,,,yes,site
 osm-1226436454,crop,cropland,CyrusOne OCB1 Council Bluffs,CyrusOne,IA,Pottawattamie County,41.21221,-95.87802,8.8,mapped building or campus outline,64.2,14.0,10.6,33.2,22.8,16.5,7,,,,,,,,yes,site
+osm-191655977,crop,cropland,Google,Google,IA,Pottawattamie County,41.22166,-95.8645,52.9,mapped building or campus outline,16.3,33.7,39.1,14.1,26.5,33.2,84,,,,,,,,yes,site
 osm-1073720219,crop,cropland,Google,Google,IA,Pottawattamie County,41.17263,-95.80261,11.6,mapped building or campus outline,20.8,30.4,38.3,50.7,27.7,9.2,74,,,,,,,,yes,site
 osm-1287260560,crop,cropland,Google,Google,IA,Pottawattamie County,41.1736,-95.79043,13.6,mapped building or campus outline,72.4,15.6,8.3,41.8,23.8,7.3,7,,,,,,,,yes,site
-osm-191655977,crop,cropland,Google,Google,IA,Pottawattamie County,41.22166,-95.8645,52.9,mapped building or campus outline,16.3,33.7,39.1,14.1,26.5,33.2,84,,,,,,,,yes,site
-osm-1173569101,crop,cropland,Microsoft,Microsoft,IA,Dallas County,41.53339,-93.86345,23.0,mapped building or campus outline,68.0,14.8,0.4,47.6,16.8,2.0,7,,,,,,,,yes,site
 osm-438077632,crop,cropland,Microsoft,Microsoft,IA,Dallas County,41.54032,-93.82744,9.9,mapped building or campus outline,23.2,37.7,10.5,26.6,31.1,8.4,42,,,,,,,,yes,site
+osm-1173569101,crop,cropland,Microsoft,Microsoft,IA,Dallas County,41.53339,-93.86345,23.0,mapped building or campus outline,68.0,14.8,0.4,47.6,16.8,2.0,7,,,,,,,,yes,site
 osm-13924557,crop,cropland,Project Alluvion,Microsoft,IA,Polk County,41.51597,-93.71183,256.2,mapped building or campus outline,25.1,45.6,11.6,34.1,37.9,6.9,35,,,,,,,,yes,site
 osm-830885773,crop,cropland,Project Osmium,Microsoft,IA,Warren County,41.49787,-93.78838,96.0,mapped building or campus outline,59.4,20.0,5.9,43.1,28.1,4.5,7,,,,,,,,yes,site
-osm-1368776076,crop,cropland,Unnamed data center,,IA,Polk County,41.51534,-93.72061,23.9,mapped building or campus outline,20.1,53.8,11.3,32.0,39.5,9.4,7,,,,,,,,yes,site
 osm-1178649864,crop,cropland,Meta Kuna Data Center,Meta,ID,Ada County,43.46314,-116.26751,365.9,mapped building or campus outline,24.6,71.7,0.8,16.5,78.5,0.7,7,,,,,,,,yes,site
 osm-199252950,crop,cropland,CyrusOne Chicago Aurora CME,CyrusOne,IL,DuPage County,41.79671,-88.2436,11.1,mapped building or campus outline,10.3,35.4,31.3,5.9,27.4,36.4,74,,,,,,,,yes,site
 osm-1019770124,crop,cropland,DeKalb Meta Data Center,Meta,IL,DeKalb County,41.88904,-88.72857,293.6,mapped building or campus outline,94.2,2.4,2.9,79.7,9.2,6.9,7,,,,,,,,yes,site
@@ -36,8 +35,8 @@ osm-1126774147,crop,cropland,Meta Kansas City Data Center,Meta,MO,Clay County,39
 osm-1422191450,crop,cropland,Applied Digital / Ellendale Data Center,Applied Digital,ND,Dickey County,46.01355,-98.57244,62.1,mapped building or campus outline,71.1,22.8,4.0,74.0,22.7,1.1,6,,,,,,,,yes,site
 osm-1092757323,crop,cropland,Compute North,,NE,Buffalo County,40.72592,-99.03833,8.2,mapped building or campus outline,71.1,24.4,1.8,76.3,14.7,6.8,7,,,,,,,,yes,site
 osm-421273622,crop,cropland,Fidelity,Fidelity,NE,Sarpy County,41.16547,-96.08339,0.9,mapped building or campus outline,57.5,18.6,4.4,27.6,34.9,22.0,113,,,,,,,,yes,site
-osm-1237494981,crop,cropland,Google,Google,NE,Sarpy County,41.13439,-96.15591,6.8,mapped building or campus outline,48.2,21.3,16.6,42.3,27.7,15.0,7,,,,,,,,yes,site
 osm-844394357,crop,cropland,Google,Google,NE,Sarpy County,41.13494,-96.14498,10.2,mapped building or campus outline,20.8,34.1,12.2,41.1,29.0,14.5,119,,,,,,,,yes,site
+osm-1237494981,crop,cropland,Google,Google,NE,Sarpy County,41.13439,-96.15591,6.8,mapped building or campus outline,48.2,21.3,16.6,42.3,27.7,15.0,7,,,,,,,,yes,site
 osm-1312801354,crop,cropland,Google,Google,NE,Sarpy County,41.13791,-96.15143,6.8,mapped building or campus outline,23.4,29.2,24.8,36.4,30.8,18.6,7,,,,,,,,yes,site
 osm-1339825480,crop,cropland,Google,Google,NE,Douglas County,41.34258,-96.09133,492.7,mapped building or campus outline,49.5,22.0,17.9,43.7,29.2,10.2,7,,,,,,,,yes,site
 osm-714941629,crop,cropland,Sarpy Meta Data Center,Meta,NE,Sarpy County,41.11882,-96.14055,459.0,mapped building or campus outline,55.3,25.4,6.7,66.6,18.6,4.5,7,,,,,,,,yes,site
@@ -45,13 +44,13 @@ osm-942557184,crop,cropland,Travelers Insurance,Travelers Insurance,NE,Sarpy Cou
 osm-79056848,crop,cropland,University of New Hampshire data center,University of New Hampshire,NH,Strafford County,43.14362,-70.95247,0.7,mapped building or campus outline,12.8,32.0,27.2,8.1,16.3,10.6,42,,,,,,,,yes,site
 osm-1020374278,crop,cropland,Amazon New Albany: Jug and Beach Road,Amazon Web Services,OH,Licking County,40.09941,-82.7514,46.3,mapped building or campus outline,30.8,28.5,11.6,32.6,25.4,9.4,7,,,,,,,,yes,site
 osm-821081357,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.10177,-83.19957,17.1,mapped building or campus outline,37.2,31.6,19.5,60.3,19.7,10.4,46,,,,,,,,yes,site
+osm-1252196802,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Licking County,40.09438,-82.73181,16.3,mapped building or campus outline,27.1,46.2,1.0,30.2,28.5,9.9,74,,,,,,,,yes,site
+osm-1252196803,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Licking County,40.09221,-82.72749,5.2,mapped building or campus outline,16.8,47.5,2.0,31.3,29.2,8.3,7,,,,,,,,yes,site
 osm-1252196805,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Union County,40.11813,-83.20182,23.6,mapped building or campus outline,85.0,4.8,1.0,48.0,23.8,17.7,7,,,,,,,,yes,site
+osm-1252196808,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.04975,-83.17553,20.2,mapped building or campus outline,45.1,27.4,9.5,18.3,38.2,24.1,7,,,,,,,,yes,site
 osm-1280344148,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Union County,40.13495,-83.21432,10.2,mapped building or campus outline,69.9,5.1,5.1,48.2,22.1,10.5,7,,,,,,,,yes,site
 osm-1386016642,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.01642,-83.12586,4.9,mapped building or campus outline,21.4,8.2,11.0,2.7,20.2,48.2,70,,,,,,,,yes,site
 osm-1386016643,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.02095,-83.12463,14.0,mapped building or campus outline,10.5,15.9,23.3,2.2,21.0,45.6,7,,,,,,,,yes,site
-osm-1252196808,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.04975,-83.17553,20.2,mapped building or campus outline,45.1,27.4,9.5,18.3,38.2,24.1,7,,,,,,,,yes,site
-osm-1252196803,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Licking County,40.09221,-82.72749,5.2,mapped building or campus outline,16.8,47.5,2.0,31.3,29.2,8.3,7,,,,,,,,yes,site
-osm-1252196802,crop,cropland,Amazon Web Services,Amazon Web Services,OH,Licking County,40.09438,-82.73181,16.3,mapped building or campus outline,27.1,46.2,1.0,30.2,28.5,9.9,74,,,,,,,,yes,site
 osm-1252196824,crop,cropland,Google,Google,OH,Fairfield County,39.72401,-82.69113,6.6,mapped building or campus outline,76.7,6.2,0.1,50.7,23.8,4.3,7,,,,,,,,yes,site
 osm-844391357,crop,cropland,Google Data Center,Google,OH,Licking County,40.05827,-82.76593,537.8,mapped building or campus outline,23.3,32.9,4.4,25.5,28.5,4.2,7,,,,,,,,yes,site
 osm-1252196814,crop,cropland,"Google Lockbourne, OH",Google,OH,Franklin County,39.84875,-82.99616,263.1,mapped building or campus outline,38.8,28.8,14.7,24.1,21.3,10.5,7,,,,,,,,yes,site
@@ -63,12 +62,12 @@ osm-1411056682,crop,cropland,Oppidan data center,Oppidan,OH,Franklin County,40.0
 osm-723117951,crop,cropland,STACK New Albany,,OH,Franklin County,40.10635,-82.80075,12.9,mapped building or campus outline,14.3,37.8,20.1,11.3,39.9,14.1,46,,,,,,,,yes,site
 osm-1427613544,crop,cropland,Vantage Building 1,Vantage,OH,Licking County,40.10066,-82.7471,16.2,mapped building or campus outline,36.2,13.8,5.6,36.1,25.2,9.3,7,,,,,,,,yes,site
 osm-1387080629,crop,cropland,Unnamed data center,,OK,Muskogee County,35.56813,-95.51242,2.6,mapped building or campus outline,22.6,64.1,0.9,7.0,55.3,0.7,8,,,,,,,,yes,site
+osm-1252196816,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Morrow County,45.86048,-119.60512,19.8,mapped building or campus outline,41.6,38.0,0,59.0,28.5,2.2,71,,,,,,,,yes,site
+osm-1252196820,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.92059,-119.22933,20.4,mapped building or campus outline,13.7,84.4,0,2.0,65.9,0.3,6,,,,,,,,yes,site
+osm-1280344153,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.88152,-119.34099,15.1,mapped building or campus outline,68.4,28.4,2.2,55.6,32.3,4.8,6,,,,,,,,yes,site
 osm-1280344157,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Morrow County,45.81932,-119.63416,19.5,mapped building or campus outline,78.5,15.8,0.6,65.6,27.3,2.2,6,,,,,,,,yes,site
 osm-1386017490,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Morrow County,45.85241,-119.61967,9.7,mapped building or campus outline,53.8,30.8,8.5,37.1,39.9,6.0,6,,,,,,,,yes,site
 osm-1386017495,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.80895,-119.26861,9.7,mapped building or campus outline,62.8,29.9,5.9,19.6,51.4,16.9,6,,,,,,,,yes,site
-osm-1280344153,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.88152,-119.34099,15.1,mapped building or campus outline,68.4,28.4,2.2,55.6,32.3,4.8,6,,,,,,,,yes,site
-osm-1252196820,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.92059,-119.22933,20.4,mapped building or campus outline,13.7,84.4,0,2.0,65.9,0.3,6,,,,,,,,yes,site
-osm-1252196816,crop,cropland,Amazon Web Services,Amazon Web Services,OR,Morrow County,45.86048,-119.60512,19.8,mapped building or campus outline,41.6,38.0,0,59.0,28.5,2.2,71,,,,,,,,yes,site
 osm-460070145,crop,cropland,Amazon Web Services us-west-2,Amazon Web Services,OR,Morrow County,45.85266,-119.63005,14.6,mapped building or campus outline,39.4,29.6,12.8,32.8,42.9,5.9,45,,,,,,,,yes,site
 osm-729192992,crop,cropland,QTS Data Center Bld 1,Quality Technology Services,OR,Washington County,45.55898,-122.93347,27.1,mapped building or campus outline,16.2,43.2,22.8,23.3,28.5,28.3,6,,,,,,,,yes,site
 osm-1465196735,crop,cropland,QTS North HIL3 North Building,Quality Technology Services,OR,Washington County,45.57203,-122.91849,4.0,mapped building or campus outline,51.7,22.2,14.1,36.0,27.2,20.0,6,,,,,,,,yes,site
@@ -87,8 +86,8 @@ osm-714120969,crop,cropland,DataBank Plano Data Center,,TX,Collin County,33.0875
 osm-1426525184,crop,cropland,Google,Google,TX,Ellis County,32.53899,-96.79317,6.6,mapped building or campus outline,52.0,8.9,0.5,18.1,44.1,12.8,8,,,,,,,,yes,site
 osm-1081973944,crop,cropland,QTS San Antonio II,Quality Technology Services,TX,Bexar County,29.44916,-98.65314,3.2,mapped building or campus outline,14.2,35.9,37.6,2.3,23.1,49.0,8,,,,,,,,yes,site
 osm-1317733642,crop,cropland,Digital Realty Northern Virginia IAD44,Digital Realty,VA,Loudoun County,38.96086,-77.49143,9.2,mapped building or campus outline,35.3,21.6,8.8,5.1,33.8,18.0,7,,,,,,,,yes,site
-osm-1287260553,crop,cropland,Google,Google,VA,Prince William County,38.77442,-77.58563,6.7,mapped building or campus outline,20.2,3.9,0.4,3.0,14.0,18.0,7,,,,,,,,yes,site
 osm-1252196815,crop,cropland,Google,Google,VA,Prince William County,38.77612,-77.58252,6.7,mapped building or campus outline,21.0,4.7,1.4,4.3,15.1,17.1,7,,,,,,,,yes,site
+osm-1287260553,crop,cropland,Google,Google,VA,Prince William County,38.77442,-77.58563,6.7,mapped building or campus outline,20.2,3.9,0.4,3.0,14.0,18.0,7,,,,,,,,yes,site
 osm-693385812,crop,cropland,Google Data Center,Google,VA,Loudoun County,38.94277,-77.52625,49.2,mapped building or campus outline,18.2,27.2,17.9,3.0,21.4,20.9,7,,,,,,,,yes,site
 osm-19787207,crop,cropland,Microsoft Data Center 1,Microsoft,VA,Prince William County,38.80119,-77.58288,11.4,mapped building or campus outline,10.2,8.5,17.5,3.8,18.6,19.0,7,,,,,,,,yes,site
 osm-460167186,crop,cropland,Intergate Columbia,Sabey Data Centers,WA,Douglas County,47.40759,-120.19173,63.6,mapped building or campus outline,10.3,63.8,9.5,8.4,52.3,12.0,46,,,,,,,,yes,site
@@ -116,9 +115,9 @@ osm-405034574,grass,rural grassland,Verizon,,NE,Douglas County,41.33842,-96.0285
 osm-758580536,grass,rural grassland,Vital Records,,NJ,Somerset County,40.52807,-74.68282,0.2,mapped building or campus outline,13.5,41.7,1.5,18.8,35.3,3.0,175,,,,,,,,yes,site
 osm-578412815,grass,rural grassland,Meta Los Lunas Data Center,Meta,NM,Valencia County,34.83023,-106.7799,501.2,mapped building or campus outline,0,47.9,8.0,0.0,50.4,12.7,,,,,,,,,yes,site
 osm-1116775094,grass,rural grassland,Switch Tahoe Reno - The Citadel Campus,Switch,NV,Storey County,39.51407,-119.47613,17.0,mapped outline plus a nominal 60 m circle around each atlas point,0,46.2,11.0,0,73.1,7.6,,,,,,,,,yes,site
-osm-1320683840,grass,rural grassland,Unnamed data center,,NV,Storey County,39.51152,-119.48331,9.0,mapped building or campus outline,0,55.6,3.5,0,74.6,5.5,,,,,,,,,yes,site
 osm-1116775095,grass,rural grassland,Unnamed data center,,NV,Storey County,39.51387,-119.48485,6.8,mapped building or campus outline,0,51.6,4.6,0,72.1,7.2,,,,,,,,,yes,site
 osm-1210199365,grass,rural grassland,Unnamed data center,,NV,Washoe County,39.57034,-119.53658,8.3,mapped building or campus outline,0,44.3,5.5,0,48.3,6.1,,,,,,,,,yes,site
+osm-1320683840,grass,rural grassland,Unnamed data center,,NV,Storey County,39.51152,-119.48331,9.0,mapped building or campus outline,0,55.6,3.5,0,74.6,5.5,,,,,,,,,yes,site
 osm-1319724559,grass,rural grassland,Unnamed data center,,OH,Delaware County,40.22452,-83.04586,7.1,mapped building or campus outline,2.8,63.0,7.5,15.7,30.7,8.4,250,,,,,,,,yes,site
 osm-726150321,grass,rural grassland,Choctaw Nation of Oklahoma Data Center,Choctaw Nation of oklahoma,OK,Bryan County,33.97172,-96.40285,0.3,mapped building or campus outline,1.1,62.2,20.2,2.8,60.7,12.9,1339,,,,,,,,yes,site
 osm-460070135,grass,rural grassland,Amazon PDX2,Amazon Web Services,OR,Umatilla County,45.91699,-119.2678,9.8,mapped building or campus outline,3.1,57.2,17.2,1.3,73.9,10.4,913,,,,,,,,yes,site
@@ -162,8 +161,8 @@ osm-210917861,none,none,Data Storage Centers,,AZ,Maricopa County,33.42169,-112.0
 osm-10798644674,none,none,DataPro USA Web Development,,AZ,Maricopa County,33.61166,-111.91398,2.8,nominal 60 m circle around each atlas point,0,1.1,78.7,0.0,0.8,79.4,,,,,,,,,yes,site
 osm-220518160,none,none,Digital Realty Data Center,Digital Realty,AZ,Maricopa County,33.34465,-111.89923,1.6,mapped building or campus outline,0,1.0,63.3,0.2,3.2,69.7,,,,,,,,,yes,site
 osm-300952513,none,none,Digital Realty Phoenix PHX15,Digital Realty,AZ,Maricopa County,33.27526,-111.88652,7.9,mapped building or campus outline,1.5,7.2,53.0,4.1,17.8,47.9,291,,,,,,,,yes,site
-osm-1042260902,none,none,DirecTV data center,DirecTV,AZ,Cochise County,31.97267,-110.30475,0.2,mapped building or campus outline,0.1,8.9,25.7,0.0,7.0,31.3,,,,,,,,,yes,site
 osm-843314844,none,none,DirecTV data center,DirecTV,AZ,Pima County,32.09271,-110.78742,0.3,mapped building or campus outline,0.2,2.4,10.7,0.1,2.2,33.7,,,,,,,,,yes,site
+osm-1042260902,none,none,DirecTV data center,DirecTV,AZ,Cochise County,31.97267,-110.30475,0.2,mapped building or campus outline,0.1,8.9,25.7,0.0,7.0,31.3,,,,,,,,,yes,site
 osm-11666916913,none,none,EdgeConneX Data Center,EdgeConneX,AZ,Maricopa County,33.39559,-111.97008,2.8,nominal 60 m circle around each atlas point,0,0.2,82.9,0.1,2.4,76.3,,,,,,,,,yes,site
 osm-1015704066,none,none,EdgeConneX PHX02 Data Center,EdgeConneX,AZ,Maricopa County,33.35201,-111.64753,15.0,mapped building or campus outline,1.9,3.6,12.8,0.8,13.0,25.5,,,,,,,,,yes,site
 osm-808979618,none,none,EdgeCore Digital,Meta,AZ,Maricopa County,33.34366,-111.62949,377.4,mapped building or campus outline,0.4,11.6,11.4,0.7,9.3,23.4,1408,,,,,,,,yes,site
@@ -251,8 +250,8 @@ osm-8897151054,none,none,San Jose Colocation Center,CoreSite,CA,Santa Clara Coun
 osm-424945845,none,none,Serverfarm - LAX1,Serverfarm LLC.,CA,Los Angeles County,33.92174,-118.38644,2.7,mapped building or campus outline,0.0,2.3,90.4,0.4,4.3,86.1,1200,,,,,,,,yes,site
 osm-209087373,none,none,Silicon Valley SJC31,Digital Realty,CA,Santa Clara County,37.37157,-121.94776,6.9,mapped building or campus outline,1.6,6.7,86.3,2.3,5.0,84.8,594,,,,,,,,yes,site
 osm-492699069,none,none,TPx Colocation Datacenter,TPx Communications,CA,Orange County,33.70751,-117.8441,0.9,mapped building or campus outline,0.6,12.1,83.2,1.4,11.5,79.5,,,,,,,,,yes,site
-osm-451413811,none,none,Unnamed data center,,CA,Santa Clara County,37.33364,-121.88798,2.3,mapped building or campus outline,0,0.5,92.3,0.1,1.4,82.0,,,,,,,,,yes,site
 osm-209105766,none,none,Unnamed data center,,CA,Santa Clara County,37.37978,-121.94991,0.4,mapped building or campus outline,0,0.7,94.2,1.1,5.2,83.9,1424,,,,,,,,yes,site
+osm-451413811,none,none,Unnamed data center,,CA,Santa Clara County,37.33364,-121.88798,2.3,mapped building or campus outline,0,0.5,92.3,0.1,1.4,82.0,,,,,,,,,yes,site
 osm-930540164,none,none,Unnamed data center,,CA,San Diego County,33.1536,-117.23885,0.3,mapped building or campus outline,0,2.9,50.9,0.0,9.2,53.4,,,,,,,,,yes,site
 osm-1314010354,none,none,Vantage Santa Clara CA2,Vantage Data Centers,CA,Santa Clara County,37.36403,-121.94684,3.0,mapped building or campus outline,0,0.1,96.9,2.7,4.6,83.0,679,,,,,,,,yes,site
 osm-384310259,none,none,XO Fremont,XO,CA,Alameda County,37.47534,-121.92211,1.5,mapped building or campus outline,0.0,1.3,89.0,0.4,22.1,68.8,,,,,,,,,yes,site
@@ -285,11 +284,11 @@ osm-1085608797,none,none,Flexential Tampa - North,Flexential,FL,Hillsborough Cou
 osm-12112380995,none,none,Flexential Tampa - West,Flexential,FL,Hillsborough County,28.0373,-82.53998,2.8,nominal 60 m circle around each atlas point,0.1,6.4,41.2,0.0,8.0,43.6,,,,,,,,,yes,site
 osm-429782814,none,none,HiPerGator,University of Florida,FL,Alachua County,29.67279,-82.29978,2.9,mapped outline plus a nominal 60 m circle around each atlas point,0,10.1,48.9,0.1,9.8,20.4,,,,,,,,,yes,site
 osm-435518280,none,none,NAP of the Americas,,FL,Miami-Dade County,25.78238,-80.19308,2.8,mapped building or campus outline,0,3.6,87.5,0.1,5.1,64.6,,,,,,,,,yes,site
-osm-3406476814,none,none,NocRoom Miami IT Services,,FL,Miami-Dade County,25.64656,-80.42343,2.8,nominal 60 m circle around each atlas point,0,51.7,45.9,1.4,34.9,49.3,1215,,,,,,,,yes,site
 osm-3406467087,none,none,NocRoom Miami IT Services,,FL,Miami-Dade County,25.79155,-80.31775,2.8,nominal 60 m circle around each atlas point,0,12.1,70.6,0.0,11.5,78.5,,,,,,,,,yes,site
+osm-3406476814,none,none,NocRoom Miami IT Services,,FL,Miami-Dade County,25.64656,-80.42343,2.8,nominal 60 m circle around each atlas point,0,51.7,45.9,1.4,34.9,49.3,1215,,,,,,,,yes,site
 osm-1017518460,none,none,T-Mobile Everglades MSO Data Center,,FL,Broward County,26.185,-80.28692,1.1,mapped building or campus outline,0,7.1,76.5,0.0,10.7,52.4,,,,,,,,,yes,site
-osm-609126465,none,none,Unnamed data center,,FL,Orange County,28.61747,-81.39344,2.5,mapped building or campus outline,0.1,8.6,31.9,0.1,8.1,38.0,,,,,,,,,yes,site
 osm-435531451,none,none,Unnamed data center,,FL,Miami-Dade County,25.79754,-80.23003,0.4,mapped building or campus outline,0,1.7,93.5,0.0,3.8,81.5,,,,,,,,,yes,site
+osm-609126465,none,none,Unnamed data center,,FL,Orange County,28.61747,-81.39344,2.5,mapped building or campus outline,0.1,8.6,31.9,0.1,8.1,38.0,,,,,,,,,yes,site
 osm-635022480,none,none,Ascent - Atlanta Data Center,Ascent,GA,Fulton County,34.05714,-84.27302,13.7,mapped building or campus outline,0.0,8.6,38.5,0.3,7.7,37.3,,,,,,,,,yes,site
 osm-8109664813,none,none,Atlanta ATL13,Digital Realty,GA,Fulton County,33.75575,-84.39133,4.5,nominal 60 m circle around each atlas point,0,1.0,93.8,0.1,6.3,80.7,,,,,,,,,yes,site
 osm-713410334,none,none,Centersquare Atlanta ATL1,,GA,Douglas County,33.74423,-84.58122,5.7,mapped building or campus outline,0.0,8.8,23.1,0.1,6.9,45.3,1642,,,,,,,,yes,site
@@ -352,9 +351,9 @@ osm-152449872,none,none,Serverfarm CH1,Serverfarm,IL,Cook County,41.87094,-87.64
 osm-383545769,none,none,Skybox Chicago I,Skybox,IL,Cook County,41.99367,-87.97352,4.0,mapped building or campus outline,1.4,8.5,82.5,1.2,8.2,76.6,319,,,,,,,,yes,site
 osm-863162820,none,none,Stream Chicago II,Stream,IL,Cook County,41.99912,-87.95776,5.0,mapped building or campus outline,0,4.0,94.1,1.2,4.4,89.9,760,,,,,,,,yes,site
 osm-1219083552,none,none,T5 Chicago II,T5 Data Centers,IL,Cook County,42.02308,-87.9742,6.3,mapped building or campus outline,0.7,15.2,53.7,0.3,13.0,62.2,,,,,,,,,yes,site
+osm-343593591,none,none,Unnamed data center,,IL,DuPage County,41.90535,-88.21951,0.3,mapped building or campus outline,5.1,22.5,44.8,8.8,22.2,31.2,296,,,,,,,,yes,site
 osm-1133944585,none,none,Unnamed data center,,IL,Madison County,38.81056,-89.9487,0.0,mapped building or campus outline,0.0,12.9,46.5,0.1,11.9,19.6,2087,,,,,,,,yes,site
 osm-1426146790,none,none,Unnamed data center,,IL,DuPage County,41.79538,-88.24692,3.9,mapped building or campus outline,5.6,32.8,37.2,5.9,28.1,35.3,240,,,,,,,,yes,site
-osm-343593591,none,none,Unnamed data center,,IL,DuPage County,41.90535,-88.21951,0.3,mapped building or campus outline,5.1,22.5,44.8,8.8,22.2,31.2,296,,,,,,,,yes,site
 osm-317466755,none,none,VISA,VISA,IL,Lake County,42.21676,-87.95285,1.3,mapped building or campus outline,0.0,24.4,66.8,2.1,27.0,34.8,1288,,,,,,,,yes,site
 osm-10945121336,none,none,West Monroe,,IL,Cook County,41.88053,-87.63594,2.8,nominal 60 m circle around each atlas point,0,1.8,78.2,0.2,3.6,83.2,1469,,,,,,,,yes,site
 osm-978934687,none,none,Digital Crossroad,Digital Crossroad,IN,Lake County,41.70742,-87.52019,2.7,mapped building or campus outline,0.9,2.7,38.5,0.8,5.4,36.2,1383,,,,,,,,yes,site
@@ -408,10 +407,10 @@ osm-1371348227,none,none,CenturyLink,,MO,Caldwell County,39.74405,-93.99738,0.0,
 osm-617511179,none,none,Genome Data Center,Washington University in St. Louis,MO,St. Louis city,38.63657,-90.25539,0.6,mapped building or campus outline,0.1,0.9,86.6,0.1,9.9,71.0,,,,,,,,,yes,site
 osm-9861806598,none,none,Netrality Data Centers,,MO,Jackson County,39.10104,-94.57998,5.6,nominal 60 m circle around each atlas point,0.3,4.2,88.2,0.2,8.5,74.1,2002,,,,,,,,yes,site
 osm-42323063,none,none,Netrality Data Centers,,MO,St. Louis city,38.62952,-90.19679,1.1,mapped building or campus outline,0.0,3.4,86.3,0.5,7.9,75.5,,,,,,,,,yes,site
-osm-288909509,none,none,Unnamed data center,,MO,Platte County,39.29012,-94.68505,0.7,mapped building or campus outline,2.4,65.2,21.6,9.4,33.8,36.1,613,,,,,,,,yes,site
 osm-195165330,none,none,Unnamed data center,,MO,Platte County,39.2906,-94.67586,1.4,mapped building or campus outline,0,26.5,68.0,9.9,34.8,31.9,648,,,,,,,,yes,site
 osm-195165354,none,none,Unnamed data center,,MO,Platte County,39.29566,-94.67347,5.5,mapped building or campus outline,4.3,39.0,39.1,14.6,32.2,29.4,234,,,,,,,,yes,site
 osm-195169261,none,none,Unnamed data center,,MO,Platte County,39.30241,-94.68479,1.2,mapped building or campus outline,10.1,30.7,46.3,11.3,34.8,34.1,204,,,,,,,,yes,site
+osm-288909509,none,none,Unnamed data center,,MO,Platte County,39.29012,-94.68505,0.7,mapped building or campus outline,2.4,65.2,21.6,9.4,33.8,36.1,613,,,,,,,,yes,site
 osm-1077131079,none,none,xAI Macrohardrr,xAI,MS,DeSoto County,34.99349,-90.03417,18.7,mapped building or campus outline,1.0,19.2,22.7,0.6,21.1,21.1,,,,,,,,,yes,site
 osm-1417637306,none,none,State of Montana Data Center,State of Montana,MT,Custer County,46.4069,-105.82064,0.2,mapped building or campus outline,9.1,46.2,35.9,11.3,38.2,34.2,68,,,,,,,,yes,site
 osm-10567817971,none,none,Brandaleone Lab for Data and Visualization,Duke Libraries,NC,Durham County,36.0031,-78.93853,2.8,nominal 60 m circle around each atlas point,0.0,4.0,56.2,0.0,7.4,37.9,,,,,,,,,yes,site
@@ -442,8 +441,8 @@ osm-12708029111,none,none,501 West,,NJ,Mercer County,40.31556,-74.66885,2.8,nomi
 osm-459188722,none,none,Apollo Cable Landing Station,Apollo,NJ,Monmouth County,40.15704,-74.10158,0.6,mapped building or campus outline,0.0,22.3,26.4,0.7,27.2,10.3,1584,,,,,,,,yes,site
 osm-460182335,none,none,BNY Mellon Somerset,,NJ,Somerset County,40.53602,-74.55341,2.8,mapped building or campus outline,7.9,26.7,41.2,3.1,23.0,32.9,219,,,,,,,,yes,site
 osm-452116337,none,none,BT Radianz: 492 River Road,bt,NJ,Essex County,40.82145,-74.13419,2.5,mapped building or campus outline,0,5.4,38.5,0.0,4.4,53.1,,,,,,,,,yes,site
-osm-204460835,none,none,Barclays Datacenter,Barclays,NJ,Middlesex County,40.54724,-74.45974,8.1,mapped building or campus outline,0.0,19.0,26.6,0.2,24.9,33.3,,,,,,,,,yes,site
 osm-15884451,none,none,Barclays Datacenter,Barclays,NJ,Union County,40.64375,-74.28548,2.2,mapped building or campus outline,0,5.5,56.9,0.1,4.8,34.9,,,,,,,,,yes,site
+osm-204460835,none,none,Barclays Datacenter,Barclays,NJ,Middlesex County,40.54724,-74.45974,8.1,mapped building or campus outline,0.0,19.0,26.6,0.2,24.9,33.3,,,,,,,,,yes,site
 osm-193612533,none,none,Centersquare NYC3 Data Center,Centersquare,NJ,Hudson County,40.78674,-74.06871,5.6,mapped building or campus outline,0,6.4,85.8,0.0,6.0,55.7,,,,,,,,,yes,site
 osm-354590432,none,none,CoreSite Secaucus Campus,CoreSite,NJ,Hudson County,40.78433,-74.06527,10.1,mapped building or campus outline,0.1,5.2,75.8,0.0,6.3,59.6,,,,,,,,,yes,site
 osm-818790301,none,none,Credit Suisse: Clifton Data Center,,NJ,Passaic County,40.83345,-74.14022,3.2,mapped building or campus outline,0.0,27.5,40.1,0.0,9.2,47.5,,,,,,,,,yes,site
@@ -468,9 +467,9 @@ osm-362662493,none,none,QTS Piscataway Data Center,Quality Technology Services,N
 osm-998933389,none,none,Rackspace Belmont NYC2,,NJ,Somerset County,40.54084,-74.53749,1.3,mapped building or campus outline,0.1,18.7,45.0,0.3,15.7,36.6,1593,,,,,,,,yes,site
 osm-989352911,none,none,Rackspace Somerset NYC1,,NJ,Somerset County,40.54342,-74.53839,6.4,mapped building or campus outline,0.0,14.6,43.2,0.9,14.8,34.5,1313,,,,,,,,yes,site
 osm-607483487,none,none,Unnamed data center,,NJ,Gloucester County,39.83093,-75.19532,0.9,mapped building or campus outline,0.3,28.5,44.3,4.3,19.1,27.9,912,,,,,,,,yes,site
-osm-936368014,none,none,Unnamed data center,,NJ,Somerset County,40.52421,-74.54802,6.5,mapped building or campus outline,0,15.5,29.9,2.6,21.9,26.9,1209,,,,,,,,yes,site
-osm-756382879,none,none,Unnamed data center,,NJ,Somerset County,40.59962,-74.70998,1.7,mapped building or campus outline,1.0,19.5,26.0,1.2,14.3,19.7,788,,,,,,,,yes,site
 osm-729376485,none,none,Unnamed data center,,NJ,Middlesex County,40.58434,-74.24351,3.7,mapped building or campus outline,0.0,10.4,70.0,0.2,11.6,64.7,,,,,,,,,yes,site
+osm-756382879,none,none,Unnamed data center,,NJ,Somerset County,40.59962,-74.70998,1.7,mapped building or campus outline,1.0,19.5,26.0,1.2,14.3,19.7,788,,,,,,,,yes,site
+osm-936368014,none,none,Unnamed data center,,NJ,Somerset County,40.52421,-74.54802,6.5,mapped building or campus outline,0,15.5,29.9,2.6,21.9,26.9,1209,,,,,,,,yes,site
 osm-2744301,none,none,Verizon,Equinix,NJ,Middlesex County,40.54449,-74.4961,3.9,mapped building or campus outline,0.2,13.3,52.5,0.1,12.7,22.4,,,,,,,,,yes,site
 osm-761185667,none,none,Verizon Wireless NE Headquarters,,NJ,Somerset County,40.55569,-74.7056,3.6,mapped building or campus outline,18.3,28.4,19.9,14.5,22.5,10.6,132,,,,,,,,yes,site
 osm-187574082,none,none,Verizon Wireline Network Building,,NJ,Middlesex County,40.4949,-74.44309,0.7,mapped building or campus outline,0.4,7.3,79.9,0.1,7.0,51.6,,,,,,,,,yes,site
@@ -483,8 +482,8 @@ osm-169170979,none,none,Molina Healthcare,,NM,Bernalillo County,34.99545,-106.61
 osm-6625492701,none,none,Oso Grande,Oso Grande,NM,Bernalillo County,35.0925,-106.65367,2.8,nominal 60 m circle around each atlas point,0,0.6,94.0,0.0,1.9,89.3,,,,,,,,,yes,site
 osm-1825907839,none,none,Southwest Cyberport,,NM,Bernalillo County,35.10329,-106.58935,2.8,nominal 60 m circle around each atlas point,0,0.1,90.4,0,0.5,92.2,,,,,,,,,yes,site
 osm-12387534800,none,none,UNM Data Center,UNM,NM,Bernalillo County,35.08674,-106.61535,2.8,nominal 60 m circle around each atlas point,0,3.3,92.9,0,2.7,87.7,,,,,,,,,yes,site
-osm-254756938,none,none,CenturyLink,Lumen Technologies,NV,Clark County,36.14372,-115.08339,1.1,mapped building or campus outline,0,0.6,88.8,0,0.5,90.3,,,,,,,,,yes,site
 osm-1013396352,none,none,CenturyLink,,NV,Clark County,36.183,-115.06267,0.3,mapped building or campus outline,0,0,87.7,0.0,1.9,89.1,,,,,,,,,yes,site
+osm-254756938,none,none,CenturyLink,Lumen Technologies,NV,Clark County,36.14372,-115.08339,1.1,mapped building or campus outline,0,0.6,88.8,0,0.5,90.3,,,,,,,,,yes,site
 osm-1034475557,none,none,DataBank Las Vegas LAS1,,NV,Clark County,36.05973,-115.14721,1.3,mapped building or campus outline,0,0.0,90.1,0.0,0.5,87.6,,,,,,,,,yes,site
 osm-13311012216,none,none,Fiberhub LAS1,Fiberhub,NV,Clark County,36.06594,-115.13988,2.8,nominal 60 m circle around each atlas point,0,0,92.5,0.0,0.3,88.8,,,,,,,,,yes,site
 osm-1379421123,none,none,Flexential Las Vegas - Downtown,Flexential,NV,Clark County,36.16864,-115.14314,0.0,mapped building or campus outline,0,0.1,94.6,0.0,0.2,90.4,,,,,,,,,yes,site
@@ -513,8 +512,8 @@ osm-247427998,none,none,Merrill Lynch Data Center,Merrill Lynch,NY,Richmond Coun
 osm-930043986,none,none,SU Green Data Center,Syracuse University,NY,Onondaga County,43.01208,-76.11593,0.3,mapped building or campus outline,0.8,28.5,26.5,2.3,24.9,20.2,1071,,,,,,,,yes,site
 osm-871694597,none,none,Turnkey Internet,,NY,Albany County,42.74544,-73.7592,0.2,mapped building or campus outline,0.1,5.8,55.7,0.3,12.5,32.9,,,,,,,,,yes,site
 osm-1109643936,none,none,US Bitcoin data center,US Bitcoin,NY,Niagara County,43.08206,-79.03072,1.4,mapped building or campus outline,1.2,24.9,64.7,0.9,16.3,38.5,,,,,,,,,yes,site
-osm-916148870,none,none,Unnamed data center,,NY,Erie County,43.04498,-78.74921,1.0,mapped building or campus outline,0.6,37.7,31.5,9.6,19.9,13.7,381,,,,,,,,yes,site
 osm-802054282,none,none,Unnamed data center,,NY,Westchester County,40.95127,-73.8979,0.3,mapped building or campus outline,0,6.8,24.8,0.0,1.6,28.7,,,,,,,,,yes,site
+osm-916148870,none,none,Unnamed data center,,NY,Erie County,43.04498,-78.74921,1.0,mapped building or campus outline,0.6,37.7,31.5,9.6,19.9,13.7,381,,,,,,,,yes,site
 osm-1092283612,none,none,Unnamed data center,,NY,Rockland County,41.05233,-73.97184,6.0,mapped building or campus outline,4.9,25.1,21.0,0.5,15.4,11.2,166,,,,,,,,yes,site
 osm-1238955733,none,none,fifteenfortyseven CSR ORNY1,fifteenfortyseven Critical Systems Realty,NY,Rockland County,41.03448,-73.97576,3.5,mapped building or campus outline,0.0,11.5,33.6,0.3,11.5,13.4,1479,,,,,,,,yes,site
 osm-383796776,none,none,Aligned Data Centers data center,Aligned Data Centers,OH,Erie County,41.43243,-82.71903,14.5,mapped building or campus outline,1.1,29.4,47.7,16.2,24.6,33.3,403,,,,,,,,yes,site
@@ -531,9 +530,9 @@ osm-491914767,none,none,H5 Data Center,,OH,Cuyahoga County,41.50636,-81.6836,1.6
 osm-1238705019,none,none,Involta Independence,,OH,Cuyahoga County,41.36106,-81.6328,0.6,mapped building or campus outline,0,23.3,30.8,0.0,23.4,14.3,,,,,,,,,yes,site
 osm-1278541792,none,none,Involta-Akron,,OH,Summit County,41.05743,-81.52197,1.4,mapped building or campus outline,0.2,21.0,56.8,0.2,13.9,47.2,,,,,,,,,yes,site
 osm-923148801,none,none,Lumen Cleveland,,OH,Cuyahoga County,41.50507,-81.65778,0.7,mapped building or campus outline,0,2.2,94.5,0.1,11.9,69.7,,,,,,,,,yes,site
-osm-1252196813,none,none,Meta New Albany Data Center,Meta,OH,Licking County,40.06038,-82.75099,14.0,mapped building or campus outline,15.1,19.5,7.2,37.2,25.7,5.7,203,,,,,,,,yes,site
-osm-802160675,none,none,Meta New Albany Data Center,Meta,OH,Licking County,40.06527,-82.74891,15.2,mapped building or campus outline,17.5,20.8,17.7,35.6,25.5,6.6,152,,,,,,,,yes,site
 osm-671301768,none,none,Meta New Albany Data Center,Meta,OH,Licking County,40.06841,-82.75034,15.2,mapped building or campus outline,17.6,27.9,18.8,33.7,26.9,7.3,105,,,,,,,,yes,site
+osm-802160675,none,none,Meta New Albany Data Center,Meta,OH,Licking County,40.06527,-82.74891,15.2,mapped building or campus outline,17.5,20.8,17.7,35.6,25.5,6.6,152,,,,,,,,yes,site
+osm-1252196813,none,none,Meta New Albany Data Center,Meta,OH,Licking County,40.06038,-82.75099,14.0,mapped building or campus outline,15.1,19.5,7.2,37.2,25.7,5.7,203,,,,,,,,yes,site
 osm-1292169104,none,none,T5@Cleveland,T5 Data Centers,OH,Cuyahoga County,41.44249,-81.80285,22.4,mapped building or campus outline,0.0,13.6,57.5,0.1,10.0,57.6,,,,,,,,,yes,site
 osm-547156394,none,none,TJX Corporate Techno,,OH,Franklin County,40.10382,-82.81022,3.1,mapped building or campus outline,7.4,41.5,38.0,11.4,32.2,24.3,183,,,,,,,,yes,site
 osm-36897140,none,none,Unnamed data center,,OH,Hamilton County,39.29405,-84.41211,0.3,mapped building or campus outline,0.1,29.9,50.9,0.4,18.4,54.1,,,,,,,,,yes,site
@@ -583,10 +582,10 @@ osm-942604537,none,none,Flexential Nashville - Franklin,Flexential,TN,Williamson
 osm-10648552506,none,none,Frontier (supercomputer),Oak Ridge National Laboratory,TN,Roane County,35.92951,-84.31057,2.8,nominal 60 m circle around each atlas point,0.0,14.6,43.6,0.0,11.5,12.5,,,,,,,,,yes,site
 osm-1459680304,none,none,Newrays Two LLC Mining,,TN,Henry County,36.32703,-88.32007,2.0,mapped building or campus outline,0.0,28.2,3.6,1.4,14.1,3.2,1054,,,,,,,,yes,site
 osm-819981908,none,none,TierPoint,,TN,Williamson County,35.92451,-86.85569,6.6,mapped building or campus outline,0.1,24.6,24.3,1.1,22.3,21.1,796,,,,,,,,yes,site
-osm-826001605,none,none,Unnamed data center,,TN,Williamson County,36.02322,-86.79153,42.1,mapped building or campus outline,0.1,23.1,35.2,0.4,30.8,24.8,,,,,,,,,yes,site
-osm-819981888,none,none,Unnamed data center,,TN,Davidson County,36.03268,-86.6378,2.1,mapped building or campus outline,0.4,30.0,27.9,1.8,15.1,18.8,497,,,,,,,,yes,site
 osm-533842335,none,none,Unnamed data center,,TN,Davidson County,36.14048,-86.76415,0.2,mapped building or campus outline,0.1,5.4,66.6,0.6,10.6,61.6,652,,,,,,,,yes,site
+osm-819981888,none,none,Unnamed data center,,TN,Davidson County,36.03268,-86.6378,2.1,mapped building or campus outline,0.4,30.0,27.9,1.8,15.1,18.8,497,,,,,,,,yes,site
 osm-904453635,none,none,Unnamed data center,,TN,Grainger County,36.32807,-83.3767,0.0,mapped building or campus outline,0.1,15.6,2.9,1.4,16.0,0.8,1704,,,,,,,,yes,site
+osm-826001605,none,none,Unnamed data center,,TN,Williamson County,36.02322,-86.79153,42.1,mapped building or campus outline,0.1,23.1,35.2,0.4,30.8,24.8,,,,,,,,,yes,site
 osm-1386926534,none,none,xAI Macrohard Colossus 2,xAI,TN,Shelby County,34.99798,-90.03487,22.1,mapped building or campus outline,0.4,11.4,6.5,0.4,23.1,21.4,,,,,,,,,yes,site
 osm-379199519,none,none,Alpheus DataCenter,Alpheus,TX,Travis County,30.26104,-97.7221,0.8,mapped building or campus outline,0,6.9,82.6,0.1,8.8,58.6,,,,,,,,,yes,site
 osm-1344369104,none,none,Amazon,,TX,Bexar County,29.45074,-98.63871,2.4,mapped building or campus outline,0.1,16.5,48.5,2.0,23.3,41.9,1163,,,,,,,,yes,site
@@ -627,9 +626,9 @@ osm-379195054,none,none,Lumen Austin 3,Lumen Technologies,TX,Travis County,30.26
 osm-465032201,none,none,Lumen Dallas - 3180 Irving Blvd.,Lumen Technologies,TX,Dallas County,32.80695,-96.86859,1.9,mapped building or campus outline,0,3.0,92.1,1.7,31.3,53.4,1388,,,,,,,,yes,site
 osm-465032484,none,none,Lumen Dallas 6,Lumen Technologies,TX,Dallas County,32.828,-96.88438,0.3,mapped building or campus outline,0,8.0,88.5,0.6,21.5,59.0,,,,,,,,,yes,site
 osm-319857331,none,none,Lumen San Antonio 2,Lumen Technologies,TX,Bexar County,29.43828,-98.50652,0.3,mapped building or campus outline,0.0,3.8,85.1,0.0,5.7,75.2,,,,,,,,,yes,site
-osm-639176155,none,none,Microsoft,Microsoft,TX,Bexar County,29.41415,-98.80367,18.5,mapped building or campus outline,2.6,28.1,12.0,0.9,25.9,12.2,214,,,,,,,,yes,site
 osm-364289073,none,none,Microsoft,Microsoft,TX,Bexar County,29.47933,-98.69195,16.9,mapped building or campus outline,0,8.7,35.8,0.2,8.7,32.6,,,,,,,,,yes,site
 osm-364289077,none,none,Microsoft,Microsoft,TX,Bexar County,29.48107,-98.69656,4.5,mapped building or campus outline,0.5,6.5,29.6,0.2,9.8,35.7,,,,,,,,,yes,site
+osm-639176155,none,none,Microsoft,Microsoft,TX,Bexar County,29.41415,-98.80367,18.5,mapped building or campus outline,2.6,28.1,12.0,0.9,25.9,12.2,214,,,,,,,,yes,site
 osm-1010260675,none,none,Microsoft TRP3 (SAT46),Microsoft,TX,Medina County,29.41298,-98.80637,5.3,mapped building or campus outline,5.2,32.2,13.4,1.0,27.0,7.8,111,,,,,,,,yes,site
 osm-1227550179,none,none,Novartis,,TX,Tarrant County,32.65123,-97.31971,1.0,mapped building or campus outline,0.1,20.7,70.7,7.9,19.0,46.2,665,,,,,,,,yes,site
 osm-465032380,none,none,Prime DFW01-01,Prime,TX,Dallas County,32.83791,-96.87891,3.2,mapped building or campus outline,0.6,38.9,42.6,0.7,22.2,47.1,1845,,,,,,,,yes,site
@@ -648,12 +647,12 @@ osm-254742608,none,none,Texas Cryptologic Center,National Security Agency,TX,Bex
 osm-570397131,none,none,Thin-nology,,TX,Travis County,30.42114,-97.5916,0.2,mapped building or campus outline,12.5,30.0,47.1,21.2,47.0,15.5,209,,,,,,,,yes,site
 osm-465042594,none,none,TierPoint Dallas Data Center,TierPoint,TX,Dallas County,32.80797,-96.85735,1.6,mapped building or campus outline,0.1,14.5,56.8,1.1,28.2,55.7,1633,,,,,,,,yes,site
 osm-483307714,none,none,Tierpoint Dallas-Allen,,TX,Collin County,33.13787,-96.65662,1.5,mapped building or campus outline,3.7,44.9,35.6,12.1,24.8,44.7,413,,,,,,,,yes,site
-osm-1432637060,none,none,Unnamed data center,,TX,Bexar County,29.45095,-98.71411,10.6,mapped building or campus outline,0,21.2,21.2,0.0,8.6,31.0,,,,,,,,,yes,site
-osm-1177794153,none,none,Unnamed data center,,TX,Dallas County,32.89476,-96.98195,3.3,mapped building or campus outline,0.0,27.5,61.5,0.5,32.3,48.4,,,,,,,,,yes,site
-osm-747985149,none,none,Unnamed data center,,TX,Wichita County,33.95338,-98.52473,0.9,mapped building or campus outline,0.4,47.0,33.2,0.5,48.2,28.2,804,,,,,,,,yes,site
-osm-587103676,none,none,Unnamed data center,,TX,Harris County,29.82151,-95.57078,2.3,mapped building or campus outline,2.3,22.7,60.7,0.7,15.5,33.7,,,,,,,,,yes,site
-osm-1457383500,none,none,Unnamed data center,,TX,Angelina County,31.19418,-94.79677,0.3,mapped building or campus outline,0,9.1,2.7,0.0,22.9,8.5,,,,,,,,,yes,site
 osm-483286527,none,none,Unnamed data center,,TX,Collin County,33.00895,-96.6761,13.9,mapped building or campus outline,0.2,10.0,79.3,1.7,15.7,67.3,986,,,,,,,,yes,site
+osm-587103676,none,none,Unnamed data center,,TX,Harris County,29.82151,-95.57078,2.3,mapped building or campus outline,2.3,22.7,60.7,0.7,15.5,33.7,,,,,,,,,yes,site
+osm-747985149,none,none,Unnamed data center,,TX,Wichita County,33.95338,-98.52473,0.9,mapped building or campus outline,0.4,47.0,33.2,0.5,48.2,28.2,804,,,,,,,,yes,site
+osm-1177794153,none,none,Unnamed data center,,TX,Dallas County,32.89476,-96.98195,3.3,mapped building or campus outline,0.0,27.5,61.5,0.5,32.3,48.4,,,,,,,,,yes,site
+osm-1432637060,none,none,Unnamed data center,,TX,Bexar County,29.45095,-98.71411,10.6,mapped building or campus outline,0,21.2,21.2,0.0,8.6,31.0,,,,,,,,,yes,site
+osm-1457383500,none,none,Unnamed data center,,TX,Angelina County,31.19418,-94.79677,0.3,mapped building or campus outline,0,9.1,2.7,0.0,22.9,8.5,,,,,,,,,yes,site
 osm-6856057098,none,none,VIRTBIZ,,TX,Dallas County,32.78255,-96.78281,2.8,nominal 60 m circle around each atlas point,0,2.5,93.9,0.2,6.7,84.2,,,,,,,,,yes,site
 osm-509611436,none,none,Valero Wiserman,Valero,TX,Bexar County,29.47429,-98.68006,1.3,mapped building or campus outline,0,6.1,24.4,0.0,8.7,34.2,,,,,,,,,yes,site
 osm-989325195,none,none,Verizon Wireless Mew Building,,TX,Tarrant County,32.97215,-97.15661,4.0,mapped building or campus outline,0,21.3,34.8,0.1,24.0,26.1,,,,,,,,,yes,site
@@ -667,8 +666,8 @@ osm-611308188,none,none,Strata Networks,,UT,Uintah County,40.45659,-109.529,0.3,
 osm-240724127,none,none,eBay,,UT,Salt Lake County,40.5639,-112.04901,7.6,mapped building or campus outline,0.2,38.5,10.6,3.2,48.5,11.9,953,,,,,,,,yes,site
 osm-156468497,none,none,8100 Boone Boulevard,Digital Realty,VA,Fairfax County,38.91372,-77.22588,2.8,mapped outline plus a nominal 60 m circle around each atlas point,0,4.7,80.7,0.0,5.1,51.6,,,,,,,,,yes,site
 osm-273896089,none,none,AWS,Amazon Web Services,VA,Loudoun County,38.98252,-77.42584,37.5,mapped building or campus outline,0.9,16.1,53.8,0.2,10.6,43.4,,,,,,,,,yes,site
-osm-817338831,none,none,AWS,Amazon Web Services,VA,Loudoun County,38.98103,-77.41779,41.1,mapped building or campus outline,0.1,8.8,42.0,0.2,10.1,37.3,,,,,,,,,yes,site
 osm-701924667,none,none,AWS,Amazon Web Services,VA,Loudoun County,38.98783,-77.41111,24.6,mapped building or campus outline,0.4,10.6,31.9,0.2,11.8,36.2,,,,,,,,,yes,site
+osm-817338831,none,none,AWS,Amazon Web Services,VA,Loudoun County,38.98103,-77.41779,41.1,mapped building or campus outline,0.1,8.8,42.0,0.2,10.1,37.3,,,,,,,,,yes,site
 osm-1134911640,none,none,AWS IAD105,Amazon Web Services,VA,Prince William County,38.74728,-77.51899,19.4,mapped building or campus outline,4.4,40.0,25.5,3.1,26.7,32.1,308,,,,,,,,yes,site
 osm-545396372,none,none,Amazon Fadeley III,Amazon Web Services,VA,Loudoun County,38.94833,-77.5216,38.0,mapped building or campus outline,1.5,27.7,29.5,4.5,19.9,17.4,388,,,,,,,,yes,site
 osm-222672860,none,none,Amazon IAD-55,Amazon Web Services,VA,Prince William County,38.81506,-77.64876,5.2,mapped building or campus outline,0.7,9.2,32.4,1.2,17.2,21.4,478,,,,,,,,yes,site
@@ -693,15 +692,15 @@ osm-460056018,none,none,Amazon IAD58,Amazon Web Services,VA,Loudoun County,38.98
 osm-490997243,none,none,Amazon IAD73,Amazon Web Services,VA,Prince William County,38.77776,-77.55843,7.1,mapped building or campus outline,1.0,23.2,35.8,1.5,15.5,31.2,981,,,,,,,,yes,site
 osm-299927846,none,none,Amazon IAD76,Amazon Web Services,VA,Loudoun County,38.99379,-77.45051,3.2,mapped building or campus outline,2.3,11.5,46.9,1.3,12.9,36.8,291,,,,,,,,yes,site
 osm-465062052,none,none,Amazon IAD87,Amazon Web Services,VA,Loudoun County,38.99139,-77.44152,6.8,mapped building or campus outline,0.1,10.8,59.8,1.0,14.6,49.9,1048,,,,,,,,yes,site
+osm-460056017,none,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,38.9166,-77.49335,16.1,mapped building or campus outline,0.4,28.5,44.8,0.4,17.7,25.4,,,,,,,,,yes,site
+osm-460053030,none,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,39.02887,-77.45866,23.5,mapped building or campus outline,0.5,29.0,31.6,1.5,26.5,33.8,386,,,,,,,,yes,site
 osm-667573133,none,none,Amazon Web Services,Amazon IAD85,VA,Prince William County,38.77925,-77.54101,16.7,mapped building or campus outline,1.2,13.6,26.4,2.1,15.3,35.9,899,,,,,,,,yes,site
-osm-1280340214,none,none,Amazon Web Services,Amazon Web Services,VA,Prince William County,38.802,-77.62127,8.9,mapped building or campus outline,0,11.6,17.2,0.2,13.0,32.2,,,,,,,,,yes,site
 osm-697021948,none,none,Amazon Web Services,Amazon Web Services,VA,Prince William County,38.81582,-77.6527,29.4,mapped building or campus outline,5.1,10.0,15.3,1.2,20.0,18.3,36,,,,,,,,yes,site
 osm-1000784035,none,none,Amazon Web Services,Amazon Web Services,VA,Prince William County,38.74376,-77.53334,5.5,mapped building or campus outline,5.2,38.1,24.0,1.9,26.7,27.5,87,,,,,,,,yes,site
-osm-460056017,none,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,38.9166,-77.49335,16.1,mapped building or campus outline,0.4,28.5,44.8,0.4,17.7,25.4,,,,,,,,,yes,site
-osm-1252196826,none,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,38.92131,-77.4858,3.1,mapped building or campus outline,0.1,11.7,14.3,0.5,14.5,23.8,,,,,,,,,yes,site
 osm-1088203906,none,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,39.01632,-77.45257,4.4,mapped building or campus outline,2.2,40.2,37.5,1.6,27.3,36.6,1282,,,,,,,,yes,site
-osm-460053030,none,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,39.02887,-77.45866,23.5,mapped building or campus outline,0.5,29.0,31.6,1.5,26.5,33.8,386,,,,,,,,yes,site
 osm-1252196797,none,none,Amazon Web Services,Amazon Web Services,VA,Fairfax County,38.90459,-77.45361,5.5,mapped building or campus outline,0,17.3,50.2,0.1,12.6,35.3,,,,,,,,,yes,site
+osm-1252196826,none,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,38.92131,-77.4858,3.1,mapped building or campus outline,0.1,11.7,14.3,0.5,14.5,23.8,,,,,,,,,yes,site
+osm-1280340214,none,none,Amazon Web Services,Amazon Web Services,VA,Prince William County,38.802,-77.62127,8.9,mapped building or campus outline,0,11.6,17.2,0.2,13.0,32.2,,,,,,,,,yes,site
 osm-234722029,none,none,Amazon Web Services Datacenter Complex,Equinix,VA,Loudoun County,39.01703,-77.46286,223.6,mapped outline plus a nominal 60 m circle around each atlas point,2.1,27.8,38.1,1.8,23.0,29.5,139,,,,,,,,yes,site
 osm-744496741,none,none,Amazon Web Services IAD117,Amazon Web Services,VA,Loudoun County,39.02402,-77.41977,4.7,mapped building or campus outline,0.0,17.0,62.1,0.5,15.3,47.6,,,,,,,,,yes,site
 osm-52094269,none,none,Amazon Web Services IAD69,Centersquare,VA,Loudoun County,39.02417,-77.41374,16.8,mapped outline plus a nominal 60 m circle around each atlas point,0.0,13.8,68.3,1.3,13.6,45.6,1372,,,,,,,,yes,site
@@ -737,8 +736,8 @@ osm-996723585,none,none,Iron Mountain VA-2,,VA,Prince William County,38.77595,-7
 osm-1304357577,none,none,Iron Mountain VA-6,,VA,Prince William County,38.76814,-77.53865,4.2,mapped building or campus outline,0,16.9,15.6,2.4,14.8,28.3,404,,,,,,,,yes,site
 osm-239147373,none,none,Lumen McLean,Lumen Technologies,VA,Fairfax County,38.92064,-77.21158,3.8,mapped outline plus a nominal 60 m circle around each atlas point,0.0,7.7,49.3,0.0,5.9,49.3,,,,,,,,,yes,site
 osm-5225685660,none,none,Lumos Networks,,VA,Lynchburg city,37.41569,-79.14271,2.8,nominal 60 m circle around each atlas point,0,3.5,75.7,0.1,4.9,24.9,,,,,,,,,yes,site
-osm-1132541700,none,none,Meta Henrico Data Center,Meta,VA,Henrico County,37.47785,-77.22646,13.9,mapped building or campus outline,1.5,8.3,7.6,1.4,8.9,6.2,1344,,,,,,,,yes,site
 osm-14997588,none,none,Meta Henrico Data Center,Meta,VA,Henrico County,37.48276,-77.23646,107.3,mapped building or campus outline,0.3,6.6,11.9,0.9,7.6,9.1,1287,,,,,,,,yes,site
+osm-1132541700,none,none,Meta Henrico Data Center,Meta,VA,Henrico County,37.47785,-77.22646,13.9,mapped building or campus outline,1.5,8.3,7.6,1.4,8.9,6.2,1344,,,,,,,,yes,site
 osm-886330269,none,none,Microsoft,Microsoft,VA,Loudoun County,39.07507,-77.56371,5.8,mapped building or campus outline,9.8,13.2,13.9,6.5,35.2,18.6,181,,,,,,,,yes,site
 osm-675108684,none,none,Microsoft Boydton Data Center,Microsoft,VA,Mecklenburg County,36.68537,-78.37655,259.0,mapped building or campus outline,2.9,16.7,2.5,3.5,16.0,2.3,7,,,,,,,,yes,site
 osm-610977485,none,none,NTT Ashburn VA2 Data Center,NTT,VA,Loudoun County,39.02501,-77.45764,1.7,mapped building or campus outline,0.1,21.6,55.0,1.7,26.8,35.1,615,,,,,,,,yes,site
@@ -753,21 +752,21 @@ osm-708155014,none,none,QTS Richmond Data Center,Quality Technology Services,VA,
 osm-59294476,none,none,STACK NVA01A - Northern Virginia,Vantage Data Centers,VA,Loudoun County,39.00255,-77.43969,20.9,mapped building or campus outline,0.4,20.2,44.5,1.5,19.5,38.9,1259,,,,,,,,yes,site
 osm-706726088,none,none,Stonewall Creek Business Park,Google,VA,Loudoun County,39.05143,-77.5394,29.7,mapped building or campus outline,0.8,17.2,14.6,4.3,17.6,9.0,423,,,,,,,,yes,site
 osm-909455922,none,none,True North Data Centers,True North Data Solutions,VA,Loudoun County,39.04373,-77.53741,105.3,mapped building or campus outline,1.3,18.0,13.1,3.5,16.1,13.4,505,,,,,,,,yes,site
-osm-1380114462,none,none,Unnamed data center,,VA,Fauquier County,38.73786,-77.82596,3.8,mapped building or campus outline,0.2,29.2,6.8,0.8,25.0,3.5,,,,,,,,,yes,site
+osm-260996040,none,none,Unnamed data center,,VA,Fairfax County,38.75082,-77.19627,1.3,mapped building or campus outline,0,15.7,20.7,0.1,8.9,34.6,,,,,,,,,yes,site
+osm-1059036248,none,none,Unnamed data center,,VA,Prince William County,38.74596,-77.53751,5.9,mapped building or campus outline,8.0,27.4,14.3,1.8,23.7,27.6,7,,,,,,,,yes,site
+osm-1128589933,none,none,Unnamed data center,,VA,Loudoun County,39.06965,-77.5601,11.2,mapped building or campus outline,3.6,11.9,4.8,12.7,29.4,15.4,305,,,,,,,,yes,site
+osm-1269259655,none,none,Unnamed data center,,VA,Manassas city,38.74044,-77.50398,2.2,mapped building or campus outline,1.1,13.6,46.5,1.7,20.3,29.5,371,,,,,,,,yes,site
+osm-1287260559,none,none,Unnamed data center,,VA,Prince William County,38.75888,-77.51665,3.2,mapped building or campus outline,0.5,16.7,25.2,3.2,21.4,29.3,532,,,,,,,,yes,site
 osm-1319637945,none,none,Unnamed data center,,VA,Loudoun County,38.94986,-77.54951,4.0,mapped building or campus outline,5.3,51.0,6.1,2.8,30.5,16.1,288,,,,,,,,yes,site
-osm-1460776174,none,none,Unnamed data center,,VA,Loudoun County,39.05102,-77.53475,7.0,mapped building or campus outline,0.8,10.0,19.6,2.3,15.3,13.4,565,,,,,,,,yes,site
-osm-1443922527,none,none,Unnamed data center,,VA,Loudoun County,39.05575,-77.54622,11.8,mapped building or campus outline,3.9,10.9,13.4,7.7,21.8,8.3,108,,,,,,,,yes,site
 osm-1333205262,none,none,Unnamed data center,,VA,Loudoun County,39.05843,-77.54976,4.6,mapped building or campus outline,0.7,5.1,0.7,10.5,23.5,8.7,276,,,,,,,,yes,site
 osm-1333205263,none,none,Unnamed data center,,VA,Loudoun County,39.06602,-77.55857,3.5,mapped building or campus outline,6.7,10.4,0.0,14.0,27.7,12.4,23,,,,,,,,yes,site
-osm-1128589933,none,none,Unnamed data center,,VA,Loudoun County,39.06965,-77.5601,11.2,mapped building or campus outline,3.6,11.9,4.8,12.7,29.4,15.4,305,,,,,,,,yes,site
-osm-1443922535,none,none,Unnamed data center,,VA,Loudoun County,39.08219,-77.56511,4.6,mapped building or campus outline,7.9,38.1,33.7,3.0,35.0,23.0,101,,,,,,,,yes,site
-osm-1059036248,none,none,Unnamed data center,,VA,Prince William County,38.74596,-77.53751,5.9,mapped building or campus outline,8.0,27.4,14.3,1.8,23.7,27.6,7,,,,,,,,yes,site
-osm-1287260559,none,none,Unnamed data center,,VA,Prince William County,38.75888,-77.51665,3.2,mapped building or campus outline,0.5,16.7,25.2,3.2,21.4,29.3,532,,,,,,,,yes,site
-osm-1344901567,none,none,Unnamed data center,,VA,Loudoun County,38.99977,-77.46082,6.0,mapped building or campus outline,2.7,5.1,11.0,1.6,16.4,31.2,263,,,,,,,,yes,site
-osm-1269259655,none,none,Unnamed data center,,VA,Manassas city,38.74044,-77.50398,2.2,mapped building or campus outline,1.1,13.6,46.5,1.7,20.3,29.5,371,,,,,,,,yes,site
-osm-260996040,none,none,Unnamed data center,,VA,Fairfax County,38.75082,-77.19627,1.3,mapped building or campus outline,0,15.7,20.7,0.1,8.9,34.6,,,,,,,,,yes,site
 osm-1343764880,none,none,Unnamed data center,,VA,Fairfax County,38.9224,-77.42649,11.8,mapped building or campus outline,0.1,21.3,45.9,0.1,26.8,29.5,,,,,,,,,yes,site
+osm-1344901567,none,none,Unnamed data center,,VA,Loudoun County,38.99977,-77.46082,6.0,mapped building or campus outline,2.7,5.1,11.0,1.6,16.4,31.2,263,,,,,,,,yes,site
+osm-1380114462,none,none,Unnamed data center,,VA,Fauquier County,38.73786,-77.82596,3.8,mapped building or campus outline,0.2,29.2,6.8,0.8,25.0,3.5,,,,,,,,,yes,site
 osm-1426663253,none,none,Unnamed data center,,VA,Fairfax County,38.93648,-77.42469,3.0,mapped building or campus outline,0,13.6,49.0,0.4,24.6,35.5,,,,,,,,,yes,site
+osm-1443922527,none,none,Unnamed data center,,VA,Loudoun County,39.05575,-77.54622,11.8,mapped building or campus outline,3.9,10.9,13.4,7.7,21.8,8.3,108,,,,,,,,yes,site
+osm-1443922535,none,none,Unnamed data center,,VA,Loudoun County,39.08219,-77.56511,4.6,mapped building or campus outline,7.9,38.1,33.7,3.0,35.0,23.0,101,,,,,,,,yes,site
+osm-1460776174,none,none,Unnamed data center,,VA,Loudoun County,39.05102,-77.53475,7.0,mapped building or campus outline,0.8,10.0,19.6,2.3,15.3,13.4,565,,,,,,,,yes,site
 osm-46831933,none,none,VA 4,Digital Realty,VA,Prince William County,38.77811,-77.59488,6.1,mapped building or campus outline,1.0,18.9,20.6,3.7,14.0,24.9,614,,,,,,,,yes,site
 osm-79158387,none,none,VA3,Digital Realty,VA,Fairfax County,38.94852,-77.32765,2.7,mapped building or campus outline,0.0,7.6,51.5,0.0,10.0,24.2,,,,,,,,,yes,site
 osm-380282154,none,none,VISA Data Center,,VA,Loudoun County,39.04873,-77.44542,8.0,mapped building or campus outline,3.5,29.0,25.2,1.5,23.5,26.7,884,,,,,,,,yes,site
@@ -787,8 +786,8 @@ osm-444683815,none,none,Lumen,Lumen Technologies,WA,Spokane County,47.65423,-117
 osm-842544718,none,none,Norma Beach Cable Landing Station,Unity Cable System,WA,Snohomish County,47.8647,-122.28416,0.1,mapped building or campus outline,0,2.6,56.8,0.0,2.5,41.3,,,,,,,,,yes,site
 osm-231664575,none,none,The Seattle Times,H5 Data Centers,WA,King County,47.61898,-122.33646,1.1,mapped building or campus outline,0,0.4,91.0,0.0,0.8,77.8,,,,,,,,,yes,site
 osm-335468616,none,none,TierPoint,,WA,Spokane County,47.67192,-117.09593,0.3,mapped building or campus outline,0.1,17.0,64.8,1.7,40.5,37.0,593,,,,,,,,yes,site
-osm-814061068,none,none,Unnamed data center,,WA,Douglas County,47.39195,-120.21738,0.7,mapped building or campus outline,1.2,53.6,11.6,3.9,51.4,19.1,774,,,,,,,,yes,site
 osm-13527396782,none,none,Unnamed data center,,WA,Snohomish County,47.95874,-122.19153,2.8,nominal 60 m circle around each atlas point,0.0,12.1,13.7,0.6,30.2,24.3,1538,,,,,,,,yes,site
+osm-814061068,none,none,Unnamed data center,,WA,Douglas County,47.39195,-120.21738,0.7,mapped building or campus outline,1.2,53.6,11.6,3.9,51.4,19.1,774,,,,,,,,yes,site
 osm-943987942,none,none,Wave Broadband Tahoma Terra Facility,,WA,Thurston County,46.94142,-122.62504,0.2,mapped building or campus outline,0,39.9,26.4,0.5,37.6,16.9,,,,,,,,,yes,site
 osm-223928497,none,none,Westin Building,Digital Realty,WA,King County,47.61439,-122.33929,0.6,mapped building or campus outline,0,0,93.8,0.0,0.9,72.0,,,,,,,,,yes,site
 osm-758306877,none,none,Central Office,AT&T,WI,Walworth County,42.83365,-88.73398,0.2,mapped building or campus outline,0.2,3.1,54.4,9.4,21.8,30.2,412,,,,,,,,yes,site
