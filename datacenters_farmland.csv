@@ -1,0 +1,804 @@
+id,tier,name,operator,state,county,lat,lon,footprint_acres,cropland_pct_quarter_mile,grassland_pct_quarter_mile,builtup_pct_quarter_mile,cropland_pct_one_mile,grassland_pct_one_mile,builtup_pct_one_mile,nearest_cropland_field_m,facility_type,status,animals_reported,harm_types,harm_summaries,sources,sourcing_confidence,osm_atlas_site,location_precision
+rpt-ar-bono-newrays,harm,"NewRays One bitcoin mine (Bono, near Greenbrier)",Newrays One LLC (formerly Green Digital LLC),AR,Faulkner County,35.25619,-92.47627,,,,,,,,,crypto,operating at the time of the 2023–24 reports,cattle,distress,"Locals reported cows acting strangely, crowding against their fences to get as far as possible from the mine's high-pitched noise. This is a second-hand summary of a KUAF radio segment about the Greenbrier-area mine.",https://arktimes.com/arkansas-blog/2023/11/03/kuaf-listens-in-on-arkansass-screaming-crypto-mines https://thv11.com/article/news/local/company-sues-faulkner-county-crypto-mining/91-09a8d970-26e3-4c76-a4a5-64004646a29e https://www.cbsnews.com/news/bitcoin-noise-arkansas-right-to-mine-bill/ https://www.ualrpublicradio.org/local-regional-news/2024-01-03/sound-complaint-lawsuit-against-arkansas-crypto-mine-company-continues https://www.ualrpublicradio.org/local-regional-news/2024-05-13/new-arkansas-laws-regulate-cryptocurrency-mining,low,no,approximate (within ~3 km)
+rpt-nc-murphy-crypto,harm,Crypto mine near Murphy (site not identified),,NC,Cherokee County,35.08785,-84.03422,,,,,,,,,crypto,reported operating in 2022,horses,distress,A resident living across from the new mine reported more deer hit on the road and horses trying to escape their pasture. The article doesn't say whose horses they were.,https://www.thedailybeast.com/a-crypto-mine-is-making-life-a-daily-hell-for-a-small-town-in-north-carolina/ https://www.wunc.org/politics/2024-01-19/murphy-noise-cryptomining-north-carolina-western-regulations,low,no,approximate (within ~8 km)
+rpt-ok-stillwater-google,harm,Google Stillwater data center (construction site),Google,OK,Payne County,36.17058,-97.05705,,,,,,,,,hyperscale,under construction (2025 reports),pond fish,death,"The neighborhood HOA's president said red-clay runoff from the construction site across the street killed the fish in the neighborhood pond; residents said silt barriers were breached about four times. The HOA later sued over damage to its ponds and wildlife. This harm is from stormwater runoff, not noise.",https://kfor.com/news/local/residents-of-a-stillwater-neighborhood-say-data-center-construction-is-killing-their-pond/ https://www.koco.com/article/google-data-center-stillwater-hoa-sues-construction-companies-pond-pollution/65824911 https://www.news9.com/story/68a87d4cd79483d4597c5395/stillwater-homeowner-association-sues-google-data-center-construction,high,no,approximate (within ~0.9 km)
+rpt-pa-ridgway-pinoak,harm,Pin Oak Energy Partners crypto-mining gas site (Ridgway Township),Pin Oak Energy Partners,PA,Elk County,41.42155,-78.73105,,,,,,,,,crypto,operating at the time of the 2022–23 reports,horses; meat chickens; laying hens,distress; production,"A neighboring fifth-generation farmer said the mining site's cooling-fan noise was stressing her horses and disrupting her chickens; her meat chickens began huddling. | The farmer said her hens have laid fewer eggs since fan noise from the site increased. | Meat chickens processed later in the year were smaller, so the farm spent more on feed and sold the birds for less.",https://www.alleghenyfront.org/rural-pennsylvania-bitcoin-mine-cryptocurrency-noise-pollution/ https://www.pressreader.com/usa/ridgway-record/20230128/281728388653982,medium,no,approximate (within ~6 km)
+rpt-tx-granbury-mara,harm,MARA bitcoin mine at Wolf Hollow (Granbury),"MARA Holdings, Inc. (formerly Marathon Digital Holdings)",TX,Hood County,32.34175,-97.73123,40.6,0.4,58.5,13.8,0.3,51.7,4.8,,crypto,operating,cattle; chickens; dogs; horses,death; distress; health; production,"A journalist covering the mine said a resident had sent videos of her cattle running from the noise and acting agitated. | TIME reported that a resident's hens stopped laying for months. | A resident who lives across the street and keeps seven dogs, six horses, six cats and a parrot said her animals have been restless since the facility opened, and some of her dogs have pulled out their own fur. | TIME reported that a neighbor's dog began shaking and hyperventilating for hours at a time, and a veterinarian put him on gabapentin. TIME does not establish the cause. | A federal lawsuit filed by nine residents living within a mile of the mine alleges its noise has harmed their livestock, and lists ""unexplained"" chicken deaths. These are allegations; the court has not ruled.",https://earthjustice.org/press/2024/granbury-residents-sue-local-bitcoin-mine-over-health-threatening-noise https://texasstandard.org/stories/noisy-bitcoin-mine-puts-granbury-residents-on-edge/ https://time.com/6982015/bitcoin-mining-texas-health/ https://www.dallasobserver.com/news/unbearable-noise-and-chicken-deaths-lawsuits-mount-against-local-crypto-mine-40671971/ https://www.keranews.org/news/2025-11-05/incorporate-hood-county-bitcoin-mine-michell-bend-election-fail https://www.texastribune.org/2024/07/10/texas-bitcoin-mine-noise-power-grid-cryptocurrency/ https://www.texastribune.org/2025/10/09/texas-hood-county-crypto-noise-incorporate-city/ https://www.wfaa.com/article/news/local/hood-county-residents-urge-action-on-bitcoin-mining-facility-noise-public-hearing-but-county-leaders-say-their-hands-are-tied/287-e3f4808f-0c07-4b4c-b32c-69921a9e5a81,high,yes,site
+rpt-va-ashland-oppidan,harm,Oppidan data center site beside the Hanover Humane Society,Oppidan (developer); end user not identified,VA,Hanover County,37.73761,-77.47032,,,,,,,,,,under construction,shelter dogs,distress,"The shelter says noise from the neighboring data-center construction has disrupted dog walks; some dogs are too frightened to cross bridges to alternative trails. | The shelter's operations director estimated the noise at 80–85 dB, the level the director says begins to cause dogs pain. Another station tied that range to trucks expected at the developer's proposed warehouses, so it may not describe the construction itself.",https://www.12onyourside.com/2026/10/09/developer-humane-society-meet-after-heated-hearing-over-warehouse-plans/ https://www.axios.com/local/richmond/2026/10/10/hanover-animal-shelter-data-center-developer-warehouses https://www.wric.com/news/local-news/hanover-county/oppidan-humane-society-data-center-sound-study/ https://www.wtvr.com/news/local-news/hanover-county/hanover-humane-society-says-data-center-noise-is-causing-dogs-pain-warehouse-plan-raises-new-alarms,high,no,approximate (within ~0.6 km)
+osm-300959970,crop,CyrusOne PHX4,CyrusOne,AZ,Maricopa County,33.26908,-111.88234,21.5,11.0,9.7,55.6,6.8,11.2,54.8,92,,,,,,,,yes,site
+osm-1283734104,crop,Microsoft,Microsoft,AZ,Maricopa County,33.44634,-112.37392,5.5,11.0,9.1,25.3,15.8,3.2,34.7,8,,,,,,,,yes,site
+osm-795384117,crop,PHX-10,Microsoft,AZ,Maricopa County,33.40849,-112.36482,11.4,27.7,9.4,9.5,39.0,7.8,10.7,138,,,,,,,,yes,site
+osm-468707940,crop,Stream Data Centers PHX-1,,AZ,Maricopa County,33.41949,-112.35999,9.5,34.3,8.6,24.3,11.7,7.9,33.9,70,,,,,,,,yes,site
+osm-377545385,crop,Flexential Denver - Englewood,Flexential,CO,Douglas County,39.55897,-104.83755,4.6,20.0,29.6,36.5,6.1,47.3,40.4,74,,,,,,,,yes,site
+osm-778989332,crop,Unnamed data center,,CO,Douglas County,39.55907,-104.83359,0.6,26.7,21.1,48.8,7.2,46.6,38.8,120,,,,,,,,yes,site
+osm-916046040,crop,Unnamed data center,,CO,Arapahoe County,39.72948,-104.71275,4.2,20.8,52.2,14.6,13.0,61.9,19.0,146,,,,,,,,yes,site
+osm-438078069,crop,Altoona Meta Data Center,Meta,IA,Polk County,41.66969,-93.51144,609.5,42.0,24.0,18.4,50.0,20.2,14.9,7,,,,,,,,yes,site
+osm-1318322780,crop,Apple,Apple,IA,Dallas County,41.61685,-93.9244,7.2,49.8,34.3,8.9,83.1,10.0,4.6,7,,,,,,,,yes,site
+osm-1226436454,crop,CyrusOne OCB1 Council Bluffs,CyrusOne,IA,Pottawattamie County,41.21221,-95.87802,8.8,64.2,14.0,10.6,33.2,22.8,16.5,7,,,,,,,,yes,site
+osm-1073720219,crop,Google,Google,IA,Pottawattamie County,41.17263,-95.80261,11.6,20.8,30.4,38.3,50.7,27.7,9.2,74,,,,,,,,yes,site
+osm-1287260560,crop,Google,Google,IA,Pottawattamie County,41.1736,-95.79043,13.6,72.4,15.6,8.3,41.8,23.8,7.3,7,,,,,,,,yes,site
+osm-191655977,crop,Google,Google,IA,Pottawattamie County,41.22166,-95.8645,52.9,16.3,33.7,39.1,14.1,26.5,33.2,84,,,,,,,,yes,site
+osm-1173569101,crop,Microsoft,Microsoft,IA,Dallas County,41.53339,-93.86345,23.0,68.0,14.8,0.4,47.6,16.8,2.0,7,,,,,,,,yes,site
+osm-438077632,crop,Microsoft,Microsoft,IA,Dallas County,41.54032,-93.82744,9.9,23.2,37.7,10.5,26.6,31.1,8.4,42,,,,,,,,yes,site
+osm-13924557,crop,Project Alluvion,Microsoft,IA,Polk County,41.51597,-93.71183,256.2,25.1,45.6,11.6,34.1,37.9,6.9,35,,,,,,,,yes,site
+osm-830885773,crop,Project Osmium,Microsoft,IA,Warren County,41.49787,-93.78838,96.0,59.4,20.0,5.9,43.1,28.1,4.5,7,,,,,,,,yes,site
+osm-1368776076,crop,Unnamed data center,,IA,Polk County,41.51534,-93.72061,23.9,20.1,53.8,11.3,32.0,39.5,9.4,7,,,,,,,,yes,site
+osm-1178649864,crop,Meta Kuna Data Center,Meta,ID,Ada County,43.46314,-116.26751,365.9,24.6,71.7,0.8,16.5,78.5,0.7,7,,,,,,,,yes,site
+osm-199252950,crop,CyrusOne Chicago Aurora CME,CyrusOne,IL,DuPage County,41.79671,-88.2436,11.1,10.3,35.4,31.3,5.9,27.4,36.4,74,,,,,,,,yes,site
+osm-1019770124,crop,DeKalb Meta Data Center,Meta,IL,DeKalb County,41.88904,-88.72857,293.6,94.2,2.4,2.9,79.7,9.2,6.9,7,,,,,,,,yes,site
+osm-349925359,crop,Verizon Wireless data center,Verizon Wireless,IN,Hancock County,39.71718,-85.94133,0.5,68.5,15.8,2.7,56.7,17.9,2.3,40,,,,,,,,yes,site
+osm-1392657385,crop,Unnamed data center,,KS,Johnson County,38.9392,-94.86019,2.0,11.8,47.8,28.3,11.4,36.9,15.6,7,,,,,,,,yes,site
+osm-11815482844,crop,Unnamed data center,,MI,Monroe County,41.80728,-83.62763,2.8,12.9,26.1,2.5,11.4,22.7,2.1,33,,,,,,,,yes,site
+osm-1343100173,crop,DataBank,,MN,Hennepin County,45.14371,-93.38713,2.6,39.5,19.9,25.3,20.7,29.3,17.4,46,,,,,,,,yes,site
+osm-1333289545,crop,Meta Rosemount Data Center,Meta,MN,Dakota County,44.73503,-93.06263,237.1,39.4,26.3,11.2,43.0,25.6,7.1,7,,,,,,,,yes,site
+osm-195165374,crop,Black Rock Financial Management,,MO,Platte County,39.29549,-94.67803,1.8,10.8,31.3,41.1,12.8,32.6,33.9,83,,,,,,,,yes,site
+osm-1126774147,crop,Meta Kansas City Data Center,Meta,MO,Clay County,39.32235,-94.59556,310.2,33.8,27.3,4.6,27.3,36.8,4.7,7,,,,,,,,yes,site
+osm-1422191450,crop,Applied Digital / Ellendale Data Center,Applied Digital,ND,Dickey County,46.01355,-98.57244,62.1,71.1,22.8,4.0,74.0,22.7,1.1,6,,,,,,,,yes,site
+osm-1092757323,crop,Compute North,,NE,Buffalo County,40.72592,-99.03833,8.2,71.1,24.4,1.8,76.3,14.7,6.8,7,,,,,,,,yes,site
+osm-421273622,crop,Fidelity,Fidelity,NE,Sarpy County,41.16547,-96.08339,0.9,57.5,18.6,4.4,27.6,34.9,22.0,113,,,,,,,,yes,site
+osm-1237494981,crop,Google,Google,NE,Sarpy County,41.13439,-96.15591,6.8,48.2,21.3,16.6,42.3,27.7,15.0,7,,,,,,,,yes,site
+osm-844394357,crop,Google,Google,NE,Sarpy County,41.13494,-96.14498,10.2,20.8,34.1,12.2,41.1,29.0,14.5,119,,,,,,,,yes,site
+osm-1312801354,crop,Google,Google,NE,Sarpy County,41.13791,-96.15143,6.8,23.4,29.2,24.8,36.4,30.8,18.6,7,,,,,,,,yes,site
+osm-1339825480,crop,Google,Google,NE,Douglas County,41.34258,-96.09133,492.7,49.5,22.0,17.9,43.7,29.2,10.2,7,,,,,,,,yes,site
+osm-714941629,crop,Sarpy Meta Data Center,Meta,NE,Sarpy County,41.11882,-96.14055,459.0,55.3,25.4,6.7,66.6,18.6,4.5,7,,,,,,,,yes,site
+osm-942557184,crop,Travelers Insurance,Travelers Insurance,NE,Sarpy County,41.12784,-96.14505,4.2,38.1,33.7,17.1,40.8,30.1,9.9,93,,,,,,,,yes,site
+osm-79056848,crop,University of New Hampshire data center,University of New Hampshire,NH,Strafford County,43.14362,-70.95247,0.7,12.8,32.0,27.2,8.1,16.3,10.6,42,,,,,,,,yes,site
+osm-1020374278,crop,Amazon New Albany: Jug and Beach Road,Amazon Web Services,OH,Licking County,40.09941,-82.7514,46.3,30.8,28.5,11.6,32.6,25.4,9.4,7,,,,,,,,yes,site
+osm-821081357,crop,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.10177,-83.19957,17.1,37.2,31.6,19.5,60.3,19.7,10.4,46,,,,,,,,yes,site
+osm-1252196805,crop,Amazon Web Services,Amazon Web Services,OH,Union County,40.11813,-83.20182,23.6,85.0,4.8,1.0,48.0,23.8,17.7,7,,,,,,,,yes,site
+osm-1280344148,crop,Amazon Web Services,Amazon Web Services,OH,Union County,40.13495,-83.21432,10.2,69.9,5.1,5.1,48.2,22.1,10.5,7,,,,,,,,yes,site
+osm-1386016642,crop,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.01642,-83.12586,4.9,21.4,8.2,11.0,2.7,20.2,48.2,70,,,,,,,,yes,site
+osm-1386016643,crop,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.02095,-83.12463,14.0,10.5,15.9,23.3,2.2,21.0,45.6,7,,,,,,,,yes,site
+osm-1252196808,crop,Amazon Web Services,Amazon Web Services,OH,Franklin County,40.04975,-83.17553,20.2,45.1,27.4,9.5,18.3,38.2,24.1,7,,,,,,,,yes,site
+osm-1252196803,crop,Amazon Web Services,Amazon Web Services,OH,Licking County,40.09221,-82.72749,5.2,16.8,47.5,2.0,31.3,29.2,8.3,7,,,,,,,,yes,site
+osm-1252196802,crop,Amazon Web Services,Amazon Web Services,OH,Licking County,40.09438,-82.73181,16.3,27.1,46.2,1.0,30.2,28.5,9.9,74,,,,,,,,yes,site
+osm-1252196824,crop,Google,Google,OH,Fairfield County,39.72401,-82.69113,6.6,76.7,6.2,0.1,50.7,23.8,4.3,7,,,,,,,,yes,site
+osm-844391357,crop,Google Data Center,Google,OH,Licking County,40.05827,-82.76593,537.8,23.3,32.9,4.4,25.5,28.5,4.2,7,,,,,,,,yes,site
+osm-1252196814,crop,"Google Lockbourne, OH",Google,OH,Franklin County,39.84875,-82.99616,263.1,38.8,28.8,14.7,24.1,21.3,10.5,7,,,,,,,,yes,site
+osm-138643160,crop,LexisNexus Springfield,,OH,Clark County,39.91278,-83.72376,1.8,48.9,25.8,10.8,36.5,26.7,12.0,97,,,,,,,,yes,site
+osm-1386016634,crop,Meta,Meta,OH,Licking County,40.0615,-82.74054,8.4,77.9,3.9,0.4,39.8,24.4,6.0,7,,,,,,,,yes,site
+osm-1386016635,crop,Meta,Meta,OH,Licking County,40.06524,-82.74115,7.0,76.8,2.5,2.9,38.5,24.6,7.3,7,,,,,,,,yes,site
+osm-1377162298,crop,Meta Bowling Green Data Center,,OH,Wood County,41.4653,-83.63836,493.7,75.2,12.6,9.1,80.2,9.4,5.5,7,,,,,,,,yes,site
+osm-1411056682,crop,Oppidan data center,Oppidan,OH,Franklin County,40.05267,-83.12742,2.1,16.0,26.9,34.7,7.5,26.4,31.2,7,,,,,,,,yes,site
+osm-723117951,crop,STACK New Albany,,OH,Franklin County,40.10635,-82.80075,12.9,14.3,37.8,20.1,11.3,39.9,14.1,46,,,,,,,,yes,site
+osm-1427613544,crop,Vantage Building 1,Vantage,OH,Licking County,40.10066,-82.7471,16.2,36.2,13.8,5.6,36.1,25.2,9.3,7,,,,,,,,yes,site
+osm-1387080629,crop,Unnamed data center,,OK,Muskogee County,35.56813,-95.51242,2.6,22.6,64.1,0.9,7.0,55.3,0.7,8,,,,,,,,yes,site
+osm-1280344157,crop,Amazon Web Services,Amazon Web Services,OR,Morrow County,45.81932,-119.63416,19.5,78.5,15.8,0.6,65.6,27.3,2.2,6,,,,,,,,yes,site
+osm-1386017490,crop,Amazon Web Services,Amazon Web Services,OR,Morrow County,45.85241,-119.61967,9.7,53.8,30.8,8.5,37.1,39.9,6.0,6,,,,,,,,yes,site
+osm-1386017495,crop,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.80895,-119.26861,9.7,62.8,29.9,5.9,19.6,51.4,16.9,6,,,,,,,,yes,site
+osm-1280344153,crop,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.88152,-119.34099,15.1,68.4,28.4,2.2,55.6,32.3,4.8,6,,,,,,,,yes,site
+osm-1252196820,crop,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.92059,-119.22933,20.4,13.7,84.4,0,2.0,65.9,0.3,6,,,,,,,,yes,site
+osm-1252196816,crop,Amazon Web Services,Amazon Web Services,OR,Morrow County,45.86048,-119.60512,19.8,41.6,38.0,0,59.0,28.5,2.2,71,,,,,,,,yes,site
+osm-460070145,crop,Amazon Web Services us-west-2,Amazon Web Services,OR,Morrow County,45.85266,-119.63005,14.6,39.4,29.6,12.8,32.8,42.9,5.9,45,,,,,,,,yes,site
+osm-729192992,crop,QTS Data Center Bld 1,Quality Technology Services,OR,Washington County,45.55898,-122.93347,27.1,16.2,43.2,22.8,23.3,28.5,28.3,6,,,,,,,,yes,site
+osm-1465196735,crop,QTS North HIL3 North Building,Quality Technology Services,OR,Washington County,45.57203,-122.91849,4.0,51.7,22.2,14.1,36.0,27.2,20.0,6,,,,,,,,yes,site
+osm-734323663,crop,QTS North HIL3 South Building,Digital Realty,OR,Washington County,45.56874,-122.91883,18.0,38.1,17.0,28.2,31.4,26.9,24.8,6,,,,,,,,yes,site
+osm-545895086,crop,ADP South Dakota,,SD,Minnehaha County,43.59991,-96.79471,5.6,43.9,32.5,14.0,56.7,24.9,13.5,61,,,,,,,,yes,site
+osm-239032142,crop,TierPoint Sioux Falls West Data Center,,SD,Minnehaha County,43.60697,-96.80919,1.3,40.0,46.2,9.5,67.5,22.8,5.9,134,,,,,,,,yes,site
+osm-1213758201,crop,Gallatin Data Center,Meta,TN,Sumner County,36.40865,-86.37031,391.0,19.3,53.5,1.9,18.6,51.9,2.2,7,,,,,,,,yes,site
+osm-708931343,crop,Google Montgomery Data Center,Google,TN,Montgomery County,36.62858,-87.26001,610.5,28.5,41.8,5.6,45.5,23.5,5.7,37,,,,,,,,yes,site
+osm-1381264361,crop,xAI Colossus,,TN,Shelby County,35.05996,-90.15645,17.9,40.5,33.0,12.5,17.0,37.1,15.0,74,,,,,,,,yes,site
+osm-1443620406,crop,Alinged Data Center,"Aligned Data Centers, LLC",TX,Tarrant County,32.54982,-97.07486,4.3,25.6,24.2,17.8,17.2,31.0,27.5,8,,,,,,,,yes,site
+osm-1460861317,crop,Amazon AWS SAT - 12807 Donop,Amazon Web Services,TX,Bexar County,29.29301,-98.39163,2.5,29.0,46.6,9.1,7.7,50.7,14.1,8,,,,,,,,yes,site
+osm-850965775,crop,Compass Data Center,,TX,Ellis County,32.54277,-96.80217,29.5,12.5,48.0,7.6,20.8,39.8,14.0,8,,,,,,,,yes,site
+osm-1426525217,crop,Compass Data Center,,TX,Ellis County,32.54425,-96.79157,28.9,35.1,31.6,3.1,22.0,44.1,8.4,8,,,,,,,,yes,site
+osm-1221574918,crop,Cortex supercomputer,,TX,Travis County,30.2154,-97.61896,9.8,21.8,15.3,5.1,15.8,30.8,8.9,8,,,,,,,,yes,site
+osm-714120969,crop,DataBank Plano Data Center,,TX,Collin County,33.08757,-96.81513,8.6,10.6,22.0,54.7,3.7,18.0,64.5,72,,,,,,,,yes,site
+osm-1426525184,crop,Google,Google,TX,Ellis County,32.53899,-96.79317,6.6,52.0,8.9,0.5,18.1,44.1,12.8,8,,,,,,,,yes,site
+osm-1081973944,crop,QTS San Antonio II,Quality Technology Services,TX,Bexar County,29.44916,-98.65314,3.2,14.2,35.9,37.6,2.3,23.1,49.0,8,,,,,,,,yes,site
+osm-1317733642,crop,Digital Realty Northern Virginia IAD44,Digital Realty,VA,Loudoun County,38.96086,-77.49143,9.2,35.3,21.6,8.8,5.1,33.8,18.0,7,,,,,,,,yes,site
+osm-1287260553,crop,Google,Google,VA,Prince William County,38.77442,-77.58563,6.7,20.2,3.9,0.4,3.0,14.0,18.0,7,,,,,,,,yes,site
+osm-1252196815,crop,Google,Google,VA,Prince William County,38.77612,-77.58252,6.7,21.0,4.7,1.4,4.3,15.1,17.1,7,,,,,,,,yes,site
+osm-693385812,crop,Google Data Center,Google,VA,Loudoun County,38.94277,-77.52625,49.2,18.2,27.2,17.9,3.0,21.4,20.9,7,,,,,,,,yes,site
+osm-19787207,crop,Microsoft Data Center 1,Microsoft,VA,Prince William County,38.80119,-77.58288,11.4,10.2,8.5,17.5,3.8,18.6,19.0,7,,,,,,,,yes,site
+osm-460167186,crop,Intergate Columbia,Sabey Data Centers,WA,Douglas County,47.40759,-120.19173,63.6,10.3,63.8,9.5,8.4,52.3,12.0,46,,,,,,,,yes,site
+osm-283051469,crop,Intergate Quincy Data Center,Sabey Data Centers,WA,Grant County,47.24776,-119.81925,223.1,56.6,16.8,10.4,57.9,13.2,10.9,6,,,,,,,,yes,site
+osm-1071772119,crop,Microsoft EAT02,Microsoft,WA,Douglas County,47.41687,-120.20769,5.7,46.6,29.6,0.2,11.2,53.6,7.3,6,,,,,,,,yes,site
+osm-1173537116,crop,Microsoft EAT03,Microsoft,WA,Douglas County,47.41832,-120.20771,5.4,46.4,41.1,0,10.5,55.1,5.6,6,,,,,,,,yes,site
+osm-1173537117,crop,Microsoft EAT04,Microsoft,WA,Douglas County,47.41964,-120.21382,5.4,32.3,58.4,0.0,10.7,58.1,5.0,6,,,,,,,,yes,site
+osm-410408073,crop,Microsoft MWH Data Center,Microsoft,WA,Grant County,47.23777,-119.88771,192.5,57.6,13.4,14.9,52.8,20.3,11.7,6,,,,,,,,yes,site
+osm-283051487,crop,NTTData Data Center,NTT,WA,Grant County,47.24356,-119.86598,127.6,31.0,21.6,29.9,40.8,13.7,27.7,9,,,,,,,,yes,site
+osm-766768556,crop,Involta data center,Involta,WI,Calumet County,44.20445,-88.34488,1.4,14.2,51.3,11.8,16.4,22.2,10.3,86,,,,,,,,yes,site
+osm-1453996659,crop,Meta Beaver Dam Data Center,Meta,WI,Dodge County,43.51037,-88.81652,419.1,58.3,24.2,9.0,60.0,23.6,6.8,7,,,,,,,,yes,site
+osm-1211362828,crop,Unnamed data center,,WI,Columbia County,43.63833,-89.7214,,22.3,46.6,2.7,19.6,25.2,1.7,101,,,,,,,,yes,site
+osm-714889192,grass,Google Jackson County Data Center,Google,AL,Jackson County,34.91433,-85.74826,174.0,0.1,44.1,1.7,1.0,44.5,1.6,1430,,,,,,,,yes,site
+osm-476609221,grass,Unnamed data center,,CO,El Paso County,38.80266,-104.52197,1.0,0.0,62.1,28.4,0.0,84.3,10.9,,,,,,,,,yes,site
+osm-1034230196,grass,Unnamed data center,,FL,Polk County,28.29408,-81.83485,0.5,0,48.7,4.2,0.0,39.2,1.0,,,,,,,,,yes,site
+osm-1073720208,grass,Google,Google,IA,Pottawattamie County,41.17644,-95.80366,41.0,13.0,44.3,29.7,58.2,23.6,7.7,111,,,,,,,,yes,site
+osm-1202051225,grass,Lightedge Des Moines 2,,IA,Polk County,41.6671,-93.45579,2.0,12.3,40.8,33.4,53.9,19.4,14.9,255,,,,,,,,yes,site
+osm-1450788161,grass,Riot Kentucky,,KY,McCracken County,37.08924,-88.70306,5.1,5.4,40.4,10.9,17.8,22.9,12.6,212,,,,,,,,yes,site
+osm-1391966326,grass,Encompass Minneapolis Facility,Encompass,MN,Anoka County,45.1322,-93.09562,1.7,1.7,70.5,0.9,4.6,40.4,4.5,422,,,,,,,,yes,site
+osm-1459880367,grass,Amazon Canton Data Center,,MS,Madison County,32.59799,-90.09185,381.1,8.1,41.9,4.4,6.4,37.2,5.9,28,,,,,,,,yes,site
+osm-758426349,grass,Unnamed data center,,MT,Granite County,46.33213,-113.29267,,0,44.7,39.0,0.1,51.8,8.7,1734,,,,,,,,yes,site
+osm-14593270,grass,Apple - Maiden Data Center,,NC,Catawba County,35.58877,-81.26181,124.6,0.4,51.1,9.6,3.3,47.2,3.8,923,,,,,,,,yes,site
+osm-830138727,grass,BB&T Data Center,,NC,Wake County,35.83933,-78.32813,3.3,1.9,41.6,16.4,4.8,30.4,11.6,364,,,,,,,,yes,site
+osm-405034574,grass,Verizon,,NE,Douglas County,41.33842,-96.02851,2.3,4.1,45.4,34.1,12.9,32.9,14.1,286,,,,,,,,yes,site
+osm-758580536,grass,Vital Records,,NJ,Somerset County,40.52807,-74.68282,0.2,13.5,41.7,1.5,18.8,35.3,3.0,175,,,,,,,,yes,site
+osm-578412815,grass,Meta Los Lunas Data Center,Meta,NM,Valencia County,34.83023,-106.7799,501.2,0,47.9,8.0,0.0,50.4,12.7,,,,,,,,,yes,site
+osm-1116775094,grass,Switch Tahoe Reno - The Citadel Campus,Switch,NV,Storey County,39.51407,-119.47613,17.0,0,46.2,11.0,0,73.1,7.6,,,,,,,,,yes,site
+osm-1320683840,grass,Unnamed data center,,NV,Storey County,39.51152,-119.48331,9.0,0,55.6,3.5,0,74.6,5.5,,,,,,,,,yes,site
+osm-1116775095,grass,Unnamed data center,,NV,Storey County,39.51387,-119.48485,6.8,0,51.6,4.6,0,72.1,7.2,,,,,,,,,yes,site
+osm-1210199365,grass,Unnamed data center,,NV,Washoe County,39.57034,-119.53658,8.3,0,44.3,5.5,0,48.3,6.1,,,,,,,,,yes,site
+osm-1319724559,grass,Unnamed data center,,OH,Delaware County,40.22452,-83.04586,7.1,2.8,63.0,7.5,15.7,30.7,8.4,250,,,,,,,,yes,site
+osm-726150321,grass,Choctaw Nation of Oklahoma Data Center,Choctaw Nation of oklahoma,OK,Bryan County,33.97172,-96.40285,0.3,1.1,62.2,20.2,2.8,60.7,12.9,1339,,,,,,,,yes,site
+osm-460070135,grass,Amazon PDX2,Amazon Web Services,OR,Umatilla County,45.91699,-119.2678,9.8,3.1,57.2,17.2,1.3,73.9,10.4,913,,,,,,,,yes,site
+osm-697413741,grass,Amazon PDX57/60,Amazon Web Services,OR,Umatilla County,45.91388,-119.26771,6.2,5.3,62.6,17.9,1.5,76.7,9.5,1309,,,,,,,,yes,site
+osm-1126159710,grass,Amazon PDX63,Amazon Web Services,OR,Umatilla County,45.90328,-119.32042,20.3,2.5,56.9,1.9,4.9,60.5,10.4,304,,,,,,,,yes,site
+osm-706776322,grass,Amazon Web Services,Amazon Web Services,OR,Umatilla County,45.79845,-119.36407,20.5,8.1,60.3,5.8,35.7,41.2,11.4,241,,,,,,,,yes,site
+osm-460070144,grass,Amazon Web Services us-west-2,Amazon Web Services,OR,Morrow County,45.84108,-119.65571,16.4,13.6,51.4,19.0,20.9,44.7,14.1,120,,,,,,,,yes,site
+osm-697417726,grass,Amazon Web Services us-west-2,Amazon Web Services,OR,Morrow County,45.84668,-119.60639,19.7,19.4,47.4,6.6,50.3,33.3,4.1,103,,,,,,,,yes,site
+osm-19993392,grass,Apple Prineville Datacenter,Apple,OR,Crook County,44.28456,-120.86588,359.0,0.0,85.4,6.3,2.9,71.6,13.1,538,,,,,,,,yes,site
+osm-19988712,grass,Meta Prineville Datacenter,Meta,OR,Crook County,44.29844,-120.88638,398.9,0.0,71.0,6.8,2.1,66.1,12.6,605,,,,,,,,yes,site
+osm-1312295357,grass,Meta Aiken Data Center,Meta,SC,Aiken County,33.64227,-81.84263,82.8,0,40.1,5.1,0.2,34.0,5.6,1501,,,,,,,,yes,site
+osm-487170215,grass,DXC Technology data center,DXC Technology,TX,Harris County,30.0187,-95.86368,8.1,0.1,81.8,10.2,1.4,82.4,5.5,482,,,,,,,,yes,site
+osm-844386860,grass,Google,Google,TX,Ellis County,32.44147,-97.06191,13.0,5.9,49.9,7.8,11.7,57.3,13.5,60,,,,,,,,yes,site
+osm-1450422488,grass,Riot Corsiana,,TX,Navarro County,31.96986,-96.51329,269.2,1.9,54.5,3.2,2.9,62.7,0.9,183,,,,,,,,yes,site
+osm-1024051963,grass,Meta Eagle Mountain Data Center,Meta,UT,Utah County,40.26819,-112.01772,521.6,8.9,71.1,0.3,9.9,65.3,0.9,21,,,,,,,,yes,site
+osm-450078003,grass,Equinix CU2,Equinix,VA,Culpeper County,38.45494,-77.97819,29.9,1.0,64.8,9.2,6.9,44.6,9.1,441,,,,,,,,yes,site
+osm-840582927,grass,Middletown Data Center,,VA,Frederick County,39.01764,-78.29096,6.3,1.1,65.8,17.1,3.1,52.8,5.3,873,,,,,,,,yes,site
+osm-225745958,grass,OVH US East Vint Hill,,VA,Fauquier County,38.74744,-77.67445,2.0,3.5,45.9,28.2,2.9,37.5,6.9,240,,,,,,,,yes,site
+osm-1173822721,grass,EAT14,,WA,Chelan County,47.35844,-120.15987,16.6,9.9,73.2,2.5,2.5,70.0,3.3,6,,,,,,,,yes,site
+osm-919948160,grass,Unnamed data center,,WI,Racine County,42.67567,-87.91841,0.2,8.0,53.9,10.3,52.1,27.6,7.7,355,,,,,,,,yes,site
+osm-1455907959,grass,Meta Cheyenne Data Center,Meta,WY,Laramie County,41.0779,-104.8255,260.4,0,99.4,0.6,0.2,91.9,6.4,,,,,,,,,yes,site
+osm-231047065,grass,Microsoft CYS Datacenter,Microsoft,WY,Laramie County,41.1238,-104.90445,211.7,0.6,80.9,13.2,1.6,90.0,5.5,280,,,,,,,,yes,site
+osm-1414729942,grass,Unnamed data center,,WY,Campbell County,44.18924,-105.61048,0.1,0.3,96.2,1.9,5.1,92.1,1.0,386,,,,,,,,yes,site
+osm-626281456,none,AngelTrax Data Center,AngelTrax Mobile Video Surveillance Solutions,AL,Houston County,31.2319,-85.45585,0.2,0.4,40.2,40.6,0.1,16.7,27.9,,,,,,,,,yes,site
+osm-408012357,none,George C. Wallace Alabama Supercomputer Center,Alabama Supercomputer Authority,AL,Madison County,34.73654,-86.6731,0.3,5.5,27.4,26.2,6.2,25.9,39.2,957,,,,,,,,yes,site
+osm-18518989,none,Meta Huntsville Data Center,Meta,AL,Madison County,34.84424,-86.62832,331.1,6.1,35.4,1.1,25.8,24.7,3.0,101,,,,,,,,yes,site
+osm-961071564,none,SimpleHelix,,AL,Madison County,34.74543,-86.69188,0.4,0.3,20.6,44.7,7.3,22.1,31.8,498,,,,,,,,yes,site
+osm-836908998,none,Sungard Systems International,,AL,Jefferson County,33.40472,-86.91146,15.3,0,11.7,4.9,0.5,8.2,3.5,1043,,,,,,,,yes,site
+osm-1020721870,none,Searcy Information Technologies,City of Searcy,AR,White County,35.24922,-91.74091,0.1,0,5.7,62.6,0.3,20.9,33.8,,,,,,,,,yes,site
+osm-388148510,none,TierPoint Little Rock,,AR,Pulaski County,34.75624,-92.44472,0.7,0,11.8,43.8,0.4,12.7,28.9,,,,,,,,,yes,site
+osm-11113161710,none,Accelera Data Systems,,AZ,Maricopa County,33.66475,-112.11171,2.8,0,0.2,79.4,0.0,1.6,78.7,,,,,,,,,yes,site
+osm-11938614120,none,"Alembic Computer Services, Inc.",,AZ,Maricopa County,33.40513,-111.97734,2.8,0.5,6.9,56.6,0.1,2.3,76.1,,,,,,,,,yes,site
+osm-155739337,none,Aligned Energy Data Center,,AZ,Maricopa County,33.65904,-112.11117,11.8,0.0,1.6,75.9,0.0,1.6,80.6,,,,,,,,,yes,site
+osm-7578821329,none,All About Serving Process Server,,AZ,Maricopa County,33.31992,-111.80969,2.8,0.4,0.7,85.0,0.4,3.6,76.8,,,,,,,,,yes,site
+osm-7821940847,none,Alliance Technology,,AZ,Maricopa County,33.37999,-111.7284,2.8,0.5,0.8,76.3,0.4,3.2,65.4,1629,,,,,,,,yes,site
+osm-300974499,none,Apple Mesa Data Center,Apple Inc.,AZ,Maricopa County,33.3468,-111.60432,91.4,0,5.7,22.1,0.4,5.2,42.2,,,,,,,,,yes,site
+osm-543117031,none,Centersquare: Phoenix - (PHX1 - Mesa),Centersquare,AZ,Maricopa County,33.42128,-111.85899,1.3,0,0.7,82.5,0.2,1.3,82.1,,,,,,,,,yes,site
+osm-290307022,none,Cogent Data Center,"Cogent Communications, Inc.",AZ,Maricopa County,33.40026,-112.0479,1.2,0,0.1,69.6,0.2,2.1,68.3,,,,,,,,,yes,site
+osm-13019681063,none,Comarch,,AZ,Maricopa County,33.35668,-111.63524,2.8,0.0,9.9,29.1,0.3,8.2,39.1,,,,,,,,,yes,site
+osm-210917861,none,Data Storage Centers,,AZ,Maricopa County,33.42169,-112.0343,0.9,0,0.5,85.9,0.1,0.2,57.5,,,,,,,,,yes,site
+osm-10798644674,none,DataPro USA Web Development,,AZ,Maricopa County,33.61166,-111.91398,2.8,0,1.1,78.7,0.0,0.8,79.4,,,,,,,,,yes,site
+osm-220518160,none,Digital Realty Data Center,Digital Realty,AZ,Maricopa County,33.34465,-111.89923,1.6,0,1.0,63.3,0.2,3.2,69.7,,,,,,,,,yes,site
+osm-300952513,none,Digital Realty Phoenix PHX15,Digital Realty,AZ,Maricopa County,33.27526,-111.88652,7.9,1.5,7.2,53.0,4.1,17.8,47.9,291,,,,,,,,yes,site
+osm-1042260902,none,DirecTV data center,DirecTV,AZ,Cochise County,31.97267,-110.30475,0.2,0.1,8.9,25.7,0.0,7.0,31.3,,,,,,,,,yes,site
+osm-843314844,none,DirecTV data center,DirecTV,AZ,Pima County,32.09271,-110.78742,0.3,0.2,2.4,10.7,0.1,2.2,33.7,,,,,,,,,yes,site
+osm-11666916913,none,EdgeConneX Data Center,EdgeConneX,AZ,Maricopa County,33.39559,-111.97008,2.8,0,0.2,82.9,0.1,2.4,76.3,,,,,,,,,yes,site
+osm-1015704066,none,EdgeConneX PHX02 Data Center,EdgeConneX,AZ,Maricopa County,33.35201,-111.64753,15.0,1.9,3.6,12.8,0.8,13.0,25.5,,,,,,,,,yes,site
+osm-808979618,none,EdgeCore Digital,Meta,AZ,Maricopa County,33.34366,-111.62949,377.4,0.4,11.6,11.4,0.7,9.3,23.4,1408,,,,,,,,yes,site
+osm-7737996606,none,Emailage,,AZ,Maricopa County,33.30297,-111.84054,2.8,0,1.1,81.7,1.1,6.9,73.2,1360,,,,,,,,yes,site
+osm-157362579,none,Flexential Phoenix - Deer Valley,Flexential,AZ,Maricopa County,33.68467,-112.09836,2.5,0,0.3,82.6,0.1,1.7,74.0,,,,,,,,,yes,site
+osm-530982335,none,GoDaddy - Gilbert,,AZ,Maricopa County,33.36191,-111.83931,2.1,0.1,1.0,69.5,0.3,5.2,74.0,,,,,,,,,yes,site
+osm-518921099,none,Google Data Center,Google,AZ,Maricopa County,33.35398,-111.67591,181.4,5.9,14.8,29.5,12.6,16.9,35.6,165,,,,,,,,yes,site
+osm-685011021,none,Iron Mountain AZP-2,Iron Mountain,AZ,Maricopa County,33.45387,-111.97668,40.0,0,0.1,72.6,0.0,5.4,60.9,,,,,,,,,yes,site
+osm-11018926315,none,Iron Mountain Data Centers AZS-1,,AZ,Maricopa County,33.64467,-111.8961,2.8,0,0.2,77.5,0.9,10.8,45.6,1168,,,,,,,,yes,site
+osm-131891022,none,Iron Mountain Records Storage,,AZ,Maricopa County,33.42038,-112.04133,3.3,0,0.3,60.8,0.2,0.8,50.9,,,,,,,,,yes,site
+osm-11938631189,none,J-Curve Technologies,,AZ,Maricopa County,33.41319,-111.97115,2.8,0,0.2,80.2,0.1,1.7,78.3,,,,,,,,,yes,site
+osm-10938672218,none,K-Motion Interactive,,AZ,Maricopa County,33.63448,-111.88435,2.8,0.1,8.9,72.0,1.0,5.6,60.2,679,,,,,,,,yes,site
+osm-152163711,none,L3Harris Technologies Inc,,AZ,Maricopa County,33.30599,-111.6717,1.1,0.5,5.8,78.2,1.0,12.9,38.8,1442,,,,,,,,yes,site
+osm-151179323,none,Lumen,Lumen Technologies,AZ,Maricopa County,33.49345,-112.07062,8.7,0,3.1,74.6,1.1,4.9,76.0,1306,,,,,,,,yes,site
+osm-836947535,none,Myndshift Technologies,,AZ,Maricopa County,33.47542,-111.71917,0.5,0.0,2.4,37.7,1.9,10.4,30.6,1091,,,,,,,,yes,site
+osm-1356594646,none,NTT PH1 Datacenter,NTT,AZ,Maricopa County,33.35382,-111.61234,80.3,0.0,5.6,22.0,0.3,6.8,37.1,,,,,,,,,yes,site
+osm-940821791,none,Omnis Network,,AZ,Maricopa County,33.39441,-111.95249,0.4,0,0.2,88.5,0.0,0.5,81.1,,,,,,,,,yes,site
+osm-7557854384,none,OptimumHQ,,AZ,Maricopa County,33.38051,-111.75278,3.6,0.0,0.4,83.7,0.2,3.1,70.7,1750,,,,,,,,yes,site
+osm-244490839,none,PhoenixNAP,,AZ,Maricopa County,33.41605,-112.00943,1.8,0,0.4,73.0,0.0,0.1,70.6,,,,,,,,,yes,site
+osm-1132632705,none,QTS,Quality Technology Services,AZ,Maricopa County,33.46081,-111.99712,3.6,0,0.8,36.0,0.0,1.4,71.4,,,,,,,,,yes,site
+osm-1315636714,none,QTS,Quality Technology Services,AZ,Maricopa County,33.46475,-111.99753,3.7,0,1.0,56.8,0.0,1.7,70.3,,,,,,,,,yes,site
+osm-828228235,none,StrongMind,,AZ,Maricopa County,33.34262,-111.84097,0.5,0,0.1,77.8,0.5,3.3,76.9,,,,,,,,,yes,site
+osm-938592711,none,Unnamed data center,,AZ,Maricopa County,33.43947,-112.37706,5.2,7.6,1.7,18.6,12.3,4.1,34.8,240,,,,,,,,yes,site
+osm-10796113031,none,VaultLogix,,AZ,Maricopa County,33.62731,-111.90188,3.8,0,0.0,87.1,0.0,9.1,73.3,,,,,,,,,yes,site
+osm-192307107,none,360 Spear Street Data Center,Digital Realty,CA,San Francisco County,37.78885,-122.39031,1.7,0,1.0,77.8,0.0,0.4,48.9,,,,,,,,,yes,site
+osm-472954201,none,AT&T,,CA,Los Angeles County,34.57998,-118.11402,0.4,0,3.3,78.8,1.0,21.3,56.7,,,,,,,,,yes,site
+osm-531709017,none,AT&T Center,American Telephone & Telegraph,CA,San Diego County,32.74758,-117.15895,2.0,0,0.3,90.5,0,2.4,66.9,,,,,,,,,yes,site
+osm-1065780801,none,Amazon,Amazon Web Services,CA,Santa Clara County,37.38993,-121.96599,2.3,0.3,3.6,80.7,0.1,3.9,82.5,,,,,,,,,yes,site
+osm-424945736,none,Centurylink data center,Centurylink,CA,Los Angeles County,33.91773,-118.38631,1.6,0.0,2.6,91.4,0.4,4.5,84.9,840,,,,,,,,yes,site
+osm-460212563,none,Centurylink data center,Centurylink,CA,Los Angeles County,34.19987,-118.34379,1.0,0,0.0,97.2,0.2,2.7,84.7,,,,,,,,,yes,site
+osm-30666790,none,CoreSite - LA2,CoreSite,CA,Los Angeles County,34.05833,-118.23564,4.0,0,0.0,93.7,0,2.3,85.5,,,,,,,,,yes,site
+osm-299388896,none,CoreSite SV2,"CoreSite Real Estate 1656 McCarthy, L.P.",CA,Santa Clara County,37.40568,-121.91624,2.1,0.9,2.1,68.7,2.3,4.6,75.9,539,,,,,,,,yes,site
+osm-54173383,none,CoreSite SV3,CoreSite,CA,Santa Clara County,37.37594,-121.97139,8.8,0.0,1.9,87.4,0.1,2.6,86.0,,,,,,,,,yes,site
+osm-38305568,none,Csquare SFO1,Csquare,CA,Santa Clara County,37.371,-121.96976,4.0,0.0,2.1,82.3,0.1,2.8,84.8,,,,,,,,,yes,site
+osm-54119665,none,Csquare SFO2,Csquare,CA,Santa Clara County,37.39804,-121.98098,6.0,0,5.1,85.0,0.4,9.8,78.9,,,,,,,,,yes,site
+osm-271893323,none,Csquare SFO3,Csquare,CA,Santa Clara County,37.3721,-121.98603,1.6,0.0,0.2,90.9,0.1,2.3,84.2,,,,,,,,,yes,site
+osm-209073635,none,Csquare SFO4,Digital Realty,CA,Santa Clara County,37.37574,-121.95411,7.0,0,1.2,93.8,1.0,4.5,85.7,1284,,,,,,,,yes,site
+osm-428021796,none,DRT LAX10,,CA,Los Angeles County,34.04755,-118.25674,2.5,0,0.0,91.2,0,0.2,92.8,,,,,,,,,yes,site
+osm-424945852,none,DRT LAX12,Digital Realty,CA,Los Angeles County,33.91565,-118.38463,2.6,0.0,3.3,91.3,0.4,4.5,84.9,788,,,,,,,,yes,site
+osm-1351049826,none,DataBank Santa Clara SFO1,DataBank,CA,Santa Clara County,37.4073,-121.96596,0.6,1.8,25.8,67.7,0.4,18.2,67.2,,,,,,,,,yes,site
+osm-224139416,none,Dell 350 Holger Way,,CA,Santa Clara County,37.41841,-121.94308,1.0,0.3,33.2,63.8,3.7,31.1,54.4,1144,,,,,,,,yes,site
+osm-289620443,none,Digital Realty San Francisco SFO10,Digital Realty,CA,San Francisco County,37.7236,-122.39794,2.4,0.1,0.4,95.3,0.1,9.3,77.3,,,,,,,,,yes,site
+osm-209076412,none,Digital Realty Silicon Valley SJC11,Digital Realty,CA,Santa Clara County,37.37634,-121.94853,1.0,1.2,11.9,82.8,1.9,5.6,84.8,1035,,,,,,,,yes,site
+osm-209073657,none,Digital Realty Silicon Valley SJC29,Digital Realty,CA,Santa Clara County,37.37502,-121.9581,0.9,0,0.4,89.5,0.5,3.3,87.8,,,,,,,,,yes,site
+osm-209073647,none,Digital Realty Silicon Valley SJC30,Digital Realty,CA,Santa Clara County,37.37829,-121.95811,1.1,0,0.1,94.9,0.5,3.6,87.5,,,,,,,,,yes,site
+osm-38305431,none,Digital Realty Silicon Valley SJC34,Vantage,CA,Santa Clara County,37.37197,-121.97348,9.6,0.0,3.2,84.5,0.1,3.4,83.4,,,,,,,,,yes,site
+osm-8477460442,none,Digital West Data Center,,CA,San Luis Obispo County,35.25532,-120.64151,2.8,1.5,12.8,72.4,1.0,37.6,43.5,1777,,,,,,,,yes,site
+osm-31803515,none,EdgeConneX San Diego,EdgeConneX,CA,San Diego County,32.84231,-117.16934,0.9,0,4.3,53.1,0.6,17.6,46.7,,,,,,,,,yes,site
+osm-1460847458,none,EdgeCore Silicon Valley,,CA,Santa Clara County,37.38372,-121.96539,1.8,0.2,7.5,82.2,0.1,2.8,85.0,,,,,,,,,yes,site
+osm-933393863,none,Edgeconnex Data Center,EdgeConneX,CA,Sacramento County,38.5923,-121.27744,0.7,0.1,3.4,59.3,1.1,7.4,73.1,,,,,,,,,yes,site
+osm-35491576,none,Equinix SV1,Equinix,CA,Santa Clara County,37.24185,-121.78317,10.7,0.5,4.0,76.7,0.8,9.8,70.0,645,,,,,,,,yes,site
+osm-205823968,none,Equinix SV15,Equinix,CA,Santa Clara County,37.37588,-121.98854,2.9,0.0,0.4,90.4,0.1,2.6,83.6,,,,,,,,,yes,site
+osm-99813512,none,Equinix SV4,Equinix,CA,Santa Clara County,37.41456,-122.01458,2.8,0.3,15.7,70.2,0.3,11.1,54.0,,,,,,,,,yes,site
+osm-390287635,none,Equinix SV6,Equinix,CA,Santa Clara County,37.3996,-122.01456,0.5,1.8,3.1,81.5,0.4,2.5,87.4,,,,,,,,,yes,site
+osm-132746406,none,Equinix SV8,Equinix,CA,Santa Clara County,37.4459,-122.16078,0.3,0,0.4,87.2,0.1,3.7,40.4,,,,,,,,,yes,site
+osm-460076753,none,Equinix San Jose SV3,Equinix,CA,Santa Clara County,37.38827,-121.88843,2.5,1.5,1.4,77.4,0.3,7.8,73.8,,,,,,,,,yes,site
+osm-209117217,none,Evocative Santa Clara SJC11,,CA,Santa Clara County,37.38954,-121.96195,1.2,0,0.6,92.4,0.1,4.0,81.7,,,,,,,,,yes,site
+osm-12550746951,none,"Forescout Technologies, Inc.",,CA,Santa Clara County,37.32287,-121.94742,2.8,0,0.0,93.6,0.0,1.3,79.8,,,,,,,,,yes,site
+osm-383728972,none,Hurricane Electric Fremont 1,Hurricane Electric,CA,Alameda County,37.48986,-121.93102,0.8,0.8,4.5,80.4,1.7,9.7,75.5,820,,,,,,,,yes,site
+osm-384310269,none,Hurricane Electric Fremont 2,Hurricane Electric,CA,Alameda County,37.47183,-121.92031,4.2,0,0.6,93.1,0.3,20.9,67.7,,,,,,,,,yes,site
+osm-11924506303,none,IT,,CA,Riverside County,33.91029,-117.50302,2.8,0.0,10.6,40.8,0.3,11.5,58.2,,,,,,,,,yes,site
+osm-464371693,none,Kaiser Data Center,,CA,Napa County,38.25409,-122.2731,3.7,8.1,29.7,39.9,6.4,44.0,15.3,291,,,,,,,,yes,site
+osm-31800424,none,LightEdge SAN1,,CA,San Diego County,32.82787,-117.12993,1.9,0.4,7.2,82.9,0.1,11.9,71.5,,,,,,,,,yes,site
+osm-37877544,none,Lumen Sunnyvale 1,Lumen Technologies,CA,Santa Clara County,37.37344,-121.98781,1.8,0.0,0.3,92.3,0.1,2.3,84.0,,,,,,,,,yes,site
+osm-441502816,none,Lumen Technologies,,CA,Orange County,33.71678,-117.8058,2.0,0.0,0.9,95.9,2.1,8.9,76.7,1045,,,,,,,,yes,site
+osm-224998784,none,Microsoft,Microsoft,CA,Santa Clara County,37.36169,-121.94434,13.1,0,0.9,93.5,3.1,4.8,81.2,602,,,,,,,,yes,site
+osm-1296163129,none,Modesto Junior College West Data Center,Yosemite Community College District,CA,Stanislaus County,37.66515,-121.04004,0.1,3.5,29.7,48.2,3.8,10.4,55.3,773,,,,,,,,yes,site
+osm-888253616,none,NTT Silicon Valley data center campus,NTT,CA,Santa Clara County,37.36897,-121.95536,3.3,0.0,0.8,95.8,1.1,3.4,85.4,1305,,,,,,,,yes,site
+osm-978632013,none,Northwest Data Center and Communications Hub,,CA,Santa Clara County,37.43344,-122.18074,0.2,0,11.3,60.3,0.0,12.5,36.4,,,,,,,,,yes,site
+osm-10780794741,none,Ntirety data center,Ntirety,CA,San Francisco County,37.77965,-122.394,2.8,0,0.6,97.3,0.0,0.5,70.4,,,,,,,,,yes,site
+osm-5146323411,none,Open Computing Facility,,CA,Alameda County,37.86985,-122.25982,2.8,0,5.6,66.6,0.0,3.6,65.7,,,,,,,,,yes,site
+osm-37947313,none,OpenColo,Equinix,CA,Santa Clara County,37.37852,-121.95523,3.9,0,0.2,96.8,0.6,4.3,86.9,1549,,,,,,,,yes,site
+osm-780063735,none,PG&E Datacenter,,CA,Solano County,38.24626,-122.06721,1.3,2.1,5.4,74.3,14.8,11.9,57.4,617,,,,,,,,yes,site
+osm-40608200,none,Prime Santa Clara,Prime,CA,Santa Clara County,37.36613,-121.9624,4.6,0,0.9,86.8,0.0,2.0,85.8,,,,,,,,,yes,site
+osm-358946546,none,QES Computers,,CA,Alameda County,37.69948,-121.9038,,0.5,3.1,80.4,5.4,8.4,69.3,690,,,,,,,,yes,site
+osm-194049551,none,QTS Sacramento,Quality Technology Services,CA,Sacramento County,38.64635,-121.48622,2.1,0.1,3.8,83.9,10.9,9.2,62.4,745,,,,,,,,yes,site
+osm-54121151,none,QTS Santa Clara 1,Quality Technology Services,CA,Santa Clara County,37.39331,-121.97836,1.6,0,3.3,82.9,0.2,6.7,80.6,,,,,,,,,yes,site
+osm-32560290,none,RagingWire CA2,NTT,CA,Sacramento County,38.65042,-121.49061,9.1,5.5,6.2,78.9,12.4,9.5,60.4,48,,,,,,,,yes,site
+osm-190868312,none,RagingWire CA3,NTT,CA,Sacramento County,38.64424,-121.49876,3.5,0.6,2.3,84.5,5.5,11.3,67.6,483,,,,,,,,yes,site
+osm-2607827436,none,SDSU Computer Room,,CA,San Diego County,32.77503,-117.07089,2.8,0,1.2,86.9,0,2.3,69.3,,,,,,,,,yes,site
+osm-460159925,none,STACK Infrastructure,"Stack Infrastructure, Incorporated",CA,Santa Clara County,37.40276,-121.89154,9.2,0.0,1.0,80.7,0.3,2.6,83.6,,,,,,,,,yes,site
+osm-1460855151,none,STACK SVY02,Stack Infrastructure,CA,Santa Clara County,37.36193,-121.95374,3.1,0,0.5,91.7,0.9,2.5,84.5,1340,,,,,,,,yes,site
+osm-224174031,none,SV Colo,SV Colo,CA,Santa Clara County,37.36431,-121.9588,1.3,0,0.4,90.7,0.1,2.5,85.5,,,,,,,,,yes,site
+osm-8897151054,none,San Jose Colocation Center,CoreSite,CA,Santa Clara County,37.33412,-121.89165,2.8,0,0.2,91.9,0.1,2.2,82.5,2052,,,,,,,,yes,site
+osm-424945845,none,Serverfarm - LAX1,Serverfarm LLC.,CA,Los Angeles County,33.92174,-118.38644,2.7,0.0,2.3,90.4,0.4,4.3,86.1,1200,,,,,,,,yes,site
+osm-209087373,none,Silicon Valley SJC31,Digital Realty,CA,Santa Clara County,37.37157,-121.94776,6.9,1.6,6.7,86.3,2.3,5.0,84.8,594,,,,,,,,yes,site
+osm-492699069,none,TPx Colocation Datacenter,TPx Communications,CA,Orange County,33.70751,-117.8441,0.9,0.6,12.1,83.2,1.4,11.5,79.5,,,,,,,,,yes,site
+osm-451413811,none,Unnamed data center,,CA,Santa Clara County,37.33364,-121.88798,2.3,0,0.5,92.3,0.1,1.4,82.0,,,,,,,,,yes,site
+osm-209105766,none,Unnamed data center,,CA,Santa Clara County,37.37978,-121.94991,0.4,0,0.7,94.2,1.1,5.2,83.9,1424,,,,,,,,yes,site
+osm-930540164,none,Unnamed data center,,CA,San Diego County,33.1536,-117.23885,0.3,0,2.9,50.9,0.0,9.2,53.4,,,,,,,,,yes,site
+osm-1314010354,none,Vantage Santa Clara CA2,Vantage Data Centers,CA,Santa Clara County,37.36403,-121.94684,3.0,0,0.1,96.9,2.7,4.6,83.0,679,,,,,,,,yes,site
+osm-384310259,none,XO Fremont,XO,CA,Alameda County,37.47534,-121.92211,1.5,0.0,1.3,89.0,0.4,22.1,68.8,,,,,,,,,yes,site
+osm-10880725408,none,e360,,CA,Contra Costa County,37.97108,-122.04374,2.8,0.0,2.0,90.1,1.3,4.7,77.3,1602,,,,,,,,yes,site
+osm-12112270180,none,Flexential - Denver - Aurora,Flexential,CO,Arapahoe County,39.66105,-104.84883,2.8,2.6,4.7,74.0,0.2,29.9,45.9,1652,,,,,,,,yes,site
+osm-11400893880,none,Flexential - Denver - Centennial Data Center,Flexential,CO,Arapahoe County,39.59387,-104.84316,2.8,0.7,22.6,71.2,4.7,38.7,48.3,774,,,,,,,,yes,site
+osm-89784186,none,Flexential Denver - Downtown,Flexential,CO,Denver County,39.74591,-104.99437,3.2,0,0.9,92.6,0.0,2.7,88.2,,,,,,,,,yes,site
+osm-426586135,none,Google - Thornton,Google,CO,Adams County,39.92242,-104.98324,2.0,16.3,30.9,42.8,7.0,25.8,47.1,107,,,,,,,,yes,site
+osm-845775548,none,JPMorgan Chase,JPMorgan Chase,CO,Broomfield County,39.98909,-105.0207,4.3,19.9,53.4,18.0,12.0,41.3,31.4,119,,,,,,,,yes,site
+osm-52958203,none,Pearl Plaza Office Building,,CO,Denver County,39.74523,-104.97933,1.1,0,2.1,90.0,0,1.7,83.2,,,,,,,,,yes,site
+osm-813532303,none,SAP COS02,SAP,CO,El Paso County,38.98889,-104.78638,1.1,0.1,50.3,26.1,0.4,48.6,31.4,,,,,,,,,yes,site
+osm-1083841125,none,T5@Colorado Springs,,CO,El Paso County,38.78617,-104.78853,1.7,2.2,53.7,35.6,0.4,26.6,49.2,,,,,,,,,yes,site
+osm-453969917,none,Time Warner Datacenter,,CO,Arapahoe County,39.59959,-104.86025,2.2,8.6,26.4,44.6,2.0,23.0,51.2,37,,,,,,,,yes,site
+osm-465530450,none,Verizon,Verizon,CO,Arapahoe County,39.58925,-104.87793,0.2,3.7,9.5,81.2,0.3,12.5,67.6,44,,,,,,,,yes,site
+osm-400540223,none,Walmart Colorado Data Center,Walmart,CO,El Paso County,38.98575,-104.78727,5.0,0.0,51.7,20.7,0.4,46.9,33.3,,,,,,,,,yes,site
+osm-200989527,none,Xfinity/Comcast Data Center,,CO,Arapahoe County,39.58831,-104.83243,1.2,4.9,33.3,56.8,5.3,33.3,53.6,155,,,,,,,,yes,site
+osm-292506449,none,zColo by Zayo,,CO,Arapahoe County,39.59058,-104.84699,3.9,0.8,32.6,57.6,3.3,36.7,53.3,1098,,,,,,,,yes,site
+osm-571010571,none,CyrusOne Norwalk,CyrusOne,CT,Western Connecticut Planning Region,41.11309,-73.38865,1.8,0,11.9,22.9,0.0,13.5,20.3,,,,,,,,,yes,site
+osm-122665255,none,Digital Realty New York HVN10,Digital Realty,CT,Greater Bridgeport Planning Region,41.24085,-73.1473,3.1,0,11.3,38.3,0,11.3,10.7,,,,,,,,,yes,site
+osm-8767284091,none,Ergonomic Group,,CT,Capitol Planning Region,41.70708,-72.58986,2.8,0.6,18.8,51.6,0.9,17.8,22.4,1225,,,,,,,,yes,site
+osm-959969621,none,Unnamed data center,,CT,South Central Connecticut Planning Region,41.47881,-72.80101,1.2,0,15.6,17.0,0.6,21.6,25.1,706,,,,,,,,yes,site
+osm-878795698,none,amnet Data Center,,CT,Western Connecticut Planning Region,41.09183,-73.51672,0.2,0,24.7,49.7,0.0,9.9,15.8,,,,,,,,,yes,site
+osm-751881301,none,CoreSite DC1,CoreSite,DC,District of Columbia,38.90289,-77.02915,2.8,0.4,0.6,94.3,0.1,6.1,86.0,,,,,,,,,yes,site
+osm-497151852,none,Cologix Jacksonville JAX1,,FL,Duval County,30.33143,-81.66243,0.7,0,11.6,81.1,0.0,12.1,60.1,,,,,,,,,yes,site
+osm-523886201,none,Cyxtera Tampa TP1,Cyxtera,FL,Hillsborough County,27.94553,-82.35116,2.2,0,3.9,61.2,0.3,12.1,46.5,,,,,,,,,yes,site
+osm-958728802,none,E-Foam,,FL,Orange County,28.57794,-81.56455,0.2,0.1,31.7,34.2,0.2,19.5,29.5,,,,,,,,,yes,site
+osm-741629998,none,Flexential Fort Lauderdale,Flexential,FL,Broward County,26.19009,-80.1933,1.7,0,7.5,64.1,0.0,14.5,54.4,,,,,,,,,yes,site
+osm-12112266917,none,Flexential Jacksonville,Flexential,FL,Duval County,30.24575,-81.58172,2.8,0,10.9,45.9,0.3,9.3,37.7,1330,,,,,,,,yes,site
+osm-1085608797,none,Flexential Tampa - North,Flexential,FL,Hillsborough County,28.07386,-82.36834,0.7,0,0.3,6.8,0,5.8,14.2,,,,,,,,,yes,site
+osm-12112380995,none,Flexential Tampa - West,Flexential,FL,Hillsborough County,28.0373,-82.53998,2.8,0.1,6.4,41.2,0.0,8.0,43.6,,,,,,,,,yes,site
+osm-429782814,none,HiPerGator,University of Florida,FL,Alachua County,29.67279,-82.29978,2.9,0,10.1,48.9,0.1,9.8,20.4,,,,,,,,,yes,site
+osm-435518280,none,NAP of the Americas,,FL,Miami-Dade County,25.78238,-80.19308,2.8,0,3.6,87.5,0.1,5.1,64.6,,,,,,,,,yes,site
+osm-3406476814,none,NocRoom Miami IT Services,,FL,Miami-Dade County,25.64656,-80.42343,2.8,0,51.7,45.9,1.4,34.9,49.3,1215,,,,,,,,yes,site
+osm-3406467087,none,NocRoom Miami IT Services,,FL,Miami-Dade County,25.79155,-80.31775,2.8,0,12.1,70.6,0.0,11.5,78.5,,,,,,,,,yes,site
+osm-1017518460,none,T-Mobile Everglades MSO Data Center,,FL,Broward County,26.185,-80.28692,1.1,0,7.1,76.5,0.0,10.7,52.4,,,,,,,,,yes,site
+osm-609126465,none,Unnamed data center,,FL,Orange County,28.61747,-81.39344,2.5,0.1,8.6,31.9,0.1,8.1,38.0,,,,,,,,,yes,site
+osm-435531451,none,Unnamed data center,,FL,Miami-Dade County,25.79754,-80.23003,0.4,0,1.7,93.5,0.0,3.8,81.5,,,,,,,,,yes,site
+osm-635022480,none,Ascent - Atlanta Data Center,Ascent,GA,Fulton County,34.05714,-84.27302,13.7,0.0,8.6,38.5,0.3,7.7,37.3,,,,,,,,,yes,site
+osm-8109664813,none,Atlanta ATL13,Digital Realty,GA,Fulton County,33.75575,-84.39133,4.5,0,1.0,93.8,0.1,6.3,80.7,,,,,,,,,yes,site
+osm-713410334,none,Centersquare Atlanta ATL1,,GA,Douglas County,33.74423,-84.58122,5.7,0.0,8.8,23.1,0.1,6.9,45.3,1642,,,,,,,,yes,site
+osm-536784688,none,CenturyLink,,GA,Fulton County,33.76514,-84.38374,0.5,0,2.0,80.1,0.1,3.7,77.8,,,,,,,,,yes,site
+osm-269166415,none,Cox Data Center,,GA,Fulton County,34.0362,-84.31955,2.9,0,4.1,33.6,0.2,4.3,36.2,,,,,,,,,yes,site
+osm-958153769,none,DLI ONE,DLI ONE,GA,Muscogee County,32.4981,-84.88357,9.7,0.1,24.3,40.2,0.0,15.3,25.9,,,,,,,,,yes,site
+osm-284044002,none,DataSite Atlanta,datasite,GA,Cobb County,33.92551,-84.48162,1.8,0,4.9,52.0,0.0,5.6,41.0,,,,,,,,,yes,site
+osm-975064000,none,Digital Realty Atlanta ATL11,Digital Realty,GA,Douglas County,33.74656,-84.57974,7.2,0.0,8.0,37.1,0.3,7.1,45.7,1472,,,,,,,,yes,site
+osm-278560778,none,Digital Realty Data Center,Digital Realty,GA,Fulton County,33.65703,-84.4152,3.0,0.5,6.0,81.9,0.6,14.4,59.4,,,,,,,,,yes,site
+osm-39083797,none,Flexential Atlanta - Alpharetta Data Center,Flexential,GA,Fulton County,34.08701,-84.25175,1.7,0.0,7.1,44.0,0.0,10.3,32.4,,,,,,,,,yes,site
+osm-1097502168,none,Flexential Atlanta - Douglasville 1,Flexential,GA,Douglas County,33.73106,-84.61608,4.9,1.0,24.0,0.1,1.2,10.3,7.7,602,,,,,,,,yes,site
+osm-1258702591,none,Flexential Atlanta - Douglasville 2,Flexential,GA,Douglas County,33.7307,-84.61124,7.1,6.9,15.0,11.6,1.3,11.0,14.7,123,,,,,,,,yes,site
+osm-392324240,none,Flexential Atlanta - Norcross,Flexential,GA,Gwinnett County,33.95477,-84.19856,0.7,0.0,7.3,53.8,0.1,10.2,42.2,,,,,,,,,yes,site
+osm-578435601,none,Google Datacenter - Douglas County,Switch,GA,Douglas County,33.75086,-84.58535,63.8,0.6,10.8,31.5,0.6,8.5,38.9,368,,,,,,,,yes,site
+osm-4879481820,none,Google Fiber,Google,GA,Fulton County,33.77157,-84.36686,2.8,0.3,3.9,76.4,0.1,4.7,48.2,,,,,,,,,yes,site
+osm-34770750,none,Hewlett-Packard,,GA,Fulton County,34.08223,-84.26745,29.7,0.0,8.6,35.7,0.0,8.2,41.1,,,,,,,,,yes,site
+osm-615593145,none,Mapletree Industrial,,GA,Fulton County,34.09658,-84.23739,2.7,0.0,13.9,39.6,0.2,12.9,27.7,,,,,,,,,yes,site
+osm-1054387470,none,Meta Stanton Springs Data Center,Meta,GA,Newton County,33.60076,-83.70034,207.5,0.2,9.7,4.5,2.1,10.6,3.4,710,,,,,,,,yes,site
+osm-1472128597,none,QTS,Quality Technology Services,GA,Fayette County,33.44836,-84.52265,5.2,0,21.1,10.0,0.2,14.6,11.5,,,,,,,,,yes,site
+osm-1472128598,none,QTS,Quality Technology Services,GA,Fayette County,33.45093,-84.52362,7.8,0,15.1,1.4,0.2,13.6,9.6,,,,,,,,,yes,site
+osm-269847438,none,QTS Atlanta Data Center 1,Quality Technology Services,GA,Fulton County,33.77763,-84.42066,23.0,0.1,4.8,64.2,0.4,5.9,46.4,,,,,,,,,yes,site
+osm-387378765,none,QTS Suwanee,Quality Technology Services,GA,Gwinnett County,34.03623,-84.05927,33.4,0.1,6.6,52.1,0.1,8.9,37.5,2036,,,,,,,,yes,site
+osm-39083830,none,Secure Data Center,,GA,Fulton County,34.09371,-84.25088,4.2,0,3.2,20.0,0.1,11.4,35.2,,,,,,,,,yes,site
+osm-39083541,none,Strategic Datasphere,,GA,Fulton County,34.0948,-84.2357,2.9,0.4,13.6,33.5,0.1,13.1,25.7,,,,,,,,,yes,site
+osm-891031651,none,T5 Data Center,,GA,Fulton County,34.07592,-84.26432,3.4,0.1,16.9,36.7,0.1,8.7,36.5,,,,,,,,,yes,site
+osm-1282332209,none,UPS Data Center,,GA,Forsyth County,34.10338,-84.21497,4.0,0.0,14.7,45.6,1.6,10.7,29.8,1198,,,,,,,,yes,site
+osm-545704217,none,Unnamed data center,,GA,Cobb County,34.0707,-84.67591,0.4,0.6,18.5,26.2,0.3,8.9,20.2,,,,,,,,,yes,site
+osm-1012918195,none,Unnamed data center,,GA,Fulton County,34.06099,-84.27398,4.0,0.0,10.8,35.8,0.2,8.4,38.4,,,,,,,,,yes,site
+osm-104082694,none,Aureon,,IA,Polk County,41.588,-93.63101,0.3,0.0,7.5,87.0,0.7,15.8,62.9,,,,,,,,,yes,site
+osm-837139011,none,ForceAmp.com,,IA,Johnson County,41.704,-91.58708,0.1,0,20.4,36.4,0.3,25.8,24.8,1964,,,,,,,,yes,site
+osm-342664739,none,Geneseo Communications Inc,,IA,Scott County,41.55027,-90.48241,1.2,8.2,29.5,52.1,4.4,28.5,31.2,146,,,,,,,,yes,site
+osm-944024849,none,Unnamed data center,,IA,Polk County,41.55812,-93.52801,0.5,0.6,34.9,50.6,11.3,30.3,14.9,416,,,,,,,,yes,site
+osm-903642490,none,Family History Center,The Church of Jesus Christ of Latter-day Saints,ID,Bear Lake County,42.3173,-111.30424,0.1,0.3,15.5,76.0,18.9,51.4,23.7,729,,,,,,,,yes,site
+osm-290101976,none,VentureData,,ID,Madison County,43.82524,-111.78209,0.4,2.3,8.1,80.3,3.9,15.8,52.6,1058,,,,,,,,yes,site
+osm-1217649348,none,Aligned Data Center - Chicago ORD-01,Aligned,IL,Cook County,41.91361,-87.91748,7.0,0,10.5,80.1,0.1,15.9,61.1,,,,,,,,,yes,site
+osm-377345296,none,Centersquare Elk Grove Village Data Center Campus ORD2,Centersquare,IL,DuPage County,41.99351,-87.95791,11.5,3.5,7.4,80.2,1.2,5.2,88.5,214,,,,,,,,yes,site
+osm-530024353,none,Centersquare Lisle ORD4 Data Center,Centersquare,IL,DuPage County,41.80234,-88.09489,8.3,0,11.4,60.5,1.2,13.9,35.2,932,,,,,,,,yes,site
+osm-11098469355,none,CoreSite Chicago Data Center (CH1),CoreSite,IL,Cook County,41.87594,-87.63147,2.8,0.1,2.5,86.4,0.7,6.4,73.3,931,,,,,,,,yes,site
+osm-841813139,none,CoreSite Chicago Data Center (CH2),CoreSite,IL,Cook County,41.8628,-87.6413,1.4,0,0.5,96.1,0.6,4.4,86.7,706,,,,,,,,yes,site
+osm-1154349280,none,Datacenter (386),UChicago Argonne LLC,IL,DuPage County,41.70713,-87.97596,0.3,0.5,32.2,32.1,0.5,27.1,14.1,,,,,,,,,yes,site
+osm-128499684,none,Digital Realty CH1,Digital Realty,IL,Cook County,41.99431,-87.96334,18.8,9.9,9.3,72.5,1.1,5.7,87.1,105,,,,,,,,yes,site
+osm-409296605,none,Digital Realty Chicago ORD12,Digital Realty,IL,Cook County,41.92838,-87.85924,2.1,0,10.8,81.1,0.0,9.5,72.2,,,,,,,,,yes,site
+osm-156520409,none,Digital Realty ORD10,Digital Realty,IL,Cook County,41.85353,-87.61834,5.0,0,2.9,88.7,0.5,10.4,58.9,1513,,,,,,,,yes,site
+osm-149379943,none,Digital Realty ORD11,Digital Realty,IL,Cook County,41.87429,-87.62995,0.2,0.1,1.3,93.0,0.7,6.7,71.3,810,,,,,,,,yes,site
+osm-174242795,none,EdgeConneX CHI01,EdgeConneX,IL,Cook County,42.00165,-87.95129,7.0,0,1.8,97.0,1.5,7.3,85.5,1237,,,,,,,,yes,site
+osm-384690290,none,Element Critical CH1,Element Critical,IL,DuPage County,41.97576,-87.96469,2.1,0,14.9,59.5,0.4,8.4,73.5,1539,,,,,,,,yes,site
+osm-377212693,none,Element Critical CH2,Element Critical,IL,DuPage County,41.97423,-87.96718,1.0,0,17.4,65.9,0.0,9.0,70.6,,,,,,,,,yes,site
+osm-377032061,none,Equinix Chicago CH3,Equinix,IL,Cook County,42.00116,-87.95521,3.1,0,2.3,96.6,1.3,5.1,88.9,1050,,,,,,,,yes,site
+osm-243242167,none,Equinix Chicago Data CH7,Equinix,IL,DuPage County,41.81256,-87.97284,1.1,0.2,15.7,70.7,0.0,17.2,41.5,,,,,,,,,yes,site
+osm-210222970,none,Iron Mountain Data & Record Storage,Iron Mountain,IL,Cook County,41.8488,-87.64551,2.4,0.0,2.3,88.0,0.0,3.7,89.2,,,,,,,,,yes,site
+osm-124088810,none,Lincoln Rackhouse,,IL,DuPage County,41.77216,-88.21709,1.6,0.0,15.0,60.3,1.0,17.5,64.7,560,,,,,,,,yes,site
+osm-578443547,none,Microsoft - Azure Datacenter,Microsoft,IL,Cook County,41.92301,-87.91824,7.0,0.3,5.1,77.9,0.2,21.9,51.5,,,,,,,,,yes,site
+osm-998245264,none,Microsoft Data Center - Hoffman Estates,,IL,Cook County,42.07695,-88.13389,48.3,8.3,48.9,24.5,4.6,40.9,25.6,12,,,,,,,,yes,site
+osm-138260136,none,NCSA Petascale Computing Facility,,IL,Champaign County,40.09526,-88.24203,1.0,0.4,19.1,73.1,6.0,23.6,44.3,826,,,,,,,,yes,site
+osm-1154636644,none,NTT Chicago CH1,NTT,IL,DuPage County,41.9883,-88.0068,9.5,0.2,31.8,52.2,0.4,21.4,46.0,,,,,,,,,yes,site
+osm-10537283366,none,Netrality,Netrality,IL,Cook County,41.87288,-87.63344,2.8,0.1,2.2,85.0,0.7,6.8,76.6,598,,,,,,,,yes,site
+osm-209786637,none,QTS Chicago,Quality Technology Services,IL,Cook County,41.84219,-87.66901,6.1,0.6,4.2,73.6,0.1,2.5,87.1,,,,,,,,,yes,site
+osm-863162822,none,STACK Chicago CHI01,Stack Infrastructure,IL,Cook County,42.00684,-87.96519,6.8,0,4.1,94.7,0.2,8.1,81.8,,,,,,,,,yes,site
+osm-152449872,none,Serverfarm CH1,Serverfarm,IL,Cook County,41.87094,-87.64014,1.3,0,0.8,93.6,0.6,4.5,84.7,747,,,,,,,,yes,site
+osm-383545769,none,Skybox Chicago I,Skybox,IL,Cook County,41.99367,-87.97352,4.0,1.4,8.5,82.5,1.2,8.2,76.6,319,,,,,,,,yes,site
+osm-863162820,none,Stream Chicago II,Stream,IL,Cook County,41.99912,-87.95776,5.0,0,4.0,94.1,1.2,4.4,89.9,760,,,,,,,,yes,site
+osm-1219083552,none,T5 Chicago II,T5 Data Centers,IL,Cook County,42.02308,-87.9742,6.3,0.7,15.2,53.7,0.3,13.0,62.2,,,,,,,,,yes,site
+osm-1133944585,none,Unnamed data center,,IL,Madison County,38.81056,-89.9487,,0.0,12.9,46.5,0.1,11.9,19.6,2087,,,,,,,,yes,site
+osm-1426146790,none,Unnamed data center,,IL,DuPage County,41.79538,-88.24692,3.9,5.6,32.8,37.2,5.9,28.1,35.3,240,,,,,,,,yes,site
+osm-343593591,none,Unnamed data center,,IL,DuPage County,41.90535,-88.21951,0.3,5.1,22.5,44.8,8.8,22.2,31.2,296,,,,,,,,yes,site
+osm-317466755,none,VISA,VISA,IL,Lake County,42.21676,-87.95285,1.3,0.0,24.4,66.8,2.1,27.0,34.8,1288,,,,,,,,yes,site
+osm-10945121336,none,West Monroe,,IL,Cook County,41.88053,-87.63594,2.8,0,1.8,78.2,0.2,3.6,83.2,1469,,,,,,,,yes,site
+osm-978934687,none,Digital Crossroad,Digital Crossroad,IN,Lake County,41.70742,-87.52019,2.7,0.9,2.7,38.5,0.8,5.4,36.2,1383,,,,,,,,yes,site
+osm-203432103,none,IU Data Center,Indiana University,IN,Monroe County,39.17442,-86.5007,2.2,0.4,33.4,54.8,0.1,24.1,31.6,,,,,,,,,yes,site
+osm-7264976228,none,Learning GIS!,,IN,Tippecanoe County,40.42182,-86.91535,5.6,0,9.2,79.2,5.1,19.3,47.4,926,,,,,,,,yes,site
+osm-581234765,none,Cloud Storage Corp,,KS,Ellis County,38.87213,-99.30019,0.3,2.0,19.7,75.7,23.7,24.5,46.6,335,,,,,,,,yes,site
+osm-502927599,none,Data Center Lenexa,,KS,Johnson County,38.92517,-94.77029,1.0,0.3,48.5,40.3,3.6,30.9,49.9,695,,,,,,,,yes,site
+osm-598261190,none,State Farm Data Center,,KS,Johnson County,38.94011,-94.86769,4.6,1.3,35.1,16.3,9.1,31.3,17.6,353,,,,,,,,yes,site
+osm-880052062,none,TierPoint data center,TierPoint,KS,Johnson County,38.94067,-94.75523,1.3,0.2,32.6,59.0,0.3,24.0,60.8,,,,,,,,,yes,site
+osm-598263496,none,U.S. Bank National Data Process Center,,KS,Johnson County,38.93564,-94.86447,3.7,7.8,32.9,12.2,8.2,35.6,16.4,256,,,,,,,,yes,site
+osm-1024384322,none,Unnamed data center,,KS,Johnson County,38.92681,-94.76837,0.1,0.0,32.9,59.0,3.1,31.9,47.8,966,,,,,,,,yes,site
+osm-1254161871,none,Dynamics Mining,,KY,Hopkins County,37.36299,-87.54712,10.1,1.6,31.1,8.3,18.3,22.1,5.3,618,,,,,,,,yes,site
+osm-1456953254,none,East Kentucky Network Datacenter,,KY,Floyd County,37.60018,-82.67876,0.4,0.2,11.5,7.1,0.0,8.2,4.2,,,,,,,,,yes,site
+osm-330276516,none,Flexential Louisville - Downtown,Flexential,KY,Jefferson County,38.2425,-85.73335,0.8,0,3.9,75.9,0.1,7.9,63.6,,,,,,,,,yes,site
+osm-329551673,none,Flexential Louisville - East,Flexential,KY,Jefferson County,38.2772,-85.50724,0.8,0.7,17.6,56.2,2.4,25.8,33.1,1175,,,,,,,,yes,site
+osm-3468203102,none,Center for Computation & Technology (CCT),,LA,East Baton Rouge Parish,30.40745,-91.17255,2.8,0.4,6.7,45.3,0.0,15.3,37.7,1804,,,,,,,,yes,site
+osm-29827954,none,CoreSite BO1,,MA,Middlesex County,42.37671,-71.07976,3.1,0,0.5,93.6,0.1,3.0,79.4,,,,,,,,,yes,site
+osm-214321737,none,Markley Data Center,Markley Group,MA,Middlesex County,42.63026,-71.30442,2.8,0.2,1.7,67.2,0.9,8.1,51.9,1115,,,,,,,,yes,site
+osm-211832626,none,TierPoint data center,TierPoint,MA,Essex County,42.68571,-71.2086,1.2,0.0,6.9,40.8,0.3,7.7,18.4,,,,,,,,,yes,site
+osm-363017375,none,AiNET,,MD,Prince George's County,39.05282,-76.92591,1.0,0.0,16.2,26.8,1.3,11.3,20.3,403,,,,,,,,yes,site
+osm-9669405859,none,AiNET One Market Center,AiNET,MD,Baltimore city,39.29176,-76.62039,2.9,0,0.5,96.5,0.0,3.7,85.8,,,,,,,,,yes,site
+osm-336387583,none,Baltimore Technology Park,,MD,Baltimore city,39.27538,-76.62553,0.7,2.2,2.9,78.7,0.2,7.5,73.0,,,,,,,,,yes,site
+osm-9669340912,none,Crown Castle Baltimore,Crown Castle Fiber,MD,Baltimore city,39.2877,-76.60649,2.8,0.1,2.9,85.8,0.1,2.8,82.8,,,,,,,,,yes,site
+osm-16282459,none,CyberNAP Glen Burnie,AiNET,MD,Anne Arundel County,39.14024,-76.60643,2.1,0,7.4,51.5,0.0,8.0,36.3,,,,,,,,,yes,site
+osm-11167641842,none,Expedient Owings Mills,Expedient,MD,Baltimore County,39.42732,-76.81155,2.8,0.6,14.8,27.4,0.6,17.6,20.6,486,,,,,,,,yes,site
+osm-11168593094,none,Expedient Tidepoint,Expedient,MD,Baltimore city,39.27466,-76.59167,2.8,0,0.8,50.0,0.0,4.1,58.8,,,,,,,,,yes,site
+osm-931369845,none,Johns Hopkins Data Center,,MD,Baltimore city,39.29356,-76.55174,0.1,0,10.9,73.6,0.2,10.3,75.0,,,,,,,,,yes,site
+osm-93210344,none,Lincoln Rackhouse Maryland,Lincoln Rackhouse,MD,Montgomery County,39.05856,-76.96432,3.4,0.0,16.2,67.5,0.4,15.1,24.8,,,,,,,,,yes,site
+osm-610845529,none,TierPoint Baltimore BWI,,MD,Anne Arundel County,39.21345,-76.68285,0.8,0,9.5,21.4,0.1,7.2,32.0,,,,,,,,,yes,site
+osm-178331621,none,Unnamed data center,,MD,Frederick County,39.37778,-77.41152,1.5,0.5,15.4,64.5,8.3,18.5,42.3,647,,,,,,,,yes,site
+osm-1143804764,none,Unnamed data center,,MD,Howard County,39.13368,-76.85141,2.6,0.7,32.8,14.8,0.2,12.6,20.5,1737,,,,,,,,yes,site
+osm-7171975407,none,FirstLight Data Center,FirstLight,ME,Cumberland County,43.65784,-70.26138,2.8,0.2,2.0,93.2,0.1,6.5,52.1,,,,,,,,,yes,site
+osm-667796922,none,Oxford Networks,FirstLight,ME,Cumberland County,43.89507,-69.92315,1.3,0.1,25.8,35.3,0.9,25.5,26.6,1170,,,,,,,,yes,site
+osm-8641856300,none,Chick-fil-A Hiring Center,Dennis Sampier,MI,Macomb County,42.62794,-82.98839,2.8,0.8,18.1,78.4,0.6,27.7,53.6,,,,,,,,,yes,site
+osm-812630939,none,Comcast,Comcast,MI,Wayne County,42.2139,-83.19821,,0,16.8,69.6,0.1,16.7,63.3,,,,,,,,,yes,site
+osm-377585075,none,EdgeConneX Detroit DET01,EdgeConneX,MI,Oakland County,42.4477,-83.26267,0.9,0.1,17.7,39.7,0.1,11.9,33.0,,,,,,,,,yes,site
+osm-544536822,none,Liquid Web,,MI,Eaton County,42.68795,-84.64299,0.5,3.5,18.3,47.8,5.1,19.8,25.2,825,,,,,,,,yes,site
+osm-545060574,none,"Liquid Web, Inc",,MI,Eaton County,42.70539,-84.66609,1.7,3.9,30.6,47.0,13.1,26.8,21.7,470,,,,,,,,yes,site
+osm-903236619,none,Quicken Loans data center,Quicken Loans,MI,Wayne County,42.32618,-83.06976,1.1,0.4,6.2,77.8,0.2,11.9,60.4,,,,,,,,,yes,site
+osm-773848531,none,US Signal data center,US Signal,MI,Wayne County,42.23533,-83.44414,0.6,8.3,45.4,27.8,8.8,22.5,25.7,251,,,,,,,,yes,site
+osm-755540694,none,Unnamed data center,,MI,Genesee County,42.96871,-83.7796,0.8,0.2,26.0,40.3,9.6,27.2,27.6,793,,,,,,,,yes,site
+osm-71187940,none,Verizon Wireless data center,Verizon Wireless,MI,Wayne County,42.32627,-83.07699,0.6,0.1,10.6,67.4,0.2,13.4,61.8,,,,,,,,,yes,site
+osm-1307072785,none,Ark Duluth Data Center,,MN,St. Louis County,46.82747,-92.13043,0.6,1.1,18.5,17.7,0.6,17.8,8.6,,,,,,,,,yes,site
+osm-718465287,none,Epic / Mayo Data Center,,MN,Olmsted County,44.07082,-92.52212,1.1,3.8,40.9,21.6,5.6,34.0,32.3,769,,,,,,,,yes,site
+osm-52227492,none,Flexential Minneapolis - Chaska,Flexential,MN,Carver County,44.85159,-93.59883,3.1,1.2,20.7,33.8,7.1,29.9,18.3,903,,,,,,,,yes,site
+osm-131874718,none,H5 Minneapolis,H5,MN,Ramsey County,44.97225,-93.14746,2.5,1.2,15.2,42.2,0.3,16.5,32.9,,,,,,,,,yes,site
+osm-63619642,none,Minnesota Gateway Data Center,,MN,Hennepin County,44.9713,-93.25465,2.0,1.1,5.0,86.9,0.2,4.2,71.6,,,,,,,,,yes,site
+osm-45448535,none,Unnamed data center,,MN,Hennepin County,44.99146,-93.28029,1.2,0.0,7.2,88.3,0.2,8.1,64.4,,,,,,,,,yes,site
+osm-553884511,none,Carfax,,MO,Boone County,38.92351,-92.28862,0.9,2.1,28.4,44.8,1.5,26.9,21.1,977,,,,,,,,yes,site
+osm-1371348227,none,CenturyLink,,MO,Caldwell County,39.74405,-93.99738,,0.0,26.1,45.0,25.8,43.3,10.2,488,,,,,,,,yes,site
+osm-617511179,none,Genome Data Center,Washington University in St. Louis,MO,St. Louis city,38.63657,-90.25539,0.6,0.1,0.9,86.6,0.1,9.9,71.0,,,,,,,,,yes,site
+osm-9861806598,none,Netrality Data Centers,,MO,Jackson County,39.10104,-94.57998,5.6,0.3,4.2,88.2,0.2,8.5,74.1,2002,,,,,,,,yes,site
+osm-42323063,none,Netrality Data Centers,,MO,St. Louis city,38.62952,-90.19679,1.1,0.0,3.4,86.3,0.5,7.9,75.5,,,,,,,,,yes,site
+osm-288909509,none,Unnamed data center,,MO,Platte County,39.29012,-94.68505,0.7,2.4,65.2,21.6,9.4,33.8,36.1,613,,,,,,,,yes,site
+osm-195165330,none,Unnamed data center,,MO,Platte County,39.2906,-94.67586,1.4,0,26.5,68.0,9.9,34.8,31.9,648,,,,,,,,yes,site
+osm-195165354,none,Unnamed data center,,MO,Platte County,39.29566,-94.67347,5.5,4.3,39.0,39.1,14.6,32.2,29.4,234,,,,,,,,yes,site
+osm-195169261,none,Unnamed data center,,MO,Platte County,39.30241,-94.68479,1.2,10.1,30.7,46.3,11.3,34.8,34.1,204,,,,,,,,yes,site
+osm-1077131079,none,xAI Macrohardrr,xAI,MS,DeSoto County,34.99349,-90.03417,18.7,1.0,19.2,22.7,0.6,21.1,21.1,,,,,,,,,yes,site
+osm-1417637306,none,State of Montana Data Center,State of Montana,MT,Custer County,46.4069,-105.82064,0.2,9.1,46.2,35.9,11.3,38.2,34.2,68,,,,,,,,yes,site
+osm-10567817971,none,Brandaleone Lab for Data and Visualization,Duke Libraries,NC,Durham County,36.0031,-78.93853,2.8,0.0,4.0,56.2,0.0,7.4,37.9,,,,,,,,,yes,site
+osm-460089167,none,Facebook Forest City Data Center,Meta,NC,Rutherford County,35.3157,-81.82475,111.3,0,34.9,5.8,0.5,27.6,3.0,1417,,,,,,,,yes,site
+osm-1307920829,none,Flexential Charlotte - North,Flexential,NC,Mecklenburg County,35.32975,-80.76578,1.4,0.4,9.6,21.0,0.2,10.4,25.6,,,,,,,,,yes,site
+osm-215630401,none,Flexential Charlotte - South,Flexential,NC,Mecklenburg County,35.13543,-80.93687,0.8,0,2.7,76.1,0.3,13.5,47.3,,,,,,,,,yes,site
+osm-12112361725,none,Flexential Raleigh,Flexential,NC,Wake County,35.85053,-78.82914,2.8,0.5,9.8,62.0,0.1,12.2,35.1,,,,,,,,,yes,site
+osm-9474864,none,Google Data Center,Google,NC,Caldwell County,35.89474,-81.54651,78.2,0.1,17.3,20.2,0.3,13.8,17.2,1345,,,,,,,,yes,site
+osm-838817943,none,SEGRA,,NC,Mecklenburg County,35.18005,-80.92636,0.4,0.0,11.2,36.9,1.7,13.7,20.3,616,,,,,,,,yes,site
+osm-233888384,none,Segra Data Center,,NC,Wake County,35.72499,-78.66236,1.1,0.0,18.7,22.0,3.3,23.8,27.3,586,,,,,,,,yes,site
+osm-516686211,none,Spectrum Charlotte National Data Center,,NC,Mecklenburg County,35.14279,-80.91621,2.1,0,15.1,34.4,0.1,10.1,31.2,,,,,,,,,yes,site
+osm-715098032,none,T5 Charlotte Campus,,NC,Cleveland County,35.25045,-81.39501,8.7,0.1,30.1,23.8,2.2,35.2,8.9,1222,,,,,,,,yes,site
+osm-838817907,none,TierPoint - Charlotte Data Center,TierPoint,NC,Mecklenburg County,35.1732,-80.92812,1.4,0.2,13.2,40.8,1.6,13.5,17.5,1138,,,,,,,,yes,site
+osm-923167491,none,Unnamed data center,,NC,Union County,35.17938,-80.57017,14.0,3.7,5.9,0.4,8.5,15.1,0.5,228,,,,,,,,yes,site
+osm-7324132050,none,Windstream Communications,,NC,Durham County,35.88138,-78.85156,2.9,0.9,14.3,41.9,1.1,12.4,40.5,1293,,,,,,,,yes,site
+osm-758278314,none,iGLASS Networks,,NC,Wake County,35.76675,-78.78399,0.2,0,2.7,50.9,0.0,4.8,14.4,,,,,,,,,yes,site
+osm-19390019,none,Dakota Carrier Network,,ND,Cass County,46.8151,-96.84433,0.6,3.0,42.8,45.2,4.6,36.2,46.6,719,,,,,,,,yes,site
+osm-818167571,none,1623 Farnam,News-Press & Gazette Company,NE,Douglas County,41.25729,-95.93785,0.8,0.3,1.9,91.4,0.5,10.3,72.6,,,,,,,,,yes,site
+osm-166431620,none,"Union Pacific Jack Koraleski Technology, Research & Development Center",Union Pacific Railroad,NE,Douglas County,41.318,-96.05034,1.2,3.7,31.3,47.4,6.8,26.1,36.8,372,,,,,,,,yes,site
+osm-256728809,none,Unnamed data center,,NE,Douglas County,41.26142,-95.9365,1.6,0.3,13.1,81.3,0.6,14.2,69.4,,,,,,,,,yes,site
+osm-607753694,none,Verizon Wireless data center,Verizon Wireless,NE,Douglas County,41.22041,-96.14762,0.9,0.3,20.2,48.4,0.1,18.8,43.4,,,,,,,,,yes,site
+osm-1235150788,none,Yahoo,Yahoo,NE,Sarpy County,41.1805,-96.0849,5.5,16.0,27.2,26.4,12.0,27.6,37.7,155,,,,,,,,yes,site
+osm-87058670,none,FirstLight data center,FirstLight,NH,Rockingham County,43.07612,-70.80804,0.2,1.0,19.6,42.8,0.5,30.9,34.9,,,,,,,,,yes,site
+osm-589070714,none,Information Technology Data Center,Phillips Exeter Academy,NH,Rockingham County,42.98209,-70.95059,0.2,0,10.7,39.9,0.1,14.1,19.6,,,,,,,,,yes,site
+osm-387208881,none,165 Halsey / Equinix NY1 / Databank EWR1,Tishman,NJ,Essex County,40.73673,-74.17393,2.1,0,0.3,94.4,0.1,2.7,83.8,,,,,,,,,yes,site
+osm-618339179,none,365 Bridgewater NJ,,NJ,Somerset County,40.58147,-74.57388,0.7,0,8.0,18.0,0.3,11.3,19.1,,,,,,,,,yes,site
+osm-12708029111,none,501 West,,NJ,Mercer County,40.31556,-74.66885,2.8,0,23.7,18.6,12.8,13.1,15.7,471,,,,,,,,yes,site
+osm-459188722,none,Apollo Cable Landing Station,Apollo,NJ,Monmouth County,40.15704,-74.10158,0.6,0.0,22.3,26.4,0.7,27.2,10.3,1584,,,,,,,,yes,site
+osm-460182335,none,BNY Mellon Somerset,,NJ,Somerset County,40.53602,-74.55341,2.8,7.9,26.7,41.2,3.1,23.0,32.9,219,,,,,,,,yes,site
+osm-452116337,none,BT Radianz: 492 River Road,bt,NJ,Essex County,40.82145,-74.13419,2.5,0,5.4,38.5,0.0,4.4,53.1,,,,,,,,,yes,site
+osm-204460835,none,Barclays Datacenter,Barclays,NJ,Middlesex County,40.54724,-74.45974,8.1,0.0,19.0,26.6,0.2,24.9,33.3,,,,,,,,,yes,site
+osm-15884451,none,Barclays Datacenter,Barclays,NJ,Union County,40.64375,-74.28548,2.2,0,5.5,56.9,0.1,4.8,34.9,,,,,,,,,yes,site
+osm-193612533,none,Centersquare NYC3 Data Center,Centersquare,NJ,Hudson County,40.78674,-74.06871,5.6,0,6.4,85.8,0.0,6.0,55.7,,,,,,,,,yes,site
+osm-354590432,none,CoreSite Secaucus Campus,CoreSite,NJ,Hudson County,40.78433,-74.06527,10.1,0.1,5.2,75.8,0.0,6.3,59.6,,,,,,,,,yes,site
+osm-818790301,none,Credit Suisse: Clifton Data Center,,NJ,Passaic County,40.83345,-74.14022,3.2,0.0,27.5,40.1,0.0,9.2,47.5,,,,,,,,,yes,site
+osm-460182320,none,CyrusOne Somerset,CyrusOne,NJ,Somerset County,40.53799,-74.54566,7.3,0.1,20.3,48.5,1.9,18.7,34.1,770,,,,,,,,yes,site
+osm-279410762,none,Cyxtera (Digital Realty Trust) Citibank Data Center,Cyxtera,NJ,Hudson County,40.7615,-74.02526,4.3,0,2.8,70.1,0,1.0,58.9,,,,,,,,,yes,site
+osm-460177088,none,Digital Realty New Jersey EWR20,Digital Realty,NJ,Passaic County,40.82993,-74.12675,0.7,0,2.3,78.2,0.1,5.3,51.2,,,,,,,,,yes,site
+osm-460182351,none,Digital Realty New Jersey EWR21,Digital Realty,NJ,Passaic County,40.83059,-74.12451,1.6,0.1,1.6,65.0,0.1,5.1,51.5,,,,,,,,,yes,site
+osm-204460903,none,Digital Realty New York EWR12,Digital Realty,NJ,Middlesex County,40.55308,-74.45851,10.6,0.1,12.7,55.2,0.3,20.6,37.2,,,,,,,,,yes,site
+osm-460182337,none,Digital Realty data center,Digital Realty,NJ,Somerset County,40.53754,-74.55554,2.9,9.9,23.1,40.0,4.0,22.8,32.7,28,,,,,,,,yes,site
+osm-193611211,none,Equinix,Equinix,NJ,Hudson County,40.77557,-74.06909,19.6,0.0,7.0,79.9,0.1,6.2,60.1,,,,,,,,,yes,site
+osm-95782052,none,Equinix NY7 Data Center,Equinix,NJ,Hudson County,40.79686,-74.03114,1.6,0.0,5.5,59.2,0.0,4.2,52.2,,,,,,,,,yes,site
+osm-193611219,none,Equinix New York Secaucus NY2,Equinix,NJ,Hudson County,40.77742,-74.07592,9.2,0,10.9,82.0,0.1,5.4,52.8,,,,,,,,,yes,site
+osm-193611192,none,Equinix New York Secaucus NY5,Equinix,NJ,Hudson County,40.77833,-74.0724,6.5,0.0,9.5,82.5,0.1,5.7,56.5,,,,,,,,,yes,site
+osm-612045611,none,Goldman Sachs,,NJ,Somerset County,40.57037,-74.67033,6.3,0,14.5,25.8,1.1,18.4,14.7,1115,,,,,,,,yes,site
+osm-12471740457,none,H5 Secaucus,H5,NJ,Hudson County,40.78539,-74.07501,2.8,0,5.2,62.7,0.0,6.4,48.8,,,,,,,,,yes,site
+osm-204316962,none,IO Datacenter,,NJ,Middlesex County,40.5209,-74.34732,19.0,0.0,15.5,56.7,0.2,11.5,55.6,,,,,,,,,yes,site
+osm-472761713,none,NYSE Data Center,nyse,NJ,Bergen County,41.0783,-74.15292,4.6,0,9.4,35.1,0.1,6.2,30.6,,,,,,,,,yes,site
+osm-204460681,none,Open Data Centers Piscataway,,NJ,Middlesex County,40.55002,-74.45725,3.9,0.0,11.2,50.7,0.3,23.6,35.1,,,,,,,,,yes,site
+osm-204460799,none,Optimum,,NJ,Middlesex County,40.54683,-74.49203,1.6,0.2,14.7,49.7,0.1,13.4,26.2,,,,,,,,,yes,site
+osm-714943309,none,PSE&G Delivery Emergency Response Center,PSE&G,NJ,Somerset County,40.57989,-74.51939,2.0,0,5.8,12.1,0.0,7.2,16.2,,,,,,,,,yes,site
+osm-362662493,none,QTS Piscataway Data Center,Quality Technology Services,NJ,Middlesex County,40.55696,-74.48401,7.9,0.4,13.0,37.9,0.2,13.0,34.6,,,,,,,,,yes,site
+osm-998933389,none,Rackspace Belmont NYC2,,NJ,Somerset County,40.54084,-74.53749,1.3,0.1,18.7,45.0,0.3,15.7,36.6,1593,,,,,,,,yes,site
+osm-989352911,none,Rackspace Somerset NYC1,,NJ,Somerset County,40.54342,-74.53839,6.4,0.0,14.6,43.2,0.9,14.8,34.5,1313,,,,,,,,yes,site
+osm-607483487,none,Unnamed data center,,NJ,Gloucester County,39.83093,-75.19532,0.9,0.3,28.5,44.3,4.3,19.1,27.9,912,,,,,,,,yes,site
+osm-936368014,none,Unnamed data center,,NJ,Somerset County,40.52421,-74.54802,6.5,0,15.5,29.9,2.6,21.9,26.9,1209,,,,,,,,yes,site
+osm-756382879,none,Unnamed data center,,NJ,Somerset County,40.59962,-74.70998,1.7,1.0,19.5,26.0,1.2,14.3,19.7,788,,,,,,,,yes,site
+osm-729376485,none,Unnamed data center,,NJ,Middlesex County,40.58434,-74.24351,3.7,0.0,10.4,70.0,0.2,11.6,64.7,,,,,,,,,yes,site
+osm-2744301,none,Verizon,Equinix,NJ,Middlesex County,40.54449,-74.4961,3.9,0.2,13.3,52.5,0.1,12.7,22.4,,,,,,,,,yes,site
+osm-761185667,none,Verizon Wireless NE Headquarters,,NJ,Somerset County,40.55569,-74.7056,3.6,18.3,28.4,19.9,14.5,22.5,10.6,132,,,,,,,,yes,site
+osm-187574082,none,Verizon Wireline Network Building,,NJ,Middlesex County,40.4949,-74.44309,0.7,0.4,7.3,79.9,0.1,7.0,51.6,,,,,,,,,yes,site
+osm-9808044840,none,123 Central,bigbyte.cc,NM,Bernalillo County,35.08445,-106.64899,2.8,0,0.4,95.0,0.0,0.9,89.5,,,,,,,,,yes,site
+osm-9808044830,none,505 Marquette,,NM,Bernalillo County,35.08863,-106.65265,2.8,0,0.4,95.2,0,1.5,90.4,,,,,,,,,yes,site
+osm-1235255415,none,CenturyLink data center,CenturyLink,NM,Doña Ana County,32.30966,-106.72917,0.7,0,8.0,50.4,0,4.5,52.7,,,,,,,,,yes,site
+osm-14930068,none,HPC,Sandia National Laboratories,NM,Bernalillo County,35.0496,-106.54268,4.6,0,0.2,92.2,0,17.3,46.0,,,,,,,,,yes,site
+osm-318069356,none,John F. Simms Building,SONM,NM,Santa Fe County,35.67244,-105.95658,0.7,0,7.2,87.2,0,5.7,81.7,,,,,,,,,yes,site
+osm-169170979,none,Molina Healthcare,,NM,Bernalillo County,34.99545,-106.61803,0.6,0,28.7,13.2,0.1,51.3,11.7,,,,,,,,,yes,site
+osm-6625492701,none,Oso Grande,Oso Grande,NM,Bernalillo County,35.0925,-106.65367,2.8,0,0.6,94.0,0.0,1.9,89.3,,,,,,,,,yes,site
+osm-1825907839,none,Southwest Cyberport,,NM,Bernalillo County,35.10329,-106.58935,2.8,0,0.1,90.4,0,0.5,92.2,,,,,,,,,yes,site
+osm-12387534800,none,UNM Data Center,UNM,NM,Bernalillo County,35.08674,-106.61535,2.8,0,3.3,92.9,0,2.7,87.7,,,,,,,,,yes,site
+osm-254756938,none,CenturyLink,Lumen Technologies,NV,Clark County,36.14372,-115.08339,1.1,0,0.6,88.8,0,0.5,90.3,,,,,,,,,yes,site
+osm-1013396352,none,CenturyLink,,NV,Clark County,36.183,-115.06267,0.3,0,0,87.7,0.0,1.9,89.1,,,,,,,,,yes,site
+osm-1034475557,none,DataBank Las Vegas LAS1,,NV,Clark County,36.05973,-115.14721,1.3,0,0.0,90.1,0.0,0.5,87.6,,,,,,,,,yes,site
+osm-13311012216,none,Fiberhub LAS1,Fiberhub,NV,Clark County,36.06594,-115.13988,2.8,0,0,92.5,0.0,0.3,88.8,,,,,,,,,yes,site
+osm-1379421123,none,Flexential Las Vegas - Downtown,Flexential,NV,Clark County,36.16864,-115.14314,,0,0.1,94.6,0.0,0.2,90.4,,,,,,,,,yes,site
+osm-746278786,none,Flexential Las Vegas - North,Flexential,NV,Clark County,36.24816,-115.10126,2.5,0,0.1,67.1,0,5.6,67.5,,,,,,,,,yes,site
+osm-844359205,none,Google Data Center,Google,NV,Clark County,36.0578,-115.00905,46.8,0,0.3,41.1,0.0,2.7,50.6,,,,,,,,,yes,site
+osm-617194689,none,Switch Las Vegas 11,Switch,NV,Clark County,36.05589,-115.21414,5.3,0,0.0,74.8,0,0.2,63.6,,,,,,,,,yes,site
+osm-172739950,none,Switch Las Vegas 12,Switch,NV,Clark County,36.05941,-115.21185,34.0,0,0.2,69.9,0,0.2,62.7,,,,,,,,,yes,site
+osm-1263819877,none,Switch Las Vegas 14,Switch,NV,Clark County,36.06459,-115.22156,10.7,0,0.1,50.4,0,0.2,62.6,,,,,,,,,yes,site
+osm-585998678,none,Switch Las Vegas 9,Switch,NV,Clark County,36.05566,-115.22107,11.3,0,0.0,83.6,0,0.3,69.1,,,,,,,,,yes,site
+osm-464097467,none,Unnamed data center,,NV,Washoe County,39.56645,-119.54828,10.5,0,33.9,13.5,0,51.5,6.8,,,,,,,,,yes,site
+osm-775412066,none,Unnamed data center,,NV,Washoe County,39.56732,-119.5438,8.3,0,34.4,15.4,0,48.3,6.5,,,,,,,,,yes,site
+osm-254583328,none,Verizon,Switch,NV,Clark County,36.14386,-115.07719,1.6,0,1.2,88.8,0.0,1.2,90.2,,,,,,,,,yes,site
+osm-1235846520,none,Verizon North Las Vegas,Verizon,NV,Clark County,36.22189,-115.14706,0.6,0,2.8,66.9,0.0,1.6,72.6,,,,,,,,,yes,site
+osm-289884123,none,33 Thomas Street,,NY,New York County,40.71652,-74.00591,0.7,0,0.0,91.7,0,0.4,62.8,,,,,,,,,yes,site
+osm-832622369,none,Blockfusion data center,Blockfusion,NY,Niagara County,43.07484,-78.9448,0.4,3.0,41.0,20.8,1.3,26.7,15.4,825,,,,,,,,yes,site
+osm-1238955720,none,Bloomberg Data Center,Bloomberg,NY,Rockland County,41.03627,-73.98749,4.2,0.1,8.2,17.4,0.0,14.6,9.3,1782,,,,,,,,yes,site
+osm-459188725,none,Cable & Wireless Cable Landing Station,,NY,Suffolk County,40.84366,-72.88335,0.8,0,8.6,28.2,0.2,6.9,12.3,,,,,,,,,yes,site
+osm-1383913490,none,Databank LGA3,Databank,NY,Rockland County,41.03994,-73.98965,4.5,0.1,8.5,12.6,0.0,13.4,10.0,1656,,,,,,,,yes,site
+osm-12766117170,none,Dataverge,Dataverge,NY,Kings County,40.6577,-74.00482,2.8,0,1.2,90.3,0.1,6.3,56.6,,,,,,,,,yes,site
+osm-12221880448,none,Digital Realty New York JFK12,Digital Realty,NY,New York County,40.71768,-74.00844,2.8,0,0.1,90.6,0,0.4,58.8,,,,,,,,,yes,site
+osm-250052753,none,Digital Realty New York JFK13,Digital Realty,NY,New York County,40.71993,-74.00446,2.8,0,0.0,96.0,0,0.4,68.8,,,,,,,,,yes,site
+osm-9736262934,none,Frontier Science,,NY,Erie County,42.9902,-78.81238,2.8,0,20.7,64.4,0.2,19.6,60.6,,,,,,,,,yes,site
+osm-69827429,none,IBM Building,,NY,Albany County,42.64935,-73.75275,0.4,0,2.7,89.4,1.0,5.1,57.2,733,,,,,,,,yes,site
+osm-12682482760,none,Lumen Albany 4,Lumen Technologies,NY,Albany County,42.73563,-73.81866,2.8,1.9,22.1,18.1,6.1,19.5,18.0,898,,,,,,,,yes,site
+osm-247427998,none,Merrill Lynch Data Center,Merrill Lynch,NY,Richmond County,40.60717,-74.17408,3.1,0,9.5,30.6,0.4,6.6,38.1,,,,,,,,,yes,site
+osm-930043986,none,SU Green Data Center,Syracuse University,NY,Onondaga County,43.01208,-76.11593,0.3,0.8,28.5,26.5,2.3,24.9,20.2,1071,,,,,,,,yes,site
+osm-871694597,none,Turnkey Internet,,NY,Albany County,42.74544,-73.7592,0.2,0.1,5.8,55.7,0.3,12.5,32.9,,,,,,,,,yes,site
+osm-1109643936,none,US Bitcoin data center,US Bitcoin,NY,Niagara County,43.08206,-79.03072,1.4,1.2,24.9,64.7,0.9,16.3,38.5,,,,,,,,,yes,site
+osm-916148870,none,Unnamed data center,,NY,Erie County,43.04498,-78.74921,1.0,0.6,37.7,31.5,9.6,19.9,13.7,381,,,,,,,,yes,site
+osm-802054282,none,Unnamed data center,,NY,Westchester County,40.95127,-73.8979,0.3,0,6.8,24.8,0.0,1.6,28.7,,,,,,,,,yes,site
+osm-1092283612,none,Unnamed data center,,NY,Rockland County,41.05233,-73.97184,6.0,4.9,25.1,21.0,0.5,15.4,11.2,166,,,,,,,,yes,site
+osm-1238955733,none,fifteenfortyseven CSR ORNY1,fifteenfortyseven Critical Systems Realty,NY,Rockland County,41.03448,-73.97576,3.5,0.0,11.5,33.6,0.3,11.5,13.4,1479,,,,,,,,yes,site
+osm-383796776,none,Aligned Data Centers data center,Aligned Data Centers,OH,Erie County,41.43243,-82.71903,14.5,1.1,29.4,47.7,16.2,24.6,33.3,403,,,,,,,,yes,site
+osm-460067225,none,Amazon AWS: Hilliard Data Center,Amazon Web Services,OH,Franklin County,40.0599,-83.13426,59.2,9.7,27.6,37.1,12.8,21.9,34.6,28,,,,,,,,yes,site
+osm-460067220,none,Amazon Web Services Datacenter Complex,Amazon Web Services,OH,Licking County,40.09381,-82.75083,32.2,7.2,33.9,26.9,24.7,31.0,11.7,246,,,,,,,,yes,site
+osm-1210421871,none,Carrier Services Group,,OH,Mahoning County,41.04106,-80.63309,1.7,0.0,20.2,34.3,0.0,29.8,20.5,,,,,,,,,yes,site
+osm-547156405,none,Compugen New Albany,,OH,Franklin County,40.10455,-82.80495,1.0,6.0,45.2,33.3,12.1,35.8,18.1,248,,,,,,,,yes,site
+osm-46128119,none,CyrusOne CIN2,CyrusOne,OH,Hamilton County,39.10269,-84.5179,0.7,0,3.4,94.3,0.0,5.7,73.2,,,,,,,,,yes,site
+osm-1346610234,none,CyrusOne Cincinnati-Hamilton CIN4,CyrusOne,OH,Butler County,39.38524,-84.56613,35.4,1.7,32.8,25.3,2.6,20.2,39.1,555,,,,,,,,yes,site
+osm-95349317,none,CyrusOne Cincinnati-Lebanon,,OH,Warren County,39.38902,-84.22188,4.6,2.0,27.1,15.4,15.0,20.9,13.6,625,,,,,,,,yes,site
+osm-31250931,none,CyrusOne Cincinnati-Mason CIN3,CyrusOne,OH,Warren County,39.3039,-84.31158,1.9,0,17.4,54.8,0.7,22.0,48.1,449,,,,,,,,yes,site
+osm-12112201416,none,Flexential Cincinnati,Flexential,OH,Butler County,39.31593,-84.44946,2.8,2.2,21.0,51.9,7.0,18.3,51.6,432,,,,,,,,yes,site
+osm-491914767,none,H5 Data Center,,OH,Cuyahoga County,41.50636,-81.6836,1.6,0,1.0,94.2,1.3,10.4,68.8,1227,,,,,,,,yes,site
+osm-1238705019,none,Involta Independence,,OH,Cuyahoga County,41.36106,-81.6328,0.6,0,23.3,30.8,0.0,23.4,14.3,,,,,,,,,yes,site
+osm-1278541792,none,Involta-Akron,,OH,Summit County,41.05743,-81.52197,1.4,0.2,21.0,56.8,0.2,13.9,47.2,,,,,,,,,yes,site
+osm-923148801,none,Lumen Cleveland,,OH,Cuyahoga County,41.50507,-81.65778,0.7,0,2.2,94.5,0.1,11.9,69.7,,,,,,,,,yes,site
+osm-1252196813,none,Meta New Albany Data Center,Meta,OH,Licking County,40.06038,-82.75099,14.0,15.1,19.5,7.2,37.2,25.7,5.7,203,,,,,,,,yes,site
+osm-802160675,none,Meta New Albany Data Center,Meta,OH,Licking County,40.06527,-82.74891,15.2,17.5,20.8,17.7,35.6,25.5,6.6,152,,,,,,,,yes,site
+osm-671301768,none,Meta New Albany Data Center,Meta,OH,Licking County,40.06841,-82.75034,15.2,17.6,27.9,18.8,33.7,26.9,7.3,105,,,,,,,,yes,site
+osm-1292169104,none,T5@Cleveland,T5 Data Centers,OH,Cuyahoga County,41.44249,-81.80285,22.4,0.0,13.6,57.5,0.1,10.0,57.6,,,,,,,,,yes,site
+osm-547156394,none,TJX Corporate Techno,,OH,Franklin County,40.10382,-82.81022,3.1,7.4,41.5,38.0,11.4,32.2,24.3,183,,,,,,,,yes,site
+osm-36897140,none,Unnamed data center,,OH,Hamilton County,39.29405,-84.41211,0.3,0.1,29.9,50.9,0.4,18.4,54.1,,,,,,,,,yes,site
+osm-551387747,none,Unnamed data center,,OH,Franklin County,40.11578,-83.00191,3.6,0.4,16.3,68.2,0.3,17.6,48.1,,,,,,,,,yes,site
+osm-195664350,none,Cherokee Data Center,,OK,Tulsa County,36.26255,-95.91003,9.5,0.6,27.8,15.1,1.0,41.4,17.9,,,,,,,,,yes,site
+osm-6401035673,none,Rack59 Data Center,,OK,Oklahoma County,35.4672,-97.64975,2.8,0.9,18.5,67.9,3.9,25.7,45.5,678,,,,,,,,yes,site
+osm-12793428582,none,TulsaConnect DC3,,OK,Tulsa County,36.09947,-95.83828,2.8,2.2,58.9,31.8,2.0,38.8,43.0,1350,,,,,,,,yes,site
+osm-946014659,none,Unnamed data center,,OK,Tulsa County,36.08125,-95.85415,0.2,5.1,34.1,52.7,1.8,25.4,58.6,290,,,,,,,,yes,site
+osm-325096144,none,Adobe Data Center,,OR,Washington County,45.55018,-122.93181,2.0,2.1,42.7,42.1,9.2,28.2,38.7,472,,,,,,,,yes,site
+osm-1114969101,none,Aligned Data Centers data center,Aligned Data Centers,OR,Washington County,45.55406,-122.94931,3.6,10.7,36.8,11.1,26.6,37.5,17.4,223,,,,,,,,yes,site
+osm-914613836,none,Amazon PDX91,Amazon Web Services,OR,Morrow County,45.83704,-119.69135,19.5,0.7,48.8,20.0,10.4,43.2,19.8,721,,,,,,,,yes,site
+osm-965755845,none,CenturyLink,CenturyLink,OR,Marion County,44.93803,-123.03369,0.6,0,2.3,63.5,0.1,5.7,46.0,,,,,,,,,yes,site
+osm-369728508,none,Data Center,Oregon Health & Science University,OR,Washington County,45.52668,-122.8755,0.6,4.1,9.0,22.1,1.9,3.9,46.4,260,,,,,,,,yes,site
+osm-328702750,none,Digital Realty PDX10 Data Center,Digital Realty,OR,Washington County,45.54762,-122.89196,1.6,0.0,3.1,62.3,2.2,16.4,43.3,571,,,,,,,,yes,site
+osm-11526819452,none,EarthClick.net LLC,,OR,Lane County,43.79716,-123.05595,2.8,0,12.6,54.6,0.1,12.9,30.3,,,,,,,,,yes,site
+osm-1019812125,none,EdgeConneX Data Center,EdgeConneX,OR,Washington County,45.55662,-122.91221,2.6,1.4,20.7,61.0,6.7,19.4,51.3,595,,,,,,,,yes,site
+osm-2590601520,none,FCR,,OR,Josephine County,42.43788,-123.32863,2.8,0,2.0,84.4,0.0,6.2,59.4,,,,,,,,,yes,site
+osm-328703598,none,Flexential,Flexential,OR,Washington County,45.55009,-122.89155,2.0,1.3,12.0,54.0,4.6,16.5,40.9,305,,,,,,,,yes,site
+osm-471691760,none,Flexential Portland - Hillsboro 2,Flexential,OR,Washington County,45.55829,-122.91709,4.9,5.2,18.8,54.5,11.0,22.0,45.8,233,,,,,,,,yes,site
+osm-860433344,none,Flexential Portland - Hillsboro 4,Flexential,OR,Washington County,45.55511,-122.93952,13.2,9.2,43.0,21.7,20.1,35.0,24.3,101,,,,,,,,yes,site
+osm-231769626,none,Google Data Center The Dalles Oregon,Google,OR,Wasco County,45.63205,-121.2013,34.1,1.9,24.7,16.9,1.3,43.8,13.7,1179,,,,,,,,yes,site
+osm-700431553,none,Google Taylor Lake Data Center,Google,OR,Wasco County,45.63853,-121.2024,25.3,1.2,23.4,6.8,1.8,52.9,8.3,868,,,,,,,,yes,site
+osm-480762078,none,Juniper,,OR,Clackamas County,45.31873,-122.76587,0.6,7.2,10.5,50.0,4.4,16.0,41.3,169,,,,,,,,yes,site
+osm-52059176,none,NTT RagingWire Data Center,NTT,OR,Washington County,45.54958,-122.93739,6.0,8.3,42.1,30.9,11.4,33.1,33.1,221,,,,,,,,yes,site
+osm-733721782,none,Oregon State Data Center,State of Oregon,OR,Marion County,44.92655,-123.00186,1.1,0,27.8,47.8,0.6,22.6,47.0,424,,,,,,,,yes,site
+osm-1365213539,none,PTC,Stayton Cooperative Telephone Company,OR,Linn County,44.77522,-122.61593,0.1,0.2,20.4,28.6,0.2,13.0,7.1,1600,,,,,,,,yes,site
+osm-328702378,none,Stack Infrastructure Portland 2 Data Center,,OR,Washington County,45.54731,-122.89745,4.9,0.1,13.0,59.4,2.2,15.9,47.6,442,,,,,,,,yes,site
+osm-369452572,none,The Pittock Internet Exchange,Alco Properties,OR,Multnomah County,45.52142,-122.68056,2.8,0,0.0,88.0,0.0,0.5,65.0,,,,,,,,,yes,site
+osm-752001022,none,Unnamed data center,,OR,Deschutes County,44.04741,-121.32855,0.3,0,8.1,72.4,0.0,9.7,40.6,,,,,,,,,yes,site
+osm-777196805,none,Allentown-TekPark,,PA,Lehigh County,40.54424,-75.65431,3.4,10.5,24.2,21.9,39.2,29.2,5.8,153,,,,,,,,yes,site
+osm-168129695,none,DataBank Pittsburgh PIT2,,PA,Allegheny County,40.45137,-80.19012,1.4,0.2,20.4,33.5,0.4,13.1,28.0,,,,,,,,,yes,site
+osm-13409186015,none,DāStor: 3400 Horizon Drive,,PA,Montgomery County,40.08792,-75.33972,2.8,0.3,10.1,63.8,0.4,17.0,36.3,1861,,,,,,,,yes,site
+osm-537807168,none,Expedient Pittsburgh South,Expedient,PA,Allegheny County,40.42738,-80.04253,0.6,0.1,3.8,35.5,0.0,4.4,30.6,,,,,,,,,yes,site
+osm-296374269,none,Flexential Allentown data center,Flexential,PA,Lehigh County,40.6357,-75.45757,1.1,7.3,34.7,32.1,3.7,27.9,35.3,186,,,,,,,,yes,site
+osm-1178609569,none,Flexential Philadelphia - Collegeville,Flexential,PA,Montgomery County,40.15222,-75.47763,2.5,12.6,41.7,17.4,2.8,28.2,18.6,197,,,,,,,,yes,site
+osm-366049843,none,Lumen Norristown,Lumen Technologies,PA,Montgomery County,40.12706,-75.40864,0.8,0.7,35.7,51.4,0.1,25.0,23.2,,,,,,,,,yes,site
+osm-334264478,none,Terminal Commerce Building,,PA,Philadelphia County,39.95981,-75.16083,2.7,0.0,1.1,95.6,0.1,2.0,88.0,,,,,,,,,yes,site
+osm-1109881281,none,TierPoint Valley Forge,TierPoint,PA,Montgomery County,40.12188,-75.42088,1.4,0,26.1,37.6,0.3,22.0,21.4,,,,,,,,,yes,site
+osm-365941471,none,Claro data center,Claro,PR,San Juan Municipio,18.44683,-66.05169,0.5,0,1.1,96.9,0.0,1.6,67.5,,,,,,,,,yes,site
+osm-10014176940,none,Microsoft,Microsoft,PR,Guaynabo Municipio,18.41744,-66.10899,2.8,0,7.2,59.8,0.2,10.4,62.8,,,,,,,,,yes,site
+osm-1320038649,none,DC BLOX Myrtle Beach Cable Landing Station,,SC,Horry County,33.67458,-78.9437,2.1,0,39.7,16.7,0.2,32.2,37.4,,,,,,,,,yes,site
+osm-610827836,none,Google Berkeley County Data Center,Google,SC,Berkeley County,33.06378,-80.04216,190.7,0.2,13.5,5.3,0.1,7.9,8.1,,,,,,,,,yes,site
+osm-894425613,none,BNYM data center,BNYM,TN,Davidson County,36.21535,-86.78368,4.4,0.0,11.3,22.5,0.5,11.6,27.8,,,,,,,,,yes,site
+osm-12112295055,none,Flexential Nashville - Brentwood,Flexential,TN,Williamson County,35.97273,-86.80849,2.8,0,18.6,52.7,0.1,19.3,28.3,,,,,,,,,yes,site
+osm-1210515186,none,Flexential Nashville - Cool Springs,Flexential,TN,Williamson County,35.95104,-86.83338,1.6,0.0,22.6,41.5,0.6,26.7,36.6,1505,,,,,,,,yes,site
+osm-942604537,none,Flexential Nashville - Franklin,Flexential,TN,Williamson County,35.92046,-86.81557,1.7,0.1,28.4,33.8,0.6,24.0,29.6,,,,,,,,,yes,site
+osm-10648552506,none,Frontier (supercomputer),Oak Ridge National Laboratory,TN,Roane County,35.92951,-84.31057,2.8,0.0,14.6,43.6,0.0,11.5,12.5,,,,,,,,,yes,site
+osm-1459680304,none,Newrays Two LLC Mining,,TN,Henry County,36.32703,-88.32007,2.0,0.0,28.2,3.6,1.4,14.1,3.2,1054,,,,,,,,yes,site
+osm-819981908,none,TierPoint,,TN,Williamson County,35.92451,-86.85569,6.6,0.1,24.6,24.3,1.1,22.3,21.1,796,,,,,,,,yes,site
+osm-826001605,none,Unnamed data center,,TN,Williamson County,36.02322,-86.79153,42.1,0.1,23.1,35.2,0.4,30.8,24.8,,,,,,,,,yes,site
+osm-819981888,none,Unnamed data center,,TN,Davidson County,36.03268,-86.6378,2.1,0.4,30.0,27.9,1.8,15.1,18.8,497,,,,,,,,yes,site
+osm-533842335,none,Unnamed data center,,TN,Davidson County,36.14048,-86.76415,0.2,0.1,5.4,66.6,0.6,10.6,61.6,652,,,,,,,,yes,site
+osm-904453635,none,Unnamed data center,,TN,Grainger County,36.32807,-83.3767,,0.1,15.6,2.9,1.4,16.0,0.8,1704,,,,,,,,yes,site
+osm-1386926534,none,xAI Macrohard Colossus 2,xAI,TN,Shelby County,34.99798,-90.03487,22.1,0.4,11.4,6.5,0.4,23.1,21.4,,,,,,,,,yes,site
+osm-379199519,none,Alpheus DataCenter,Alpheus,TX,Travis County,30.26104,-97.7221,0.8,0,6.9,82.6,0.1,8.8,58.6,,,,,,,,,yes,site
+osm-1344369104,none,Amazon,,TX,Bexar County,29.45074,-98.63871,2.4,0.1,16.5,48.5,2.0,23.3,41.9,1163,,,,,,,,yes,site
+osm-509611426,none,CHRISTUS Health data center,CHRISTUS Health,TX,Bexar County,29.47027,-98.68705,2.7,0,5.8,37.8,0.0,9.1,32.9,,,,,,,,,yes,site
+osm-507673418,none,CITIGROUP TECHNOLOGY INC,,TX,Denton County,33.00638,-97.24529,5.6,1.0,47.3,45.3,2.5,39.2,36.0,366,,,,,,,,yes,site
+osm-815078625,none,Charles Schwab Data Center,,TX,Denton County,33.0045,-97.24615,1.8,4.6,49.0,40.4,2.3,39.4,38.9,327,,,,,,,,yes,site
+osm-373913881,none,Cisco Allen,,TX,Collin County,33.13598,-96.66095,3.7,1.6,22.1,63.5,11.2,22.2,50.8,836,,,,,,,,yes,site
+osm-290703004,none,CoreSpace Dallas,CoreSpace,TX,Dallas County,32.81756,-96.87306,0.7,0.9,4.7,87.4,0.2,9.1,79.0,,,,,,,,,yes,site
+osm-590213771,none,CyrusOne Allen,CyrusOne,TX,Collin County,33.13852,-96.65995,6.2,2.2,50.0,35.6,13.3,23.8,45.8,571,,,,,,,,yes,site
+osm-379204766,none,CyrusOne Austin Data Center II,,TX,Travis County,30.20675,-97.69976,17.3,0.4,30.5,39.0,3.4,29.7,44.5,629,,,,,,,,yes,site
+osm-1010260674,none,CyrusOne SAT10 & SAT11,CyrusOne,TX,Bexar County,29.41835,-98.78781,21.4,0.1,21.0,6.6,0.2,17.1,19.7,1864,,,,,,,,yes,site
+osm-509611432,none,CyrusOne San Antonio I,CyrusOne,TX,Bexar County,29.46656,-98.68811,2.3,0.0,8.6,41.3,0.0,10.1,33.8,,,,,,,,,yes,site
+osm-25706343,none,Cyxtera Dallas-Fort Worth Data Center,Cyxtera,TX,Tarrant County,32.83272,-97.04104,7.1,0,22.5,70.0,0.2,21.8,48.7,,,,,,,,,yes,site
+osm-543316327,none,DXC Technology data center,DXC Technology,TX,Harris County,29.9952,-95.56325,6.1,0.5,15.3,40.1,0.8,10.4,36.2,1190,,,,,,,,yes,site
+osm-543404966,none,DXC Technology data center,DXC Technology,TX,Harris County,29.99731,-95.56399,2.6,0.0,8.5,55.3,0.8,9.1,36.4,1359,,,,,,,,yes,site
+osm-383888914,none,Data Foundry - Texas 1,,TX,Travis County,30.19921,-97.71348,5.6,2.4,33.0,44.9,0.8,28.2,35.1,355,,,,,,,,yes,site
+osm-379205427,none,Data Foundry Austin 1 Data Center,,TX,Travis County,30.2155,-97.69607,1.2,0.3,24.1,53.0,1.5,26.0,46.2,828,,,,,,,,yes,site
+osm-465032631,none,DataBank Dallas Empire Central Data Center,DataBank,TX,Dallas County,32.82174,-96.8736,1.6,0.8,4.8,89.1,0.2,13.3,75.8,,,,,,,,,yes,site
+osm-379204279,none,Digital Realty Austin AUS11,,TX,Travis County,30.21218,-97.69578,1.8,0.3,25.3,48.0,1.1,27.8,46.6,526,,,,,,,,yes,site
+osm-465032487,none,Digital Realty DFW36,Digital Realty,TX,Dallas County,32.82755,-96.87375,0.6,0,7.7,80.4,0.3,20.9,66.3,,,,,,,,,yes,site
+osm-384396017,none,Element Critical,,TX,Travis County,30.3428,-97.69618,1.4,0,4.9,65.4,0.2,8.2,63.8,,,,,,,,,yes,site
+osm-254773884,none,Evoque Allen DA1,Centersquare,TX,Collin County,33.09554,-96.68263,5.4,0.4,14.9,62.9,0.4,14.5,60.0,,,,,,,,,yes,site
+osm-549418041,none,Experian McKinney Data Center,,TX,Collin County,33.1718,-96.7255,1.8,0.2,41.9,41.4,0.1,23.6,59.4,1522,,,,,,,,yes,site
+osm-500820007,none,Facebook Fort Worth Datacenter,Meta,TX,Tarrant County,32.98594,-97.25672,41.8,5.1,36.2,41.2,4.6,41.9,39.9,195,,,,,,,,yes,site
+osm-28544618,none,Flexential Dallas - Downtown Dallas,Flexential,TX,Dallas County,32.80083,-96.81948,6.4,0.1,4.8,79.7,0.0,9.1,76.9,,,,,,,,,yes,site
+osm-650412346,none,Flexential Dallas - Plano,Flexential,TX,Collin County,33.00705,-96.66635,5.0,3.2,20.3,63.8,1.8,18.3,60.5,266,,,,,,,,yes,site
+osm-548184239,none,Flexential Dallas - Richardson,Flexential,TX,Collin County,32.99481,-96.7525,1.6,2.0,26.0,66.2,0.5,29.5,54.4,1907,,,,,,,,yes,site
+osm-1296723872,none,GVTC,GVTC,TX,Bexar County,29.6864,-98.46265,,0,2.3,38.6,0.0,11.6,27.9,,,,,,,,,yes,site
+osm-102129663,none,H5 Data Centers San Antonio,H5 Data Centers,TX,Bexar County,29.42937,-98.48691,0.5,0,1.7,92.3,0.0,5.2,83.7,,,,,,,,,yes,site
+osm-1310628998,none,HEB data center,HEB,TX,Bexar County,29.58014,-98.54133,0.8,0.0,4.9,21.7,0.0,3.2,15.1,,,,,,,,,yes,site
+osm-1455361421,none,IONIC Digital Cedarvale,IONIC Digital,TX,Ward County,31.51347,-103.44862,51.4,0,18.5,2.3,0.0,7.9,1.0,,,,,,,,,yes,site
+osm-382785871,none,LightEdge Austin I,,TX,Travis County,30.2143,-97.71267,0.7,0.2,20.7,68.6,0.6,20.1,47.3,,,,,,,,,yes,site
+osm-379204643,none,LightEdge Austin II,,TX,Travis County,30.20068,-97.70704,2.0,0.6,36.4,47.6,1.1,28.8,41.4,705,,,,,,,,yes,site
+osm-471658485,none,Live Oak Data Center,,TX,Dallas County,32.78371,-96.79457,1.1,1.2,0.7,90.5,0.1,4.2,86.8,,,,,,,,,yes,site
+osm-509611423,none,Lowe's Data Center,Lowe's,TX,Bexar County,29.47285,-98.68955,1.3,0,7.8,50.5,0.0,7.3,32.2,,,,,,,,,yes,site
+osm-383888101,none,Lumen Austin 1,,TX,Travis County,30.1965,-97.7124,1.7,5.1,42.7,33.3,0.8,29.2,31.6,92,,,,,,,,yes,site
+osm-379195054,none,Lumen Austin 3,Lumen Technologies,TX,Travis County,30.2614,-97.7236,0.1,0,8.8,83.9,0.1,8.6,61.1,,,,,,,,,yes,site
+osm-465032201,none,Lumen Dallas - 3180 Irving Blvd.,Lumen Technologies,TX,Dallas County,32.80695,-96.86859,1.9,0,3.0,92.1,1.7,31.3,53.4,1388,,,,,,,,yes,site
+osm-465032484,none,Lumen Dallas 6,Lumen Technologies,TX,Dallas County,32.828,-96.88438,0.3,0,8.0,88.5,0.6,21.5,59.0,,,,,,,,,yes,site
+osm-319857331,none,Lumen San Antonio 2,Lumen Technologies,TX,Bexar County,29.43828,-98.50652,0.3,0.0,3.8,85.1,0.0,5.7,75.2,,,,,,,,,yes,site
+osm-639176155,none,Microsoft,Microsoft,TX,Bexar County,29.41415,-98.80367,18.5,2.6,28.1,12.0,0.9,25.9,12.2,214,,,,,,,,yes,site
+osm-364289073,none,Microsoft,Microsoft,TX,Bexar County,29.47933,-98.69195,16.9,0,8.7,35.8,0.2,8.7,32.6,,,,,,,,,yes,site
+osm-364289077,none,Microsoft,Microsoft,TX,Bexar County,29.48107,-98.69656,4.5,0.5,6.5,29.6,0.2,9.8,35.7,,,,,,,,,yes,site
+osm-1010260675,none,Microsoft TRP3 (SAT46),Microsoft,TX,Medina County,29.41298,-98.80637,5.3,5.2,32.2,13.4,1.0,27.0,7.8,111,,,,,,,,yes,site
+osm-1227550179,none,Novartis,,TX,Tarrant County,32.65123,-97.31971,1.0,0.1,20.7,70.7,7.9,19.0,46.2,665,,,,,,,,yes,site
+osm-465032380,none,Prime DFW01-01,Prime,TX,Dallas County,32.83791,-96.87891,3.2,0.6,38.9,42.6,0.7,22.2,47.1,1845,,,,,,,,yes,site
+osm-507673437,none,QTS Data Center,Quality Technology Services,TX,Tarrant County,32.98886,-97.2592,6.4,0.2,37.2,45.4,2.3,43.2,38.0,735,,,,,,,,yes,site
+osm-526806006,none,QTS Irving - Dallas Data Center Campus,Quality Technology Services,TX,Dallas County,32.89728,-96.98279,7.0,0.1,26.3,63.9,0.5,32.4,49.5,,,,,,,,,yes,site
+osm-597876719,none,Rackspace Richardson DFW3,Digital Realty,TX,Dallas County,32.96592,-96.71284,21.9,0.2,14.6,77.9,0.0,9.9,71.7,,,,,,,,,yes,site
+osm-30827429,none,Rad Web Hosting,,TX,Dallas County,32.77845,-96.7985,2.8,0.2,3.8,84.8,0.2,7.8,83.5,,,,,,,,,yes,site
+osm-671838900,none,Rice Data Center,,TX,Harris County,29.65815,-95.44333,0.6,1.4,33.1,28.0,1.0,17.1,23.9,1375,,,,,,,,yes,site
+osm-1450418654,none,Riot Rockdale,,TX,Milam County,30.57331,-97.08019,100.0,1.7,26.5,7.3,0.3,14.2,8.0,202,,,,,,,,yes,site
+osm-714776107,none,Skybox Houston One,Skybox,TX,Harris County,29.80287,-95.75545,7.9,6.2,32.2,31.3,3.0,23.2,42.0,274,,,,,,,,yes,site
+osm-597835788,none,Stream DFW IV,Stream,TX,Collin County,33.00014,-96.66165,0.5,0,17.6,63.5,3.3,21.4,56.0,412,,,,,,,,yes,site
+osm-1300765126,none,Stream Data Centers,,TX,Dallas County,32.98367,-96.65427,6.4,1.2,32.0,39.4,2.8,23.7,49.5,507,,,,,,,,yes,site
+osm-744177375,none,Stream Data Centers Houston,,TX,Montgomery County,30.17796,-95.48629,4.7,0,1.2,35.6,0.0,2.2,23.0,,,,,,,,,yes,site
+osm-509611437,none,Stream San Antonio II,CyrusOne,TX,Bexar County,29.47081,-98.67195,8.6,0,4.1,41.9,0.1,9.9,32.3,,,,,,,,,yes,site
+osm-254742608,none,Texas Cryptologic Center,National Security Agency,TX,Bexar County,29.44741,-98.64069,10.7,0.5,21.6,57.4,2.1,25.9,42.4,905,,,,,,,,yes,site
+osm-570397131,none,Thin-nology,,TX,Travis County,30.42114,-97.5916,0.2,12.5,30.0,47.1,21.2,47.0,15.5,209,,,,,,,,yes,site
+osm-465042594,none,TierPoint Dallas Data Center,TierPoint,TX,Dallas County,32.80797,-96.85735,1.6,0.1,14.5,56.8,1.1,28.2,55.7,1633,,,,,,,,yes,site
+osm-483307714,none,Tierpoint Dallas-Allen,,TX,Collin County,33.13787,-96.65662,1.5,3.7,44.9,35.6,12.1,24.8,44.7,413,,,,,,,,yes,site
+osm-1432637060,none,Unnamed data center,,TX,Bexar County,29.45095,-98.71411,10.6,0,21.2,21.2,0.0,8.6,31.0,,,,,,,,,yes,site
+osm-1177794153,none,Unnamed data center,,TX,Dallas County,32.89476,-96.98195,3.3,0.0,27.5,61.5,0.5,32.3,48.4,,,,,,,,,yes,site
+osm-747985149,none,Unnamed data center,,TX,Wichita County,33.95338,-98.52473,0.9,0.4,47.0,33.2,0.5,48.2,28.2,804,,,,,,,,yes,site
+osm-587103676,none,Unnamed data center,,TX,Harris County,29.82151,-95.57078,2.3,2.3,22.7,60.7,0.7,15.5,33.7,,,,,,,,,yes,site
+osm-1457383500,none,Unnamed data center,,TX,Angelina County,31.19418,-94.79677,0.3,0,9.1,2.7,0.0,22.9,8.5,,,,,,,,,yes,site
+osm-483286527,none,Unnamed data center,,TX,Collin County,33.00895,-96.6761,13.9,0.2,10.0,79.3,1.7,15.7,67.3,986,,,,,,,,yes,site
+osm-6856057098,none,VIRTBIZ,,TX,Dallas County,32.78255,-96.78281,2.8,0,2.5,93.9,0.2,6.7,84.2,,,,,,,,,yes,site
+osm-509611436,none,Valero Wiserman,Valero,TX,Bexar County,29.47429,-98.68006,1.3,0,6.1,24.4,0.0,8.7,34.2,,,,,,,,,yes,site
+osm-989325195,none,Verizon Wireless Mew Building,,TX,Tarrant County,32.97215,-97.15661,4.0,0,21.3,34.8,0.1,24.0,26.1,,,,,,,,,yes,site
+osm-729696933,none,Flexential Salt Lake City - Downtown,Flexential,UT,Salt Lake County,40.75631,-111.95484,1.5,0,11.3,40.9,0.1,18.4,55.4,,,,,,,,,yes,site
+osm-1121188409,none,Flexential Salt Lake City - Fair Park,Flexential,UT,Salt Lake County,40.76679,-111.92029,0.3,0,6.4,77.3,0.0,5.3,73.0,,,,,,,,,yes,site
+osm-12112382397,none,Flexential Salt Lake City - Lindon,Flexential,UT,Utah County,40.33265,-111.72788,2.8,0.3,27.8,47.0,1.5,18.4,53.5,897,,,,,,,,yes,site
+osm-1056658555,none,Flexential Salt Lake City - Millcreek,Flexential,UT,Salt Lake County,40.68553,-111.88504,0.6,0,0.6,82.0,0.0,3.4,76.6,,,,,,,,,yes,site
+osm-355926681,none,Flexential Salt Lake City - South Valley,Flexential,UT,Salt Lake County,40.62035,-111.98605,0.7,0,47.0,40.6,0.1,30.6,54.5,,,,,,,,,yes,site
+osm-835601088,none,Lumen,Lumen Technologies,UT,Washington County,37.0628,-113.54475,,1.2,2.2,48.7,1.3,11.4,46.5,1049,,,,,,,,yes,site
+osm-611308188,none,Strata Networks,,UT,Uintah County,40.45659,-109.529,0.3,0,4.0,77.8,6.2,20.9,46.4,1085,,,,,,,,yes,site
+osm-240724127,none,eBay,,UT,Salt Lake County,40.5639,-112.04901,7.6,0.2,38.5,10.6,3.2,48.5,11.9,953,,,,,,,,yes,site
+osm-156468497,none,8100 Boone Boulevard,Digital Realty,VA,Fairfax County,38.91372,-77.22588,2.8,0,4.7,80.7,0.0,5.1,51.6,,,,,,,,,yes,site
+osm-273896089,none,AWS,Amazon Web Services,VA,Loudoun County,38.98252,-77.42584,37.5,0.9,16.1,53.8,0.2,10.6,43.4,,,,,,,,,yes,site
+osm-817338831,none,AWS,Amazon Web Services,VA,Loudoun County,38.98103,-77.41779,41.1,0.1,8.8,42.0,0.2,10.1,37.3,,,,,,,,,yes,site
+osm-701924667,none,AWS,Amazon Web Services,VA,Loudoun County,38.98783,-77.41111,24.6,0.4,10.6,31.9,0.2,11.8,36.2,,,,,,,,,yes,site
+osm-1134911640,none,AWS IAD105,Amazon Web Services,VA,Prince William County,38.74728,-77.51899,19.4,4.4,40.0,25.5,3.1,26.7,32.1,308,,,,,,,,yes,site
+osm-545396372,none,Amazon Fadeley III,Amazon Web Services,VA,Loudoun County,38.94833,-77.5216,38.0,1.5,27.7,29.5,4.5,19.9,17.4,388,,,,,,,,yes,site
+osm-222672860,none,Amazon IAD-55,Amazon Web Services,VA,Prince William County,38.81506,-77.64876,5.2,0.7,9.2,32.4,1.2,17.2,21.4,478,,,,,,,,yes,site
+osm-258343744,none,Amazon IAD-9,Amazon Web Services,VA,Fairfax County,38.8986,-77.45396,4.8,0,6.8,60.0,0.1,13.0,42.0,,,,,,,,,yes,site
+osm-48242814,none,Amazon IAD10,Amazon Web Services,VA,Loudoun County,39.02033,-77.43375,10.3,1.1,20.5,47.1,1.3,23.8,41.6,1448,,,,,,,,yes,site
+osm-996899486,none,Amazon IAD102,Amazon Web Services,VA,Prince William County,38.73563,-77.50544,18.0,7.0,20.1,20.1,1.3,22.7,28.9,34,,,,,,,,yes,site
+osm-45776978,none,Amazon IAD11,Amazon Web Services,VA,Prince William County,38.79077,-77.5398,6.0,1.3,16.2,48.1,2.3,14.6,37.4,623,,,,,,,,yes,site
+osm-701930929,none,Amazon IAD114,Amazon Web Services,VA,Loudoun County,39.03589,-77.45025,6.8,3.8,42.0,26.2,2.0,25.6,30.0,396,,,,,,,,yes,site
+osm-793087859,none,Amazon IAD118,Amazon Web Services,VA,Loudoun County,39.01708,-77.43886,8.1,1.6,24.9,23.8,1.5,24.8,39.2,1391,,,,,,,,yes,site
+osm-299929061,none,Amazon IAD12,Amazon Web Services,VA,Loudoun County,38.98872,-77.44767,3.4,0.0,12.3,65.1,1.0,15.0,41.2,818,,,,,,,,yes,site
+osm-693390022,none,Amazon IAD120,Amazon Web Services,VA,Loudoun County,38.95733,-77.49759,35.0,7.0,18.6,47.7,5.5,25.5,15.5,177,,,,,,,,yes,site
+osm-1181391921,none,Amazon IAD130,Amazon Web Services,VA,Prince William County,38.76074,-77.51876,4.8,0.0,13.7,22.2,2.9,20.3,27.6,562,,,,,,,,yes,site
+osm-460059465,none,Amazon IAD14,Amazon Web Services,VA,Prince William County,38.79098,-77.54832,22.7,7.3,23.9,48.0,2.8,16.6,33.6,14,,,,,,,,yes,site
+osm-794147657,none,Amazon IAD146,Amazon Web Services,VA,Loudoun County,38.99587,-77.43548,4.7,0.3,16.6,44.1,0.3,14.9,51.1,,,,,,,,,yes,site
+osm-701931820,none,Amazon IAD150,Amazon Web Services,VA,Loudoun County,38.91625,-77.47842,12.1,0.7,18.2,40.5,0.4,13.9,25.7,,,,,,,,,yes,site
+osm-460056023,none,Amazon IAD16,Amazon Web Services,VA,Loudoun County,38.99127,-77.44868,4.1,0.2,9.1,57.4,1.0,13.4,39.7,515,,,,,,,,yes,site
+osm-930849744,none,Amazon IAD163,Amazon Web Services,VA,Loudoun County,39.03056,-77.4287,9.1,2.1,20.3,50.6,1.4,18.3,38.8,960,,,,,,,,yes,site
+osm-1188680255,none,Amazon IAD192,Amazon Web Services,VA,Loudoun County,38.98955,-77.4348,3.1,0.4,13.3,44.1,0.2,13.8,55.1,,,,,,,,,yes,site
+osm-1276518679,none,Amazon IAD214,Amazon Web Services,VA,Loudoun County,38.98653,-77.43518,2.6,0.1,12.2,50.1,0.3,12.8,52.6,,,,,,,,,yes,site
+osm-460056019,none,Amazon IAD51,Amazon Web Services,VA,Loudoun County,38.99095,-77.43681,3.3,0.3,11.5,45.2,0.4,15.0,54.2,1506,,,,,,,,yes,site
+osm-460056018,none,Amazon IAD58,Amazon Web Services,VA,Loudoun County,38.98672,-77.44205,18.1,0.3,12.1,64.9,0.9,14.2,46.6,1275,,,,,,,,yes,site
+osm-490997243,none,Amazon IAD73,Amazon Web Services,VA,Prince William County,38.77776,-77.55843,7.1,1.0,23.2,35.8,1.5,15.5,31.2,981,,,,,,,,yes,site
+osm-299927846,none,Amazon IAD76,Amazon Web Services,VA,Loudoun County,38.99379,-77.45051,3.2,2.3,11.5,46.9,1.3,12.9,36.8,291,,,,,,,,yes,site
+osm-465062052,none,Amazon IAD87,Amazon Web Services,VA,Loudoun County,38.99139,-77.44152,6.8,0.1,10.8,59.8,1.0,14.6,49.9,1048,,,,,,,,yes,site
+osm-667573133,none,Amazon Web Services,Amazon IAD85,VA,Prince William County,38.77925,-77.54101,16.7,1.2,13.6,26.4,2.1,15.3,35.9,899,,,,,,,,yes,site
+osm-1280340214,none,Amazon Web Services,Amazon Web Services,VA,Prince William County,38.802,-77.62127,8.9,0,11.6,17.2,0.2,13.0,32.2,,,,,,,,,yes,site
+osm-697021948,none,Amazon Web Services,Amazon Web Services,VA,Prince William County,38.81582,-77.6527,29.4,5.1,10.0,15.3,1.2,20.0,18.3,36,,,,,,,,yes,site
+osm-1000784035,none,Amazon Web Services,Amazon Web Services,VA,Prince William County,38.74376,-77.53334,5.5,5.2,38.1,24.0,1.9,26.7,27.5,87,,,,,,,,yes,site
+osm-460056017,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,38.9166,-77.49335,16.1,0.4,28.5,44.8,0.4,17.7,25.4,,,,,,,,,yes,site
+osm-1252196826,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,38.92131,-77.4858,3.1,0.1,11.7,14.3,0.5,14.5,23.8,,,,,,,,,yes,site
+osm-1088203906,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,39.01632,-77.45257,4.4,2.2,40.2,37.5,1.6,27.3,36.6,1282,,,,,,,,yes,site
+osm-460053030,none,Amazon Web Services,Amazon Web Services,VA,Loudoun County,39.02887,-77.45866,23.5,0.5,29.0,31.6,1.5,26.5,33.8,386,,,,,,,,yes,site
+osm-1252196797,none,Amazon Web Services,Amazon Web Services,VA,Fairfax County,38.90459,-77.45361,5.5,0,17.3,50.2,0.1,12.6,35.3,,,,,,,,,yes,site
+osm-234722029,none,Amazon Web Services Datacenter Complex,Equinix,VA,Loudoun County,39.01703,-77.46286,223.6,2.1,27.8,38.1,1.8,23.0,29.5,139,,,,,,,,yes,site
+osm-744496741,none,Amazon Web Services IAD117,Amazon Web Services,VA,Loudoun County,39.02402,-77.41977,4.7,0.0,17.0,62.1,0.5,15.3,47.6,,,,,,,,,yes,site
+osm-52094269,none,Amazon Web Services IAD69,Centersquare,VA,Loudoun County,39.02417,-77.41374,16.8,0.0,13.8,68.3,1.3,13.6,45.6,1372,,,,,,,,yes,site
+osm-897226569,none,Arcola Tech Park,Amazon Web Services,VA,Loudoun County,38.9493,-77.55732,76.0,1.6,43.3,11.4,1.9,30.6,16.1,1404,,,,,,,,yes,site
+osm-688722307,none,Bank of America Data Center,,VA,Henrico County,37.49581,-77.23829,50.7,0,4.1,6.6,1.0,12.6,11.9,1266,,,,,,,,yes,site
+osm-224100721,none,COPT Data Center,,VA,Prince William County,38.74728,-77.53185,2.9,7.9,43.0,20.0,2.8,26.1,28.0,214,,,,,,,,yes,site
+osm-1059037050,none,COPT Innovation Park Data Center,Amazon Web Services,VA,Prince William County,38.74396,-77.53004,5.8,5.4,49.4,23.5,2.3,28.5,27.8,223,,,,,,,,yes,site
+osm-273895868,none,Centersquare IAD3,Centersquare,VA,Loudoun County,38.98092,-77.44425,3.0,0.3,13.6,63.4,0.4,14.1,45.0,1613,,,,,,,,yes,site
+osm-882977350,none,CloudHQ MCC1,CloudHQ,VA,Prince William County,38.71703,-77.4999,9.2,1.7,15.4,6.0,2.8,28.5,12.3,950,,,,,,,,yes,site
+osm-996899489,none,CloudHQ MCC2,CloudHQ,VA,Prince William County,38.72318,-77.49901,8.1,0.7,17.0,20.5,1.9,22.6,17.6,1364,,,,,,,,yes,site
+osm-1227614670,none,CloudHQ MCC3,CloudHQ,VA,Prince William County,38.71497,-77.49513,2.8,1.4,13.8,4.7,2.4,22.5,9.1,1286,,,,,,,,yes,site
+osm-1381994242,none,CloudHQ data center,CloudHQ,VA,Loudoun County,39.00236,-77.47199,10.6,0.6,11.8,12.9,1.9,18.8,30.4,1175,,,,,,,,yes,site
+osm-79298926,none,CoreSite Reston Campus VA1,CoreSite,VA,Fairfax County,38.95078,-77.36442,4.1,0.0,4.2,63.2,0.0,6.8,45.4,,,,,,,,,yes,site
+osm-79818498,none,CoreSite Reston VA3,CoreSite,VA,Fairfax County,38.94847,-77.37237,5.7,0,4.2,45.2,0.1,6.3,41.2,,,,,,,,,yes,site
+osm-435817145,none,CyrusOne NVA5,CyrusOne,VA,Loudoun County,39.02454,-77.43403,13.0,1.8,22.6,46.1,1.4,23.1,38.4,1221,,,,,,,,yes,site
+osm-990537858,none,CyrusOne Sterling IX,CyrusOne,VA,Loudoun County,38.95831,-77.50575,6.1,1.8,21.1,30.3,5.6,23.5,20.8,511,,,,,,,,yes,site
+osm-876120402,none,DBT Data - Harrisonburg Center,,VA,Harrisonburg city,38.46254,-78.8568,11.6,9.8,24.3,36.5,13.4,28.2,30.8,316,,,,,,,,yes,site
+osm-239147724,none,DataBank McLean IAD2,DataBank,VA,Fairfax County,38.91991,-77.21358,0.5,0.0,7.6,52.8,0.0,6.1,52.9,,,,,,,,,yes,site
+osm-300970759,none,Databank Ashburn IAD1,Databank,VA,Loudoun County,39.01585,-77.48081,14.3,2.7,21.6,34.9,1.0,17.4,35.4,159,,,,,,,,yes,site
+osm-300969614,none,Digital Loudoun Plaza,Digital Realty,VA,Loudoun County,39.00124,-77.48035,106.9,1.0,20.9,23.0,1.4,20.8,29.9,665,,,,,,,,yes,site
+osm-251716328,none,Digital Realty,Digital Realty,VA,Fairfax County,38.9098,-77.47268,3.4,0.2,20.3,62.2,0.2,14.9,29.7,,,,,,,,,yes,site
+osm-793087858,none,Digital Realty IAD41 (Building P),Digital Realty,VA,Loudoun County,39.00868,-77.45822,9.1,3.2,24.6,25.0,2.0,21.0,33.3,1146,,,,,,,,yes,site
+osm-1025002889,none,Digital Realty IAD42,Digital Realty,VA,Loudoun County,39.00572,-77.44945,5.0,0.5,27.0,19.5,2.0,21.8,35.5,903,,,,,,,,yes,site
+osm-1276518687,none,Digital Realty IAD55,Digital Realty,VA,Loudoun County,38.99227,-77.43393,2.0,0.4,14.7,43.5,0.3,13.9,54.4,,,,,,,,,yes,site
+osm-234722720,none,Equinix,Equinix,VA,Loudoun County,39.01321,-77.4534,6.5,4.3,38.5,26.8,1.5,24.0,36.3,1502,,,,,,,,yes,site
+osm-300969250,none,Equinix DC13,Equinix,VA,Loudoun County,39.01121,-77.47527,7.7,0.5,19.0,37.9,1.3,17.2,36.1,756,,,,,,,,yes,site
+osm-45583050,none,Equinix DC14,Equinix,VA,Prince William County,38.80335,-77.51062,5.1,0.0,22.8,42.8,0.1,22.8,30.0,,,,,,,,,yes,site
+osm-368724474,none,Equinix DC7,Equinix,VA,Fairfax County,38.90898,-77.22039,2.3,0,6.4,70.9,0.0,5.2,44.2,,,,,,,,,yes,site
+osm-221897579,none,Equinix DC97,,VA,Fairfax County,38.96157,-77.37742,1.0,0,2.6,72.8,0.1,6.0,50.1,,,,,,,,,yes,site
+osm-257581364,none,Flexential - Richmond,Flexential,VA,Henrico County,37.64689,-77.4387,0.9,0,15.0,38.3,3.2,10.4,12.7,615,,,,,,,,yes,site
+osm-1464257783,none,Google,Google,VA,Prince William County,38.77929,-77.58634,6.7,13.9,6.9,14.9,5.1,15.9,20.0,179,,,,,,,,yes,site
+osm-996723585,none,Iron Mountain VA-2,,VA,Prince William County,38.77595,-77.54482,16.1,0.8,15.2,28.8,2.4,15.5,34.5,899,,,,,,,,yes,site
+osm-1304357577,none,Iron Mountain VA-6,,VA,Prince William County,38.76814,-77.53865,4.2,0,16.9,15.6,2.4,14.8,28.3,404,,,,,,,,yes,site
+osm-239147373,none,Lumen McLean,Lumen Technologies,VA,Fairfax County,38.92064,-77.21158,3.8,0.0,7.7,49.3,0.0,5.9,49.3,,,,,,,,,yes,site
+osm-5225685660,none,Lumos Networks,,VA,Lynchburg city,37.41569,-79.14271,2.8,0,3.5,75.7,0.1,4.9,24.9,,,,,,,,,yes,site
+osm-1132541700,none,Meta Henrico Data Center,Meta,VA,Henrico County,37.47785,-77.22646,13.9,1.5,8.3,7.6,1.4,8.9,6.2,1344,,,,,,,,yes,site
+osm-14997588,none,Meta Henrico Data Center,Meta,VA,Henrico County,37.48276,-77.23646,107.3,0.3,6.6,11.9,0.9,7.6,9.1,1287,,,,,,,,yes,site
+osm-886330269,none,Microsoft,Microsoft,VA,Loudoun County,39.07507,-77.56371,5.8,9.8,13.2,13.9,6.5,35.2,18.6,181,,,,,,,,yes,site
+osm-675108684,none,Microsoft Boydton Data Center,Microsoft,VA,Mecklenburg County,36.68537,-78.37655,259.0,2.9,16.7,2.5,3.5,16.0,2.3,7,,,,,,,,yes,site
+osm-610977485,none,NTT Ashburn VA2 Data Center,NTT,VA,Loudoun County,39.02501,-77.45764,1.7,0.1,21.6,55.0,1.7,26.8,35.1,615,,,,,,,,yes,site
+osm-1188691868,none,NTT Ashburn VA8 Data Centre,NTT,VA,Loudoun County,39.02019,-77.47553,2.6,1.1,19.5,38.5,1.1,17.2,35.8,1000,,,,,,,,yes,site
+osm-13154826379,none,NTT VA11 Data Center,NTT,VA,Prince William County,38.79997,-77.60996,2.8,0.1,11.2,28.6,0.1,15.0,37.9,,,,,,,,,yes,site
+osm-696985482,none,QTS Ashburn 1,Quality Technology Services,VA,Loudoun County,38.99946,-77.44988,9.2,1.5,19.0,44.6,1.3,18.0,36.0,345,,,,,,,,yes,site
+osm-1188680253,none,QTS Ashburn Lockridge,Quality Technology Services,VA,Loudoun County,38.99528,-77.45598,6.6,6.2,15.1,30.3,1.3,13.5,32.7,7,,,,,,,,yes,site
+osm-299946152,none,QTS Data Centers data center,QTS Data Centers,VA,Loudoun County,38.99432,-77.44813,1.1,0.5,9.4,54.1,1.3,14.2,39.6,505,,,,,,,,yes,site
+osm-1134911642,none,QTS Manassas DC1,Quality Technology Services,VA,Prince William County,38.75277,-77.5121,8.9,4.0,28.8,19.6,2.0,23.7,33.1,145,,,,,,,,yes,site
+osm-1090837713,none,QTS Manassas DC5,Quality Technology Services,VA,Prince William County,38.75469,-77.51745,3.5,5.0,23.5,32.7,3.0,23.9,31.3,92,,,,,,,,yes,site
+osm-708155014,none,QTS Richmond Data Center,Quality Technology Services,VA,Henrico County,37.489,-77.24589,87.3,0.0,8.4,10.3,0.2,9.9,9.3,,,,,,,,,yes,site
+osm-59294476,none,STACK NVA01A - Northern Virginia,Vantage Data Centers,VA,Loudoun County,39.00255,-77.43969,20.9,0.4,20.2,44.5,1.5,19.5,38.9,1259,,,,,,,,yes,site
+osm-706726088,none,Stonewall Creek Business Park,Google,VA,Loudoun County,39.05143,-77.5394,29.7,0.8,17.2,14.6,4.3,17.6,9.0,423,,,,,,,,yes,site
+osm-909455922,none,True North Data Centers,True North Data Solutions,VA,Loudoun County,39.04373,-77.53741,105.3,1.3,18.0,13.1,3.5,16.1,13.4,505,,,,,,,,yes,site
+osm-1380114462,none,Unnamed data center,,VA,Fauquier County,38.73786,-77.82596,3.8,0.2,29.2,6.8,0.8,25.0,3.5,,,,,,,,,yes,site
+osm-1319637945,none,Unnamed data center,,VA,Loudoun County,38.94986,-77.54951,4.0,5.3,51.0,6.1,2.8,30.5,16.1,288,,,,,,,,yes,site
+osm-1460776174,none,Unnamed data center,,VA,Loudoun County,39.05102,-77.53475,7.0,0.8,10.0,19.6,2.3,15.3,13.4,565,,,,,,,,yes,site
+osm-1443922527,none,Unnamed data center,,VA,Loudoun County,39.05575,-77.54622,11.8,3.9,10.9,13.4,7.7,21.8,8.3,108,,,,,,,,yes,site
+osm-1333205262,none,Unnamed data center,,VA,Loudoun County,39.05843,-77.54976,4.6,0.7,5.1,0.7,10.5,23.5,8.7,276,,,,,,,,yes,site
+osm-1333205263,none,Unnamed data center,,VA,Loudoun County,39.06602,-77.55857,3.5,6.7,10.4,0.0,14.0,27.7,12.4,23,,,,,,,,yes,site
+osm-1128589933,none,Unnamed data center,,VA,Loudoun County,39.06965,-77.5601,11.2,3.6,11.9,4.8,12.7,29.4,15.4,305,,,,,,,,yes,site
+osm-1443922535,none,Unnamed data center,,VA,Loudoun County,39.08219,-77.56511,4.6,7.9,38.1,33.7,3.0,35.0,23.0,101,,,,,,,,yes,site
+osm-1059036248,none,Unnamed data center,,VA,Prince William County,38.74596,-77.53751,5.9,8.0,27.4,14.3,1.8,23.7,27.6,7,,,,,,,,yes,site
+osm-1287260559,none,Unnamed data center,,VA,Prince William County,38.75888,-77.51665,3.2,0.5,16.7,25.2,3.2,21.4,29.3,532,,,,,,,,yes,site
+osm-1344901567,none,Unnamed data center,,VA,Loudoun County,38.99977,-77.46082,6.0,2.7,5.1,11.0,1.6,16.4,31.2,263,,,,,,,,yes,site
+osm-1269259655,none,Unnamed data center,,VA,Manassas city,38.74044,-77.50398,2.2,1.1,13.6,46.5,1.7,20.3,29.5,371,,,,,,,,yes,site
+osm-260996040,none,Unnamed data center,,VA,Fairfax County,38.75082,-77.19627,1.3,0,15.7,20.7,0.1,8.9,34.6,,,,,,,,,yes,site
+osm-1343764880,none,Unnamed data center,,VA,Fairfax County,38.9224,-77.42649,11.8,0.1,21.3,45.9,0.1,26.8,29.5,,,,,,,,,yes,site
+osm-1426663253,none,Unnamed data center,,VA,Fairfax County,38.93648,-77.42469,3.0,0,13.6,49.0,0.4,24.6,35.5,,,,,,,,,yes,site
+osm-46831933,none,VA 4,Digital Realty,VA,Prince William County,38.77811,-77.59488,6.1,1.0,18.9,20.6,3.7,14.0,24.9,614,,,,,,,,yes,site
+osm-79158387,none,VA3,Digital Realty,VA,Fairfax County,38.94852,-77.32765,2.7,0.0,7.6,51.5,0.0,10.0,24.2,,,,,,,,,yes,site
+osm-380282154,none,VISA Data Center,,VA,Loudoun County,39.04873,-77.44542,8.0,3.5,29.0,25.2,1.5,23.5,26.7,884,,,,,,,,yes,site
+osm-1344901575,none,Vantage VA2,,VA,Loudoun County,38.99796,-77.43025,4.3,0,13.5,54.6,0.2,13.0,48.2,,,,,,,,,yes,site
+osm-813688319,none,Actapio,Actapio,WA,Douglas County,47.40742,-120.21413,8.3,6.0,59.3,24.9,14.2,49.2,16.2,311,,,,,,,,yes,site
+osm-376627431,none,CSSNW Bellingham,CSS Communications,WA,Whatcom County,48.75727,-122.48055,0.1,0,6.7,51.3,0.0,7.8,46.7,,,,,,,,,yes,site
+osm-223783259,none,CTI Biopharma,,WA,King County,47.61779,-122.35669,0.5,0,3.3,62.1,0.1,0.8,45.4,,,,,,,,,yes,site
+osm-634635617,none,Centeris,,WA,Pierce County,47.15959,-122.27968,42.4,0,11.0,22.3,0.1,8.6,31.5,1804,,,,,,,,yes,site
+osm-396296733,none,Centersquare Lynnwood SE1,Centersquare,WA,Snohomish County,47.84181,-122.30169,2.4,0,0.7,50.9,0.1,3.6,40.3,,,,,,,,,yes,site
+osm-221201212,none,Comcast data center,Comcast,WA,King County,47.69332,-122.31732,0.2,0,9.9,45.0,0.0,2.6,43.9,,,,,,,,,yes,site
+osm-589360530,none,Digital Fortress Lynnwood,,WA,Snohomish County,47.82243,-122.28956,0.6,0,1.1,69.4,0.0,4.0,51.2,,,,,,,,,yes,site
+osm-205724881,none,Intergate Seattle East Building 2,Sabey,WA,King County,47.49348,-122.28967,16.6,0,2.1,50.1,0.0,7.5,40.9,,,,,,,,,yes,site
+osm-337126739,none,Intergate Seattle West Building C,Sabey,WA,King County,47.49288,-122.29369,1.8,0,2.0,40.2,0.1,8.6,39.8,,,,,,,,,yes,site
+osm-876020641,none,Iron Mountain,,WA,Spokane County,47.59462,-117.53715,0.3,3.2,45.8,33.0,5.3,50.4,18.4,514,,,,,,,,yes,site
+osm-417682780,none,KOMO Plaza East,,WA,King County,47.6192,-122.34829,1.5,0,1.9,84.6,0.0,0.8,62.4,,,,,,,,,yes,site
+osm-444683815,none,Lumen,Lumen Technologies,WA,Spokane County,47.65423,-117.42,0.6,0,2.1,92.4,0.0,2.7,62.8,,,,,,,,,yes,site
+osm-842544718,none,Norma Beach Cable Landing Station,Unity Cable System,WA,Snohomish County,47.8647,-122.28416,0.1,0,2.6,56.8,0.0,2.5,41.3,,,,,,,,,yes,site
+osm-231664575,none,The Seattle Times,H5 Data Centers,WA,King County,47.61898,-122.33646,1.1,0,0.4,91.0,0.0,0.8,77.8,,,,,,,,,yes,site
+osm-335468616,none,TierPoint,,WA,Spokane County,47.67192,-117.09593,0.3,0.1,17.0,64.8,1.7,40.5,37.0,593,,,,,,,,yes,site
+osm-814061068,none,Unnamed data center,,WA,Douglas County,47.39195,-120.21738,0.7,1.2,53.6,11.6,3.9,51.4,19.1,774,,,,,,,,yes,site
+osm-13527396782,none,Unnamed data center,,WA,Snohomish County,47.95874,-122.19153,2.8,0.0,12.1,13.7,0.6,30.2,24.3,1538,,,,,,,,yes,site
+osm-943987942,none,Wave Broadband Tahoma Terra Facility,,WA,Thurston County,46.94142,-122.62504,0.2,0,39.9,26.4,0.5,37.6,16.9,,,,,,,,,yes,site
+osm-223928497,none,Westin Building,Digital Realty,WA,King County,47.61439,-122.33929,0.6,0,0,93.8,0.0,0.9,72.0,,,,,,,,,yes,site
+osm-758306877,none,Central Office,AT&T,WI,Walworth County,42.83365,-88.73398,0.2,0.2,3.1,54.4,9.4,21.8,30.2,412,,,,,,,,yes,site
+osm-8165754026,none,Data Holdings Data Center,,WI,Milwaukee County,43.04394,-87.95398,2.8,0.0,2.8,66.7,0.1,8.5,68.4,,,,,,,,,yes,site
+osm-664938835,none,Expedient Milwaukee,,WI,Milwaukee County,42.86318,-87.97786,0.6,0.2,34.0,52.1,11.6,35.3,24.1,556,,,,,,,,yes,site
+osm-13226718075,none,Lumen Madison 1 Data Center,Lumen Technologies,WI,Dane County,43.06772,-89.39228,2.8,0,5.2,75.9,0.0,2.7,47.0,,,,,,,,,yes,site
+osm-850342266,none,Marquette-Adams Telephone Coop,,WI,Marquette County,43.78218,-89.57481,0.2,0.3,16.2,21.9,25.9,25.7,5.0,385,,,,,,,,yes,site
+osm-1011125238,none,Pewaukee Data Center,WE Energies,WI,Waukesha County,43.05139,-88.21667,1.1,3.0,28.6,39.3,2.6,24.3,33.5,393,,,,,,,,yes,site
+osm-9721703993,none,TierPoint Milwaukee,,WI,Milwaukee County,43.00938,-87.96106,2.8,0.2,15.0,73.0,0.1,7.1,77.8,,,,,,,,,yes,site
+osm-447803368,none,Unnamed data center,,WI,Dane County,43.06729,-89.43674,0.2,0,21.2,10.4,0.0,9.8,30.9,,,,,,,,,yes,site
+osm-1157356188,none,West Wisconsin Telcom data center,West Wisconsin Telcom,WI,Dunn County,44.87717,-91.92,0.1,0,2.9,34.0,1.8,15.6,21.5,1268,,,,,,,,yes,site
+osm-6793837329,none,Morgan Wireless,,WV,Morgan County,39.63099,-78.22532,2.8,0,2.7,29.7,0.0,12.2,6.8,,,,,,,,,yes,site
+osm-1268789798,none,Windbreak Cable,,WY,Laramie County,41.1826,-104.0685,,8.4,18.2,63.8,15.0,57.3,18.2,264,,,,,,,,yes,site

@@ -1,0 +1,475 @@
+{
+  "about": "Hand-curated, source-cited reports of harm to animals living next to U.S. data centers (cloud, AI and crypto-mining). Private individuals are described by role, never named. Every entry is a published account (news outlet or public record) - a report, not a finding. Merged into datacenters_data.js by scripts/datacenters/build_layer.py.",
+  "reviewed": "2026-12-03",
+  "quotes_note": "Quotes were captured from search-result excerpts of each cited article in December 2026; the full articles could not be opened from the research environment. Bracketed words replace private individuals' names. Check the linked article before quoting further.",
+  "sites": [
+    {
+      "id": "rpt-tx-granbury-mara",
+      "atlas_match": true,
+      "lat": 32.34175,
+      "lon": -97.73123,
+      "name": "MARA bitcoin mine at Wolf Hollow (Granbury)",
+      "operator": "MARA Holdings, Inc. (formerly Marathon Digital Holdings)",
+      "parent": "Publicly traded (Nasdaq: MARA)",
+      "st": "TX",
+      "county": "Hood County",
+      "city": "near Granbury",
+      "kind": "crypto",
+      "status": "operating",
+      "loc": "Runs behind the meter at the Wolf Hollow natural-gas power plant in unincorporated Hood County. Neighbors live on acreage with pasture, horses, cattle and backyard poultry.",
+      "animals": ["cattle", "chickens", "dogs", "horses"],
+      "harms": [
+        {
+          "t": "distress", "sp": "cattle", "d": "late 2023 – early 2024",
+          "s": "A journalist covering the mine said a resident had sent videos of her cattle running from the noise and acting agitated.",
+          "q": "One resident sent me videos of her cattle running away from the noise, being agitated.",
+          "u": "https://texasstandard.org/stories/noisy-bitcoin-mine-puts-granbury-residents-on-edge/",
+          "o": "Texas Standard (via KERA)", "pd": "2024-02-09"
+        },
+        {
+          "t": "production", "sp": "chickens", "d": "2022 – 2024",
+          "s": "TIME reported that a resident's hens stopped laying for months.",
+          "q": "[A resident]'s chickens stopped laying eggs for months.",
+          "u": "https://time.com/6982015/bitcoin-mining-texas-health/",
+          "o": "TIME", "pd": "2024-07"
+        },
+        {
+          "t": "distress", "sp": "dogs", "d": "since the mine opened (c. 2022)",
+          "s": "A resident who lives across the street and keeps seven dogs, six horses, six cats and a parrot said her animals have been restless since the facility opened, and some of her dogs have pulled out their own fur.",
+          "q": "Since the facility opened, [a resident] said her animals are restless, and some of her dogs have pulled out their own fur.",
+          "u": "https://www.texastribune.org/2024/07/10/texas-bitcoin-mine-noise-power-grid-cryptocurrency/",
+          "o": "The Texas Tribune / Inside Climate News", "pd": "2024-07-10"
+        },
+        {
+          "t": "health", "sp": "dog", "d": "2022 – 2024",
+          "s": "TIME reported that a neighbor's dog began shaking and hyperventilating for hours at a time, and a veterinarian put him on gabapentin. TIME does not establish the cause.",
+          "q": "[a neighbor]'s dog […] started shaking and hyperventilating uncontrollably for hours on end; a vet placed him on the seizure medication Gabapentin.",
+          "u": "https://time.com/6982015/bitcoin-mining-texas-health/",
+          "o": "TIME", "pd": "2024-07"
+        },
+        {
+          "t": "death", "sp": "chickens", "d": "alleged in a May 2026 lawsuit",
+          "s": "A federal lawsuit filed by nine residents living within a mile of the mine alleges its noise has harmed their livestock, and lists \"unexplained\" chicken deaths. These are allegations; the court has not ruled.",
+          "q": "noise from the MARA Holdings facility has resulted in adverse effects on livestock — notably, the filing lists \"unexplained\" chicken deaths",
+          "u": "https://www.dallasobserver.com/news/unbearable-noise-and-chicken-deaths-lawsuits-mount-against-local-crypto-mine-40671971/",
+          "o": "Dallas Observer", "pd": "2026-05"
+        }
+      ],
+      "noise": [
+        {
+          "d": "2024",
+          "s": "A Hood County-funded third-party sound study measured about 60 dB close to the facility and 35–53 dB in neighborhoods within a mile, and found the mine compliant with state rules.",
+          "u": "https://www.texastribune.org/2025/10/09/texas-hood-county-crypto-noise-incorporate-city/",
+          "o": "The Texas Tribune", "pd": "2025-10-09"
+        }
+      ],
+      "actions": [
+        {
+          "d": "2024",
+          "s": "Residents asked Hood County commissioners for noise limits; Texas counties lack that power over unincorporated land.",
+          "u": "https://www.wfaa.com/article/news/local/hood-county-residents-urge-action-on-bitcoin-mining-facility-noise-public-hearing-but-county-leaders-say-their-hands-are-tied/287-e3f4808f-0c07-4b4c-b32c-69921a9e5a81",
+          "o": "WFAA"
+        },
+        {
+          "d": "2024-10-04",
+          "s": "Residents and the group Citizens Concerned About Wolf Hollow sued the company in Hood County district court for private nuisance, represented by Earthjustice.",
+          "u": "https://earthjustice.org/press/2024/granbury-residents-sue-local-bitcoin-mine-over-health-threatening-noise",
+          "o": "Earthjustice", "pd": "2024-10-04"
+        },
+        {
+          "d": "2025-11",
+          "s": "A vote to incorporate the neighboring community as a city, so it could adopt a noise ordinance, failed.",
+          "u": "https://www.keranews.org/news/2025-11-05/incorporate-hood-county-bitcoin-mine-michell-bend-election-fail",
+          "o": "KERA", "pd": "2025-11-05"
+        },
+        {
+          "d": "2026-05-01",
+          "s": "Nine residents living within a mile filed a federal suit (N.D. Tex. No. 4:26-cv-00534) alleging nuisance and negligence, including harm to livestock. It says the company's sound wall has made the noise worse.",
+          "u": "https://www.dallasobserver.com/news/unbearable-noise-and-chicken-deaths-lawsuits-mount-against-local-crypto-mine-40671971/",
+          "o": "Dallas Observer", "pd": "2026-05"
+        }
+      ],
+      "resp": [
+        {
+          "d": "2024 – 2026",
+          "s": "MARA says sound studies, including the county's, show the facility within legal limits, and it rejects the lawsuits' allegations.",
+          "u": "https://www.dallasobserver.com/news/unbearable-noise-and-chicken-deaths-lawsuits-mount-against-local-crypto-mine-40671971/",
+          "o": "Dallas Observer", "pd": "2026-05"
+        },
+        {
+          "d": "2024-07",
+          "s": "The company told TIME it was working to remove the noisy fans; it did not answer TIME's questions about health effects.",
+          "u": "https://time.com/6982015/bitcoin-mining-texas-health/",
+          "o": "TIME", "pd": "2024-07"
+        }
+      ],
+      "note": "TIME, which documented several of these accounts, cautioned that \"it's nearly impossible to prove the Bitcoin mine directly caused the afflictions of these specific animals and plants.\"",
+      "conf": "high",
+      "qchk": "excerpt",
+      "reviewed": "2026-12-03"
+    },
+    {
+      "id": "rpt-pa-ridgway-pinoak",
+      "lat": 41.42155,
+      "lon": -78.73105,
+      "loc_prec": "area",
+      "loc_r": 6000,
+      "name": "Pin Oak Energy Partners crypto-mining gas site (Ridgway Township)",
+      "operator": "Pin Oak Energy Partners",
+      "st": "PA",
+      "county": "Elk County",
+      "city": "Ridgway Township",
+      "kind": "crypto",
+      "status": "operating at the time of the 2022–23 reports",
+      "loc": "A natural-gas production site where some of the gas runs generators that power crypto-mining computers. Coverage places it in Ridgway Township, which surrounds the borough of Ridgway, but doesn't give the exact site, so the marker shows the area only.",
+      "loc_src": "Approximate: township named in coverage; marker at Ridgway (Overture Maps divisions)",
+      "animals": ["horses", "meat chickens", "laying hens"],
+      "harms": [
+        {
+          "t": "distress", "sp": "horses, meat chickens, laying hens", "d": "2022",
+          "s": "A neighboring fifth-generation farmer said the mining site's cooling-fan noise was stressing her horses and disrupting her chickens; her meat chickens began huddling.",
+          "q": "…it's stressing her horses and disrupting her meat chickens and egg-laying hens.",
+          "u": "https://www.alleghenyfront.org/rural-pennsylvania-bitcoin-mine-cryptocurrency-noise-pollution/",
+          "o": "The Allegheny Front (also aired by WPSU and WITF)", "pd": "2022-06-29"
+        },
+        {
+          "t": "production", "sp": "laying hens", "d": "2022",
+          "s": "The farmer said her hens have laid fewer eggs since fan noise from the site increased.",
+          "q": "[The farmer] says the chickens have been laying fewer eggs since noise from fans at the Bitcoin mining site increased.",
+          "u": "https://www.alleghenyfront.org/rural-pennsylvania-bitcoin-mine-cryptocurrency-noise-pollution/",
+          "o": "The Allegheny Front", "pd": "2022-06-29"
+        },
+        {
+          "t": "production", "sp": "meat chickens", "d": "2021 – 2022",
+          "s": "Meat chickens processed later in the year were smaller, so the farm spent more on feed and sold the birds for less.",
+          "q": "The meat chickens processed later in the year are smaller, which means more money was spent on feeding them and they're sold for less.",
+          "u": "https://www.alleghenyfront.org/rural-pennsylvania-bitcoin-mine-cryptocurrency-noise-pollution/",
+          "o": "The Allegheny Front", "pd": "2022-06-29"
+        }
+      ],
+      "actions": [
+        {
+          "d": "2022",
+          "s": "The farmer and other residents complained to the township about the noise.",
+          "u": "https://www.alleghenyfront.org/rural-pennsylvania-bitcoin-mine-cryptocurrency-noise-pollution/",
+          "o": "The Allegheny Front", "pd": "2022-06-29"
+        },
+        {
+          "d": "2023-01",
+          "s": "More than a dozen residents attended a Ridgway Township supervisors' meeting to object to the site.",
+          "u": "https://www.pressreader.com/usa/ridgway-record/20230128/281728388653982",
+          "o": "Ridgway Record", "pd": "2023-01-28"
+        }
+      ],
+      "note": "Not every neighbor agrees: at a 2023 Jones Township meeting, a Ridgway resident who lives near \"the operation\" said her Arabian horses \"were not affected at all\" (Kane Republican, 2023-03-17). It isn't confirmed that she meant this site.",
+      "conf": "medium",
+      "qchk": "excerpt",
+      "reviewed": "2026-12-03"
+    },
+    {
+      "id": "rpt-ar-bono-newrays",
+      "lat": 35.25619,
+      "lon": -92.47627,
+      "loc_prec": "area",
+      "loc_r": 3000,
+      "name": "NewRays One bitcoin mine (Bono, near Greenbrier)",
+      "operator": "Newrays One LLC (formerly Green Digital LLC)",
+      "st": "AR",
+      "county": "Faulkner County",
+      "city": "Bono (unincorporated), west of Greenbrier",
+      "kind": "crypto",
+      "status": "operating at the time of the 2023–24 reports",
+      "loc": "In the unincorporated Bono community west of Greenbrier, a small farming community with cattle pasture; one neighbor lives less than half a mile away. The coverage used here doesn't give the exact site, so the marker shows the community.",
+      "loc_src": "Approximate: community named in coverage; marker at Bono (Overture Maps divisions)",
+      "animals": ["cattle"],
+      "harms": [
+        {
+          "t": "distress", "sp": "cattle", "d": "2023",
+          "s": "Locals reported cows acting strangely, crowding against their fences to get as far as possible from the mine's high-pitched noise. This is a second-hand summary of a KUAF radio segment about the Greenbrier-area mine.",
+          "q": "Greenbrier locals report that cows are acting strangely, crowding up against their fences to get as far away from the keening screech as possible.",
+          "u": "https://arktimes.com/arkansas-blog/2023/11/03/kuaf-listens-in-on-arkansass-screaming-crypto-mines",
+          "o": "Arkansas Times (relaying KUAF)", "pd": "2023-11-03"
+        }
+      ],
+      "noise": [
+        {
+          "d": "2024",
+          "s": "A neighbor less than half a mile away described a constant high-pitched hum of 60–70 dB; a cattle farmer suing the mine reported readings as high as 82 dB.",
+          "u": "https://www.cbsnews.com/news/bitcoin-noise-arkansas-right-to-mine-bill/",
+          "o": "CBS News", "pd": "2024"
+        }
+      ],
+      "actions": [
+        {
+          "d": "2023",
+          "s": "Arkansas's Act 851 (the \"right to mine\" law) barred local governments from regulating crypto mines.",
+          "u": "https://www.cbsnews.com/news/bitcoin-noise-arkansas-right-to-mine-bill/",
+          "o": "CBS News", "pd": "2024"
+        },
+        {
+          "d": "2023",
+          "s": "Faulkner County passed a noise ordinance, and Newrays One sued the county over it.",
+          "u": "https://thv11.com/article/news/local/company-sues-faulkner-county-crypto-mining/91-09a8d970-26e3-4c76-a4a5-64004646a29e",
+          "o": "THV11"
+        },
+        {
+          "d": "2023 – 2024",
+          "s": "More than 20 Bono-area residents sued Newrays One for nuisance; the suit survived an early motion to dismiss.",
+          "u": "https://www.ualrpublicradio.org/local-regional-news/2024-01-03/sound-complaint-lawsuit-against-arkansas-crypto-mine-company-continues",
+          "o": "KUAR", "pd": "2024-01-03"
+        },
+        {
+          "d": "2024",
+          "s": "The legislature passed laws letting local noise ordinances apply to crypto mines.",
+          "u": "https://www.ualrpublicradio.org/local-regional-news/2024-05-13/new-arkansas-laws-regulate-cryptocurrency-mining",
+          "o": "KUAR", "pd": "2024-05-13"
+        }
+      ],
+      "resp": [
+        {
+          "d": "2023",
+          "s": "In its suit against the county, Newrays One argued the noise ordinance was driven by \"anti-Chinese sentiment.\"",
+          "u": "https://thv11.com/article/news/local/company-sues-faulkner-county-crypto-mining/91-09a8d970-26e3-4c76-a4a5-64004646a29e",
+          "o": "THV11"
+        }
+      ],
+      "note": "The only animal account is a one-sentence, second-hand summary that doesn't name the mine. Linking it to this site relies on other coverage of the Greenbrier-area mine.",
+      "conf": "low",
+      "qchk": "excerpt",
+      "reviewed": "2026-12-03"
+    },
+    {
+      "id": "rpt-nc-murphy-crypto",
+      "lat": 35.08785,
+      "lon": -84.03422,
+      "loc_prec": "area",
+      "loc_r": 8000,
+      "name": "Crypto mine near Murphy (site not identified)",
+      "operator": "",
+      "st": "NC",
+      "county": "Cherokee County",
+      "city": "Murphy area",
+      "kind": "crypto",
+      "status": "reported operating in 2022",
+      "loc": "The Daily Beast describes a resident living across from \"the new facility\" in the Murphy area but doesn't identify the site or its operator. Several crypto mines have operated around Murphy, so the marker shows the town only.",
+      "loc_src": "Approximate: town named in coverage; marker at Murphy (Overture Maps divisions)",
+      "animals": ["horses"],
+      "harms": [
+        {
+          "t": "distress", "sp": "horses", "d": "late 2021 – spring 2022",
+          "s": "A resident living across from the new mine reported more deer hit on the road and horses trying to escape their pasture. The article doesn't say whose horses they were.",
+          "q": "[A resident], who lives across from the new facility, has also seen an increase in the amount of deer being hit on the road and horses trying to escape their pasture.",
+          "u": "https://www.thedailybeast.com/a-crypto-mine-is-making-life-a-daily-hell-for-a-small-town-in-north-carolina/",
+          "o": "The Daily Beast", "pd": "2022-05"
+        }
+      ],
+      "noise": [
+        {
+          "d": "2022",
+          "s": "The resident's own sound readings peaked at 70 dB.",
+          "u": "https://www.thedailybeast.com/a-crypto-mine-is-making-life-a-daily-hell-for-a-small-town-in-north-carolina/",
+          "o": "The Daily Beast", "pd": "2022-05"
+        }
+      ],
+      "actions": [
+        {
+          "d": "2021 – 2022",
+          "s": "A resident's petition against a second mine drew about 2,000 signatures.",
+          "u": "https://www.thedailybeast.com/a-crypto-mine-is-making-life-a-daily-hell-for-a-small-town-in-north-carolina/",
+          "o": "The Daily Beast", "pd": "2022-05"
+        },
+        {
+          "d": "2024-01",
+          "s": "Murphy adopted new rules prompted by crypto-mining noise.",
+          "u": "https://www.wunc.org/politics/2024-01-19/murphy-noise-cryptomining-north-carolina-western-regulations",
+          "o": "WUNC", "pd": "2024-01-19"
+        }
+      ],
+      "resp": [
+        {
+          "d": "2022",
+          "s": "The company said a sound barrier had reduced the noise but did not share its sound-survey data; the resident said the barrier didn't really help.",
+          "u": "https://www.thedailybeast.com/a-crypto-mine-is-making-life-a-daily-hell-for-a-small-town-in-north-carolina/",
+          "o": "The Daily Beast", "pd": "2022-05"
+        }
+      ],
+      "note": "One outlet, one sentence. The operator and the exact site aren't identified, and the article doesn't establish why the horses tried to escape.",
+      "conf": "low",
+      "qchk": "excerpt",
+      "reviewed": "2026-12-03"
+    },
+    {
+      "id": "rpt-va-ashland-oppidan",
+      "lat": 37.73761,
+      "lon": -77.47032,
+      "loc_prec": "area",
+      "loc_r": 600,
+      "name": "Oppidan data center site beside the Hanover Humane Society",
+      "operator": "Oppidan (developer); end user not identified",
+      "st": "VA",
+      "county": "Hanover County",
+      "city": "Ashland",
+      "kind": "",
+      "status": "under construction",
+      "loc": "On the Ashland–Hanover County line along U.S. Route 1, next to the Hanover Humane Society's kennels and dog-walking trails (12190 Washington Hwy). The marker is at the shelter, which the construction site adjoins.",
+      "loc_src": "Approximate: marker at the neighboring shelter (Overture Maps places)",
+      "animals": ["shelter dogs"],
+      "harms": [
+        {
+          "t": "distress", "sp": "shelter dogs", "d": "2026",
+          "s": "The shelter says noise from the neighboring data-center construction has disrupted dog walks; some dogs are too frightened to cross bridges to alternative trails.",
+          "q": "some rescue dogs too scared by the noise to cross bridges to alternative trails",
+          "u": "https://www.axios.com/local/richmond/2026/10/10/hanover-animal-shelter-data-center-developer-warehouses",
+          "o": "Axios Richmond", "pd": "2026-10-10"
+        },
+        {
+          "t": "distress", "sp": "shelter dogs", "d": "2026",
+          "s": "The shelter's operations director estimated the noise at 80–85 dB, the level the director says begins to cause dogs pain. Another station tied that range to trucks expected at the developer's proposed warehouses, so it may not describe the construction itself.",
+          "q": "right at the threshold for dogs where it starts causing pain",
+          "u": "https://www.wtvr.com/news/local-news/hanover-county/hanover-humane-society-says-data-center-noise-is-causing-dogs-pain-warehouse-plan-raises-new-alarms",
+          "o": "WTVR CBS 6", "pd": "2026-10"
+        }
+      ],
+      "noise": [
+        {
+          "d": "2026",
+          "s": "No measurement is on record; the shelter's figures are estimates. Ashland's planning director said no noise study had been submitted.",
+          "u": "https://www.axios.com/local/richmond/2026/10/10/hanover-animal-shelter-data-center-developer-warehouses",
+          "o": "Axios Richmond", "pd": "2026-10-10"
+        }
+      ],
+      "actions": [
+        {
+          "d": "2026-10",
+          "s": "The shelter and residents opposed the developer's permit requests for two warehouses and a private access road beside the shelter. After a heated hearing, the developer and the shelter agreed to meet.",
+          "u": "https://www.12onyourside.com/2026/10/09/developer-humane-society-meet-after-heated-hearing-over-warehouse-plans/",
+          "o": "WWBT 12 On Your Side", "pd": "2026-10-09"
+        },
+        {
+          "d": "2026",
+          "s": "The developer and the shelter plan a sound study at the kennel site.",
+          "u": "https://www.wric.com/news/local-news/hanover-county/oppidan-humane-society-data-center-sound-study/",
+          "o": "WRIC 8News"
+        }
+      ],
+      "resp": [
+        {
+          "d": "2026-10",
+          "s": "Oppidan offered a 6-foot fence and buffers, which the shelter called insufficient, and said it was seeking sound-engineering firms for a study at the kennel site.",
+          "u": "https://www.wric.com/news/local-news/hanover-county/oppidan-humane-society-data-center-sound-study/",
+          "o": "WRIC 8News"
+        }
+      ],
+      "note": "These are shelter dogs, not livestock, and the site isn't beside farmland. It is mapped because it is one of the best-documented accounts of animals distressed by data-center construction noise.",
+      "conf": "high",
+      "qchk": "excerpt",
+      "reviewed": "2026-12-03"
+    },
+    {
+      "id": "rpt-ok-stillwater-google",
+      "lat": 36.17058,
+      "lon": -97.05705,
+      "loc_prec": "area",
+      "loc_r": 900,
+      "name": "Google Stillwater data center (construction site)",
+      "operator": "Google",
+      "parent": "Alphabet Inc.",
+      "st": "OK",
+      "county": "Payne County",
+      "city": "Stillwater",
+      "kind": "hyperscale",
+      "status": "under construction (2025 reports)",
+      "loc": "Across the street from the Park View Estates neighborhood and its pond in north Stillwater. The marker is at the neighborhood; the coverage used here doesn't give the site's boundary.",
+      "loc_src": "Approximate: marker at Parkview Estates (Overture Maps divisions)",
+      "animals": ["pond fish"],
+      "harms": [
+        {
+          "t": "death", "sp": "pond fish", "d": "spring 2025",
+          "s": "The neighborhood HOA's president said red-clay runoff from the construction site across the street killed the fish in the neighborhood pond; residents said silt barriers were breached about four times. The HOA later sued over damage to its ponds and wildlife. This harm is from stormwater runoff, not noise.",
+          "q": "killed all of our fish",
+          "u": "https://kfor.com/news/local/residents-of-a-stillwater-neighborhood-say-data-center-construction-is-killing-their-pond/",
+          "o": "KFOR-TV", "pd": "2025-04"
+        }
+      ],
+      "actions": [
+        {
+          "d": "2025-04",
+          "s": "Oklahoma's Department of Environmental Quality investigated with the city and the contractor.",
+          "u": "https://kfor.com/news/local/residents-of-a-stillwater-neighborhood-say-data-center-construction-is-killing-their-pond/",
+          "o": "KFOR-TV", "pd": "2025-04"
+        },
+        {
+          "d": "2025",
+          "s": "The Park View Estates HOA sued in Payne County District Court, saying mass grading began without adequate stormwater controls. Reports differ on whether Google, its contractors or both are defendants; no ruling found.",
+          "u": "https://www.koco.com/article/google-data-center-stillwater-hoa-sues-construction-companies-pond-pollution/65824911",
+          "o": "KOCO 5", "pd": "2025"
+        }
+      ],
+      "resp": [
+        {
+          "d": "2025-04",
+          "s": "The City of Stillwater blamed recent rain and red clay soil and pointed to added silt fencing and an earthen berm; DEQ said it expected the situation to be resolved quickly. No statement from Google was found.",
+          "u": "https://kfor.com/news/local/residents-of-a-stillwater-neighborhood-say-data-center-construction-is-killing-their-pond/",
+          "o": "KFOR-TV", "pd": "2025-04"
+        }
+      ],
+      "src": ["https://www.news9.com/story/68a87d4cd79483d4597c5395/stillwater-homeowner-association-sues-google-data-center-construction"],
+      "note": "Wildlife in a neighborhood pond, not livestock, and the harm alleged is construction runoff rather than noise. The city disputed the cause and no court has ruled.",
+      "conf": "high",
+      "qchk": "excerpt",
+      "reviewed": "2026-12-03"
+    }
+  ],
+  "evidence": [
+    {
+      "s": "Noise is a recognized but little-studied stressor for farm animals. How animals respond depends on the species, how loud and long the noise is, how predictable it is, and the animal's history.",
+      "o": "Angrecka et al. 2023, Annals of Animal Science",
+      "u": "https://doi.org/10.2478/aoas-2023-0046"
+    },
+    {
+      "s": "Pigs exposed to daily intermittent noise for four weeks showed raised stress hormones after a few days and grew more slowly (one controlled study of 24 pigs).",
+      "o": "Otten et al. 2004, Animal Science"
+    },
+    {
+      "s": "In small Swedish experiments, continuous ventilation-fan noise reduced piglets' teat stimulation and sows' early milk output. This is the closest studied analogue to fan-type noise.",
+      "o": "Algers & Jensen 1991, Canadian Journal of Animal Science",
+      "u": "https://doi.org/10.4141/cjas91-006"
+    },
+    {
+      "s": "The only direct test of fan noise and stillbirth found no difference: sows farrowing with fan noise had about as many stillborn piglets as sows in a quiet room. With 10 sows per group, the study could not rule out a modest effect.",
+      "o": "Chapel et al. 2019, Translational Animal Science",
+      "u": "https://doi.org/10.1093/tas/txy134"
+    },
+    {
+      "s": "Older military-funded studies of aircraft noise and sonic booms found little or no effect on sheep and pig reproduction, and animals often got used to the noise. Those were short, very loud exposures, not a facility's round-the-clock hum.",
+      "o": "Manci et al. 1988, U.S. Fish & Wildlife Service"
+    },
+    {
+      "s": "Geese raised 50 m from a wind turbine gained less weight and had higher cortisol than geese about 500 m away. The study could not separate low-frequency noise from other differences between the sites.",
+      "o": "Mikołajczak et al. 2013, Polish Journal of Veterinary Sciences",
+      "u": "https://doi.org/10.2478/pjvs-2013-0096"
+    },
+    {
+      "s": "In South Korea, farmers can seek compensation through a government dispute commission for livestock losses blamed on nearby noise. A review of its cases found 89% of livestock noise damage involved construction noise, mostly at 70–80 dB(A). These are compensation decisions, not scientific findings.",
+      "o": "Park 2008, Journal of Environmental Impact Assessment (Korea)"
+    },
+    {
+      "s": "No published study has tested whether data-center or crypto-mine noise affects livestock, including stillbirths. Attributing stillbirths on a particular farm would take a veterinary diagnosis and herd records from before and after the facility opened."
+    }
+  ],
+  "evidence_note": "Summarized from the studies' published abstracts (December 2026).",
+  "unverified": [
+    {
+      "s": "The viral Texas story that every calf on a ranch was stillborn after a data center opened (September–November 2026). It was relayed by a candidate for Texas agriculture commissioner about an unnamed ranch; one telling puts it in Fannin County, near what may be a battery-storage plant rather than a data center. The candidate's own posts concede no veterinarian confirmed the stillbirths, the Texas Animal Health Commission said it had received no such reports, and Snopes rated the claim unproven. It is not mapped.",
+      "o": "Snopes",
+      "u": "https://www.snopes.com/news/2026/11/08/stillborn-calves-data-center/",
+      "pd": "2026-11-08"
+    },
+    {
+      "s": "Similar second-hand claims circulating online — hens laying half as many eggs, cattle losing weight, cows giving less milk — are not mapped unless a named outlet or public record ties a specific farm to a specific facility."
+    },
+    {
+      "s": "Worries raised before a facility opens (for example, ranchers near proposed sites in Texas, Kansas and Kentucky) are not mapped as harm."
+    }
+  ]
+}

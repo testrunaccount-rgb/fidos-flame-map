@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Fido's Flame — U.S. Animal Research Facility Registry</title>
-<meta name="description" content="A public-records registry and proximity screener of U.S. animal research and testing facilities: USDA registrants, federal funding, inspection and violation history." />
+<meta name="description" content="A public-records registry and proximity screener of U.S. animal research and testing facilities: USDA registrants, federal funding, inspection and violation history — plus a layer of data centers built beside farmland, with sourced reports of harm to the animals next door." />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <style>
   :root{
@@ -13,6 +13,7 @@
     --accent:#ff6d3d; --accent-soft:#3a2013; --amber:#fbbf24; --danger:#f05252;
     --ok:#34d399; --chipbg:#0c1017;
     --shadow:0 12px 40px rgba(0,0,0,.5);
+    --dc-crop:#e3a72f; --dc-grass:#9bbf4a;
   }
   [data-theme="light"]{
     --bg:#f4f6f9; --panel:#ffffff; --panel2:#f1f4f8; --line:#dde3ec; --line2:#c9d2e0;
@@ -20,6 +21,7 @@
     --accent:#e8501f; --accent-soft:#ffe4d8; --amber:#b45309; --danger:#dc2626;
     --ok:#059669; --chipbg:#eef1f6;
     --shadow:0 12px 40px rgba(30,40,60,.18);
+    --dc-crop:#a8680c; --dc-grass:#4d7c0f;
   }
   *{box-sizing:border-box}
   html,body{margin:0;height:100%}
@@ -140,15 +142,15 @@
   .extlinks a:hover{border-color:var(--accent);color:var(--accent)}
 
   /* ---------- map chrome ---------- */
-  .legend{position:absolute;z-index:800;bottom:16px;right:12px;background:var(--panel);
+  .legend{position:absolute;z-index:800;bottom:26px;right:12px;background:var(--panel);
           border:1px solid var(--line);border-radius:10px;font-size:11.5px;box-shadow:var(--shadow);
-          max-width:180px}
+          max-width:215px}
   .legend .lhead{padding:7px 11px;font-weight:700;cursor:pointer;user-select:none;display:flex;
                  justify-content:space-between;gap:10px}
   .legend .lbody{padding:0 11px 9px;display:grid;gap:3px}
   .legend .lrow{display:flex;align-items:center;gap:7px;color:var(--muted)}
   .legend.min .lbody{display:none}
-  .mapnote{position:absolute;z-index:800;left:12px;bottom:16px;background:var(--panel);opacity:.94;
+  .mapnote{position:absolute;z-index:800;left:12px;bottom:26px;background:var(--panel);opacity:.94;
            border:1px solid var(--line);border-radius:9px;padding:6px 11px;font-size:10.5px;
            color:var(--muted);max-width:330px}
   .mapnote b{color:var(--amber)}
@@ -177,6 +179,46 @@
   .mbody table{width:100%;border-collapse:collapse;font-size:12px}
   .mbody td,.mbody th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}
 
+  /* ---------- layer switch (research labs / data centers × farmland) ---------- */
+  .modetabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:11px}
+  .modetab{background:var(--chipbg);border:1px solid var(--line);color:var(--muted);border-radius:9px;
+           padding:6px 9px;font-size:12px;font-weight:700;cursor:pointer;text-align:left;line-height:1.3}
+  .modetab small{display:block;font-weight:400;font-size:10.5px;color:var(--muted2);white-space:nowrap;
+                 overflow:hidden;text-overflow:ellipsis}
+  .modetab:hover{border-color:var(--line2);color:var(--txt)}
+  .modetab.on{background:var(--accent-soft);border-color:var(--accent);color:var(--txt)}
+  .modetab.on small{color:var(--muted)}
+  .modetab[disabled]{opacity:.45;cursor:not-allowed}
+
+  /* ---------- data-center layer ---------- */
+  .diamond{display:inline-block;width:8px;height:8px;transform:rotate(45deg);border-radius:1px;flex:none}
+  .item h3 .diamond{transform:translateY(-1px) rotate(45deg)}
+  .bdg.crop{color:var(--dc-crop);border-color:var(--dc-crop)}
+  .bdg.grass{color:var(--dc-grass);border-color:var(--dc-grass)}
+  .harmitem{border-left:3px solid var(--danger);padding:6px 10px;margin:0 0 8px;background:var(--panel2);
+            border-radius:0 8px 8px 0;font-size:12px}
+  .harmitem .ht{font-weight:700;color:var(--danger);font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;
+                margin-bottom:2px}
+  .quote{margin:5px 0 3px;padding-left:8px;border-left:2px solid var(--line2);font-style:italic;color:var(--txt)}
+  .hsrc{font-size:11px;color:var(--muted)}
+  .hsrc a{color:var(--accent);text-decoration:none}
+  .hsrc a:hover{text-decoration:underline}
+  .lcrow{display:grid;grid-template-columns:74px 1fr;gap:8px;align-items:center;font-size:11.5px;
+         color:var(--muted);margin:0 0 5px}
+  .lcbar{display:flex;height:12px;border-radius:4px;overflow:hidden;background:var(--chipbg);border:1px solid var(--line)}
+  .lcbar span{height:100%;min-width:0}
+  .lckey{display:flex;flex-wrap:wrap;gap:3px 11px;font-size:11px;color:var(--muted);margin-top:4px}
+  .lckey i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+  .prose a{color:var(--accent)}
+  #verdict a{color:var(--accent)}
+  .basetog{position:absolute;z-index:800;top:12px;right:12px;display:flex;background:var(--panel);
+           border:1px solid var(--line);border-radius:9px;overflow:hidden;box-shadow:var(--shadow)}
+  .basetog button{background:none;border:0;color:var(--muted);font-size:11.5px;padding:6px 11px;cursor:pointer}
+  .basetog button.on{background:var(--accent-soft);color:var(--accent);font-weight:700}
+  .ringlbl.approx{color:#f05252}
+  .ringlbl{color:#e3a72f;font-weight:700;font-size:11px;line-height:14px;text-align:center;white-space:nowrap;
+      text-shadow:0 0 3px #000,0 0 2px #000}
+
   /* ---------- mobile ---------- */
   #mobtabs{display:none}
   @media (max-width:860px){
@@ -188,7 +230,15 @@
     .stat b{font-size:13px}
     #detail{position:fixed;inset:0;z-index:1200}
     .mapnote{display:none}
+    .modetabs{margin-top:8px}
+    .basetog{top:10px;right:10px}
+    /* the sidebar scrolls as one column on phones, so the list never collapses to zero height */
+    #side{overflow-y:auto;overscroll-behavior:contain}
+    #list{flex:none;overflow:visible}
+    .legend{bottom:40px}
+    .leaflet-control-attribution{font-size:9.5px}
   }
+  @media (max-width:480px){ .mt-x{display:none} }
 </style>
 </head>
 <body>
@@ -199,12 +249,16 @@
         <div class="flame">🔥</div>
         <div class="brand">
           <h1>Fido's <b>Flame</b></h1>
-          <p>U.S. Animal Research Facility Registry</p>
+          <p id="brandsub">U.S. Animal Research Facility Registry</p>
         </div>
         <div class="hbtns">
           <button class="icobtn" id="aboutbtn" title="Methodology, sources & caveats">About&nbsp;the&nbsp;data</button>
           <button class="icobtn" id="themebtn" title="Toggle light/dark">◐</button>
         </div>
+      </div>
+      <div class="modetabs" role="tablist" aria-label="Map layer">
+        <button class="modetab on" data-mode="labs" role="tab" aria-selected="true">🧪 Research labs<small id="tabn-labs">&nbsp;</small></button>
+        <button class="modetab" data-mode="dc" role="tab" aria-selected="false">🏭 Data centers<span class="mt-x"> × farmland</span><small id="tabn-dc">&nbsp;</small></button>
       </div>
       <div class="statgrid" id="stats"></div>
     </header>
@@ -226,6 +280,7 @@
         </select>
         <input type="text" id="q" placeholder="Filter by name / operator / city…" autocomplete="off" />
       </div>
+      <div id="labctl">
       <div class="filtergrid">
         <select id="ftype"><option value="">All facility types</option></select>
         <select id="fstate"><option value="">All states</option></select>
@@ -245,6 +300,24 @@
         <span class="chip" id="cver">✓ Verified records</span>
         <button class="clearlink" id="clearall">reset</button>
       </div>
+      </div>
+      <div id="dcctl" style="display:none">
+      <div class="filtergrid">
+        <select id="dview" title="Which data centers to show">
+          <option value="farm">Beside farmland + reports</option>
+          <option value="harm">Reported animal harm only</option>
+          <option value="crop">Borders cropland</option>
+          <option value="grass">Borders rural grassland</option>
+          <option value="all">All screened data centers</option>
+        </select>
+        <select id="dstate"><option value="">All states</option></select>
+        <select id="dop"><option value="">All operators</option></select>
+        <select id="dharm"><option value="">Any reported harm</option></select>
+      </div>
+      <div class="togglerow">
+        <button class="clearlink" id="dclear">reset</button>
+      </div>
+      </div>
     </div>
 
     <div id="verdict"></div>
@@ -259,11 +332,7 @@
       </select>
     </div>
     <div id="list"></div>
-    <div class="footnote">
-      Facility &amp; organization <b>public records only</b> — USDA APHIS · NIH RePORTER · inspection records.
-      Mice, rats &amp; birds are AWA-exempt, so this map is a <i>floor, not a ceiling</i>.
-      <a href="#" id="aboutlink">Methodology &amp; caveats</a>
-    </div>
+    <div class="footnote" id="footnote"></div>
 
     <div id="detail">
       <div class="dhead">
@@ -278,25 +347,27 @@
 
   <div id="mapwrap">
     <div id="map"></div>
+    <div class="basetog" id="basetog"><button data-b="map" class="on">Map</button><button data-b="sat">Satellite</button></div>
     <div class="legend min" id="legend"></div>
-    <div class="mapnote"><b>Data caveat:</b> the Animal Welfare Act exempts mice, rats &amp; birds
-      (~95% of lab animals) — rodent-only labs appear here only when found via NIH/OLAW/public
-      records. Absence from this map is not evidence of absence.</div>
+    <div class="mapnote" id="mapnote"></div>
   </div>
 </div>
 
 <div id="modalback"><div class="modal">
-  <div class="mhead"><h2>About this dataset</h2><button id="mclose">✕</button></div>
+  <div class="mhead"><h2 id="mtitle">About this dataset</h2><button id="mclose">✕</button></div>
   <div class="mbody" id="mbody"></div>
 </div></div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="facilities_data.js"></script>
+<script src="datacenters_data.js"></script>
 <script>
 'use strict';
 /* ============ all top-level state declared BEFORE any code runs (TDZ lesson) ============ */
-let map=null, tiles=null, markers={}, canvas=null, pin=null, ring=null, origin=null;
-let ROWS=[], selId=null, theme='dark';
+let map=null, tiles=null, sat=null, markers={}, canvas=null, pin=null, ring=null, origin=null;
+let ROWS=[], selId=null, theme='dark', mode='labs';
+/* data-center × farmland layer state */
+let DC=[], dcMarkers={}, dcSel=null, dcRings=[], Diamond=null;
 const $=id=>document.getElementById(id);
 const esc=s=>(s==null?'':String(s)).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -432,8 +503,10 @@ function setTheme(t){
 
 /* ---------------- list ---------------- */
 function render(){
+  if(mode==='dc') return renderDC();
   const rows=currentRows();
   refreshMap(rows);
+  renderVerdict();
   const cap=500;
   $('count').textContent=rows.length===ROWS.length
     ? `${rows.length.toLocaleString()} facilities`
@@ -455,20 +528,37 @@ function render(){
   }).join('')+(rows.length>cap?`<div class="empty">…and ${(rows.length-cap).toLocaleString()} more — refine filters to see them all.</div>`:'');
   list.innerHTML=html;
   list.querySelectorAll('.item').forEach(el=>el.onclick=()=>openDetail(el.dataset.id,true));
-  renderVerdict(rows);
 }
-function renderVerdict(rows){
+/* address-screening verdict: counts BOTH layers, leads with the active one */
+function renderVerdict(){
   const v=$('verdict');
   if(!origin){v.style.display='none';return;}
   const rad=+$('radius').value;
-  const inR=rows.filter(r=>r._d!=null&&r._d<=rad);
-  const nearest=inR[0]&&Math.min(...inR.map(r=>r._d));
-  const nviol=inR.filter(r=>r.nviol).length;
+  const fmt=d=>d<10?d.toFixed(1):Math.round(d);
+  const labs=ROWS.filter(r=>r._d!=null&&r._d<=rad);
+  const nviol=labs.filter(r=>r.nviol).length;
+  const dcs=DC.filter(r=>r.tier!=='none'&&r._d!=null&&r._d<=rad);
+  const nfarm=dcs.filter(r=>r.adj).length, nharm=dcs.filter(r=>r.tier==='harm').length;
+  const near=a=>Math.min(...a.map(r=>r._d));
+  const harmTxt=nharm?`${nharm} with reported animal harm`:'';
+  const labLine=labs.length?`${labs.length} research facilit${labs.length===1?'y':'ies'}`:'no known research facilities';
+  const dcLine=nfarm?`${nfarm} data center${nfarm===1?'':'s'} beside farmland${nharm?` (${harmTxt})`:''}`
+    :nharm?`${nharm} data center${nharm===1?'':'s'} with reported animal harm`:'no data centers beside farmland';
+  let h3,p;
+  if(mode==='dc'){
+    h3=nfarm?`${nfarm} data center${nfarm===1?'':'s'} beside farmland within ${rad} mi`
+      :nharm?`${nharm} data center${nharm===1?'':'s'} with reported animal harm within ${rad} mi`
+      :`No farmland-adjacent data centers within ${rad} mi`;
+    p=`${esc(origin.label)}${dcs.length?` · nearest ${fmt(near(dcs))} mi away${nfarm&&nharm?` · ${harmTxt}`:''}`:''}`;
+  }else{
+    h3=labs.length?`${labs.length} facilit${labs.length===1?'y':'ies'} within ${rad} mi`:`No known facilities within ${rad} mi`;
+    p=`${esc(origin.label)}${labs.length?` · nearest ${fmt(near(labs))} mi away${nviol?` · ${nviol} with recorded AWA violations`:''}`:' — remember: rodent-only labs are often invisible to public records.'}`;
+  }
   v.style.display='block';
-  v.innerHTML=`<button class="vx" id="vclose" title="Clear screening">✕</button>
-    <h3>${inR.length?`${inR.length} facilit${inR.length===1?'y':'ies'} within ${rad} mi`:`No known facilities within ${rad} mi`}</h3>
-    <p>${esc(origin.label)}${inR.length?` · nearest ${nearest<10?nearest.toFixed(1):Math.round(nearest)} mi away${nviol?` · ${nviol} with recorded AWA violations`:''}`:' — remember: rodent-only labs are often invisible to public records.'}</p>`;
+  v.innerHTML=`<button class="vx" id="vclose" title="Clear screening">✕</button><h3>${h3}</h3><p>${p}</p>
+    ${DC.length?`<p style="margin-top:3px">Also within ${rad} mi: <a href="#" id="vswitch">${mode==='dc'?labLine:dcLine}</a></p>`:''}`;
   $('vclose').onclick=clearScreen;
+  if($('vswitch')) $('vswitch').onclick=e=>{e.preventDefault();setMode(mode==='dc'?'labs':'dc');};
 }
 
 /* ---------------- detail ---------------- */
@@ -555,12 +645,17 @@ function openDetail(id,fly){
   $('detail').classList.add('open');
   document.querySelectorAll('.item').forEach(el=>el.classList.toggle('sel',el.dataset.id===id));
 }
-function closeDetail(){
+function closeDetail(rerender){
   $('detail').classList.remove('open');
-  if(selId&&markers[selId]){const r=ROWS.find(x=>x.id===selId);markers[selId].setStyle(markerStyle(r,false));}
-  selId=null;
-  try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
-  render();
+  if(mode==='dc'){
+    if(dcSel&&dcMarkers[dcSel]){const r=DC.find(x=>x.id===dcSel);dcMarkers[dcSel].setStyle(dcStyle(r,false));}
+    dcSel=null; clearRings();
+  }else{
+    if(selId&&markers[selId]){const r=ROWS.find(x=>x.id===selId);markers[selId].setStyle(markerStyle(r,false));}
+    selId=null;
+  }
+  try{history.replaceState(null,'',mode==='dc'?'#layer=dc':location.pathname+location.search);}catch(e){}
+  if(rerender!==false) render();
 }
 
 /* ---------------- screening ---------------- */
@@ -574,7 +669,8 @@ async function screen(){
     if(!d.length){alert('Address not found — try adding city and state.');return;}
     origin={lat:+d[0].lat,lon:+d[0].lon,label:d[0].display_name.split(',').slice(0,3).join(',')};
     for(const row of ROWS) row._d=miles(origin.lat,origin.lon,row.lat,row.lon);
-    F.sort='dist'; $('sortsel').value='dist';
+    for(const row of DC) row._d=miles(origin.lat,origin.lon,row.lat,row.lon);
+    F.sort='dist'; DF.sort='dist'; $('sortsel').value='dist';
     drawOrigin();
     render();
   }catch(e){alert('Address lookup failed (offline?): '+e.message);}
@@ -591,8 +687,9 @@ function drawOrigin(){
 function clearScreen(){
   origin=null;
   for(const r of ROWS) r._d=null;
+  for(const r of DC) r._d=null;
   if(pin){map.removeLayer(pin);pin=null;} if(ring){map.removeLayer(ring);ring=null;}
-  $('addr').value=''; F.sort='name'; $('sortsel').value='name';
+  $('addr').value=''; F.sort='name'; DF.sort='harm'; $('sortsel').value=mode==='dc'?DF.sort:F.sort;
   render();
 }
 
@@ -612,7 +709,7 @@ function methodologyHTML(){
   rats, and birds — about 95% of all laboratory animals.</b> USDA's registry therefore only shows the
   floor. Facilities doing rodent-only work appear here only when found through NIH grants, OLAW
   assurances, or other public records (marked “Discovered”). <b>Absence from this map is not evidence
-  of absence.</b></p>
+  of absence.</b></div>
   <h3>What's in it right now</h3>
   <table>
     <tr><td>Facilities</td><td><b>${n.toLocaleString()}</b> across <b>${states}</b> states/jurisdictions</td></tr>
@@ -667,7 +764,457 @@ function methodologyHTML(){
   flat CSV</a> (every field, every state) and use it however serves the public interest.</p>
   <p style="color:var(--muted);font-size:11.5px;margin-top:14px">Built with a state-by-state OSINT
   pipeline (extract → enrich → adversarial verify → org-intel → scope check → geocode → consolidate).
-  Every excluded record is preserved with a written reason in the project's audit trail.</p>`;
+  Every excluded record is preserved with a written reason in the project's audit trail.</p>
+  ${DC.length?`<p style="color:var(--muted);font-size:11.5px">Also on this map: the
+  <a href="#" id="mswitch">data centers × farmland layer</a> — data centers built beside farmland, and
+  published reports of harm to the animals next door.</p>`:''}`;
+}
+
+/* ======================= data centers × farmland layer ======================= */
+const DCT={
+  harm:{label:'Reported animal harm',color:'#f05252'},
+  crop:{label:'Borders cropland',color:'#e3a72f'},
+  grass:{label:'Borders rural grassland (possible pasture)',color:'#9bbf4a'},
+  none:{label:'No adjacent farmland detected',color:'#7d8796'},
+};
+const TIER_ORDER={harm:0,crop:1,grass:2,none:3};
+const HARM={repro:'Stillbirths / miscarriages',death:'Animal deaths',distress:'Distress / behavior change',
+  production:'Lost milk, eggs or weight',health:'Illness or injury',water:'Water / wells',other:'Other harm'};
+const KIND={crypto:'Crypto-mining data center',ai:'AI data center',hyperscale:'Hyperscale / cloud data center',
+  colocation:'Colocation data center',enterprise:'Enterprise data center'};
+const LCC=[['crop','Cropland','#e3a72f'],['grass','Grassland / pasture','#9bbf4a'],['shrub','Shrubland','#a89f5b'],
+  ['tree','Trees','#2f855a'],['wetland','Wetland','#38b2ac'],['water','Water','#3b82f6'],['bare','Bare ground','#c8b593'],
+  ['built','Built-up','#94a3b8'],['snow','Snow / ice','#e2e8f0'],['mangrove','Mangrove','#0f766e'],['moss','Moss / lichen','#a3a380']];
+const DF={q:'',view:'farm',st:'',op:'',harm:'',sort:'harm'};
+const DC_ATTR='sites: PNNL IM3 / <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OSM contributors</a> (ODbL) · © ESA WorldCover';
+const pct=x=>`${Math.round(x||0)}%`;
+const fmtMi=d=>d<10?d.toFixed(1):String(Math.round(d));
+const cropQ=r=>((r.lc&&r.lc.q)||{}).crop||0;
+
+/* canvas diamond marker, so data centers read differently from the round lab markers */
+function initDiamond(){
+  L.Canvas.include({_updateDiamond(layer){
+    if(!this._drawing||layer._empty()) return;
+    const p=layer._point, ctx=this._ctx, r=Math.max(Math.round(layer._radius),1);
+    ctx.beginPath(); ctx.moveTo(p.x,p.y-r); ctx.lineTo(p.x+r,p.y); ctx.lineTo(p.x,p.y+r); ctx.lineTo(p.x-r,p.y); ctx.closePath();
+    this._fillStroke(ctx,layer);
+  }});
+  Diamond=L.CircleMarker.extend({_updatePath(){this._renderer._updateDiamond(this);}});
+}
+function dcStyle(r,sel){
+  const t=DCT[r.tier]||DCT.none, approx=r.loc_prec==='area';
+  let rad=r.tier==='harm'?10:r.tier==='none'?5.5:8;
+  if(sel) rad+=3;
+  return {radius:rad,fillColor:t.color,fillOpacity:r.tier==='none'?.6:approx?.5:.95,
+    color:sel||r.tier==='harm'?'#ffffff':'rgba(0,0,0,.6)',weight:sel?2.5:(r.tier==='harm'?1.8:1),
+    dashArray:approx?'3 2.5':null}; // dashed outline = approximate location
+}
+function buildDCMarkers(){
+  for(const r of DC){
+    const m=new Diamond([r.lat,r.lon],{renderer:canvas,...dcStyle(r,false)});
+    m.bindTooltip(esc(r.name),{className:'fftip',direction:'top',offset:[0,-8]});
+    m.on('click',()=>openDC(r.id,false));
+    dcMarkers[r.id]=m;
+  }
+}
+function dcView(r){
+  switch(DF.view){
+    case 'all': return true;
+    case 'harm': return r.tier==='harm';
+    case 'crop': return r.adj==='crop';
+    case 'grass': return r.adj==='grass';
+    default: return r.tier!=='none';
+  }
+}
+function dcMatches(r){
+  if(!dcView(r)) return false;
+  if(DF.st&&r.st!==DF.st) return false;
+  if(DF.op&&r.op!==DF.op) return false;
+  if(DF.harm&&!(r.harms||[]).some(h=>h.t===DF.harm)) return false;
+  if(DF.q&&!r._hay.includes(DF.q.toLowerCase())) return false;
+  if(origin&&r._d!=null&&r._d> +$('radius').value) return false;
+  return true;
+}
+function dcRows(){
+  const rows=DC.filter(dcMatches), s=DF.sort;
+  rows.sort((a,b)=>{
+    if(s==='dist'&&origin) return (a._d??9e9)-(b._d??9e9);
+    if(s==='crop') return cropQ(b)-cropQ(a);
+    if(s==='name') return a.name.localeCompare(b.name);
+    return (TIER_ORDER[a.tier]-TIER_ORDER[b.tier])||(origin?(a._d??9e9)-(b._d??9e9):cropQ(b)-cropQ(a));
+  });
+  return rows;
+}
+function refreshDCMap(rows){
+  const want=new Set(rows.map(r=>r.id));
+  if(dcSel) want.add(dcSel);
+  for(const r of DC){
+    const m=dcMarkers[r.id], on=map.hasLayer(m);
+    if(want.has(r.id)&&!on) m.addTo(map);
+    else if(!want.has(r.id)&&on) map.removeLayer(m);
+  }
+  for(const r of DC) if(r.tier==='harm'&&map.hasLayer(dcMarkers[r.id])) dcMarkers[r.id].bringToFront();
+}
+function renderDC(){
+  const rows=dcRows();
+  refreshDCMap(rows);
+  renderVerdict();
+  const base=DC.filter(dcView).length, noun=n=>`data center${n===1?'':'s'}`;
+  $('count').textContent=rows.length===base?`${base.toLocaleString()} ${noun(base)}`
+    :`${rows.length.toLocaleString()} of ${base.toLocaleString()} ${noun(base)}`;
+  const list=$('list');
+  if(!rows.length){list.innerHTML='<div class="empty">Nothing matches these filters.'+(origin?' Try a larger radius.':'')+'</div>';return;}
+  const cap=500;
+  list.innerHTML=rows.slice(0,cap).map(r=>{
+    const t=DCT[r.tier]||DCT.none, q=(r.lc&&r.lc.q)||{};
+    const ht=[...new Set((r.harms||[]).map(h=>HARM[h.t]||h.t))];
+    return `<div class="item${r.id===dcSel?' sel':''}" data-id="${esc(r.id)}">
+      <h3><span class="diamond" style="background:${t.color}"></span><span>${esc(r.name)}</span></h3>
+      <div class="meta">
+        <span>${esc(r.county||r.city||'?')}, ${esc(r.st)}</span>
+        ${origin&&r._d!=null?`<span class="bdg dist">${fmtMi(r._d)} mi</span>`:''}
+        ${r.tier==='harm'?`<span class="bdg viol">⚠ ${esc(ht.slice(0,2).join(' · ')||'reported harm')}</span>`:''}
+        ${r.loc_prec==='area'?'<span class="bdg pend" title="The sources don\'t identify the exact site">approx. location</span>':''}
+        ${q.crop>=1?`<span class="bdg crop">${pct(q.crop)} cropland ≤¼ mi</span>`:''}
+        ${r.adj==='grass'?`<span class="bdg grass">${pct(q.grass)} grassland ≤¼ mi</span>`:''}
+        ${r.op?`<span>${esc(r.op)}</span>`:''}
+      </div></div>`;
+  }).join('')+(rows.length>cap?`<div class="empty">…and ${(rows.length-cap).toLocaleString()} more — refine filters to see them all.</div>`:'');
+  list.querySelectorAll('.item').forEach(el=>el.onclick=()=>openDC(el.dataset.id,true));
+}
+function clearRings(){for(const l of dcRings) map.removeLayer(l); dcRings=[];}
+function ringRadius(r){return Math.sqrt(Math.max(r.acres||5,1)*4046.86/Math.PI);} // footprint ≈ circle of equal area
+function viewRadius(r){return r.loc_prec==='area'?(r.loc_r||1000):ringRadius(r)+1609.3;}
+function drawRings(r){
+  clearRings();
+  if(r.loc_prec==='area'){ // exact site unknown: show the approximate area instead of distance rings
+    const R=r.loc_r||1000;
+    dcRings.push(L.circle([r.lat,r.lon],{radius:R,color:'#f05252',weight:1.4,dashArray:'4 6',
+      fillColor:'#f05252',fillOpacity:.06,interactive:false}).addTo(map));
+    dcRings.push(L.marker([r.lat+R/111320,r.lon],{interactive:false,keyboard:false,
+      icon:L.divIcon({className:'ringlbl approx',html:'approximate area',iconSize:[110,14],iconAnchor:[55,7]})}).addTo(map));
+    return;
+  }
+  const fr=ringRadius(r);
+  for(const [d,lab] of [[402.3,'¼ mi'],[1609.3,'1 mi']]){
+    const R=fr+d;
+    dcRings.push(L.circle([r.lat,r.lon],{radius:R,color:'#e3a72f',weight:1.4,dashArray:'6 6',fill:false,interactive:false}).addTo(map));
+    dcRings.push(L.marker([r.lat+R/111320,r.lon],{interactive:false,keyboard:false,
+      icon:L.divIcon({className:'ringlbl',html:lab,iconSize:[44,14],iconAnchor:[22,7]})}).addTo(map));
+  }
+}
+function srcLink(o){
+  if(!o||!o.u) return o&&o.o?esc(o.o):'';
+  return `<a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.o||o.u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0])}</a>${o.pd?` · ${esc(o.pd)}`:''}`;
+}
+function lcBar(sh){
+  if(!sh) return '<span style="color:var(--muted)">no land-cover data</span>';
+  return `<div class="lcbar">${LCC.filter(([k])=>sh[k]>0).map(([k,l,c])=>`<span style="width:${sh[k]}%;background:${c}" title="${l}: ${sh[k]}%"></span>`).join('')}</div>`;
+}
+function lcBlock(r){
+  if(r.loc_prec==='area'||!r.lc) return `<p class="prose">The sources don't pin down the exact site, so the land
+    around it isn't measured. The dashed circle on the map shows the approximate area${r.loc_r?` (a radius of
+    about ${fmtMi(r.loc_r/1609.3)} mi)`:''}. <a href="#" class="tosat">Switch to satellite</a> to look around.</p>`;
+  const lc=r.lc||{}, q=lc.q||{}, mi=lc.mi||{};
+  let v;
+  if(r.adj==='crop') v=`<b style="color:var(--dc-crop)">Borders cropland.</b> ${pct(q.crop)} of the land within a quarter mile of the facility is cropland${lc.crop_m!=null?(lc.crop_m<=15?', and fields run right up to the footprint':`; the nearest field is about ${lc.crop_m} m away`):''}.`;
+  else if(r.adj==='grass') v=`<b style="color:var(--dc-grass)">Borders rural grassland.</b> ${pct(q.grass)} of the land within a quarter mile is open grassland in a largely rural area (≤ 15% built-up within a mile). In farm country that is usually pasture, hay or range — satellite land cover cannot confirm grazing.`;
+  else v=`The land cover here did not meet the farmland-adjacency rule: cropland is ${pct(q.crop)} and grassland ${pct(q.grass)} of the land within a quarter mile.`;
+  const keys=LCC.filter(([k])=>(q[k]||0)>=1||(mi[k]||0)>=1);
+  return `<p class="prose">${v}</p>
+    <div class="lcrow"><span>within ¼ mi</span>${lcBar(lc.q)}</div>
+    <div class="lcrow"><span>within 1 mi</span>${lcBar(lc.mi)}</div>
+    <div class="lckey">${keys.map(([k,l,c])=>`<span><i style="background:${c}"></i>${l} ${pct(q[k])} · ${pct(mi[k])}</span>`).join('')}</div>
+    <p class="prose" style="color:var(--muted);font-size:11.5px;margin-top:7px">Share of mapped land within ¼ mile · within 1 mile of the facility footprint (ESA WorldCover 2021, 10 m satellite land cover)${r.atlas?'':'; footprint estimated'}. <a href="#" class="tosat">Switch to satellite</a> to see the fields.</p>`;
+}
+function openDC(id,fly){
+  const r=DC.find(x=>x.id===id); if(!r) return;
+  if(r.tier==='none'&&DF.view!=='all'){DF.view='all';$('dview').value='all';}
+  if(dcSel&&dcMarkers[dcSel]){const p=DC.find(x=>x.id===dcSel); if(p) dcMarkers[dcSel].setStyle(dcStyle(p,false));}
+  dcSel=id;
+  const m=dcMarkers[id];
+  if(m){if(!map.hasLayer(m)) m.addTo(map); m.setStyle(dcStyle(r,true)); m.bringToFront();}
+  drawRings(r);
+  if(fly) map.flyToBounds(L.latLng(r.lat,r.lon).toBounds(2*viewRadius(r)),{padding:[24,24],duration:.6});
+  try{history.replaceState(null,'','#dc='+encodeURIComponent(id));}catch(e){}
+  const t=DCT[r.tier]||DCT.none;
+  $('dname').textContent=r.name;
+  $('dsub').textContent=[r.city,r.county,r.st].filter(Boolean).join(', ');
+  $('dbadges').innerHTML=[
+    `<span class="pill" style="border-color:${t.color};color:${t.color}">◆ ${esc(t.label)}</span>`,
+    r.tier==='harm'&&r.adj?`<span class="pill" style="border-color:${DCT[r.adj].color};color:${DCT[r.adj].color}">◆ ${esc(DCT[r.adj].label)}</span>`:'',
+    r.kind?`<span class="pill">${esc(KIND[r.kind]||r.kind)}</span>`:'',
+    r.status?`<span class="pill">${esc(r.status)}</span>`:'',
+    r.op?`<span class="pill">${esc(r.op)}</span>`:'',
+    r.loc_prec==='area'?`<span class="pill" style="border-style:dashed" title="The sources don't identify the exact site">approximate location</span>`:'',
+    r.conf?`<span class="pill" title="How well the accounts are sourced — not whether the facility caused the harm">sourcing: ${esc(r.conf)}</span>`:'',
+  ].filter(Boolean).join('');
+  let h='';
+  if(r.note) h+=`<div class="callout">⚠ ${esc(r.note)}</div>`;
+  if((r.harms||[]).length){
+    h+=`<div class="sec"><h4>What neighbors have reported</h4>
+      <p class="prose" style="color:var(--muted);font-size:11.5px">First-hand accounts as published by the outlets and records cited — <b>reports, not findings</b>. Unless a finding is noted, no veterinarian, court or agency has established that the facility caused them.${r.qchk==='excerpt'?' Quotes were taken from search excerpts of each article; [brackets] replace private names.':''}</p>
+      ${r.harms.map(x=>`<div class="harmitem"><div class="ht">${esc(HARM[x.t]||x.t)}${x.sp?` · ${esc(x.sp)}`:''}${x.d?` · ${esc(x.d)}`:''}</div>
+        <div>${esc(x.s)}</div>${x.q?`<div class="quote">“${esc(x.q)}”</div>`:''}<div class="hsrc">${srcLink(x)}</div></div>`).join('')}
+    </div>`;
+  }
+  const listSec=(title,arr)=>(arr||[]).length?`<div class="sec"><h4>${title}</h4>${arr.map(x=>
+    `<p class="prose">${x.d?`<b>${esc(x.d)}</b> · `:''}${esc(x.s)} <span class="hsrc">${srcLink(x)}</span></p>`).join('')}</div>`:'';
+  h+=listSec('Noise on record',r.noise);
+  h+=listSec('Complaints, lawsuits &amp; rules',r.actions);
+  h+=listSec('Company &amp; official responses',r.resp);
+  h+=`<div class="sec"><h4>Land around the site</h4>${lcBlock(r)}</div>`;
+  h+=`<div class="sec"><h4>The facility</h4><div class="kv">
+    ${kv('Type',esc(KIND[r.kind]||''))}
+    ${kv('Status',esc(r.status||''))}
+    ${kv('Operator',esc(r.operator||''))}
+    ${kv('Parent',esc(r.parent||''))}
+    ${kv('Location',esc(r.loc||''))}
+    ${kv('Footprint',r.acres?`~${Number(r.acres).toLocaleString()} acres ${r.atlas?'(mapped buildings / campus)':'(estimated)'}`:'')}
+    ${kv('Buildings mapped',r.atlas&&r.nb?String(r.nb):'')}
+    ${kv('Also mapped as',(r.names||[]).filter(n=>n!==r.name).map(esc).join(' · '))}
+  </div></div>`;
+  const src=[...new Set([...(r.src||[]),...[r.harms,r.noise,r.actions,r.resp].flatMap(a=>(a||[]).map(x=>x.u))].filter(Boolean))];
+  h+=`<div class="sec"><h4>Record provenance</h4><div class="kv">
+    ${kv('Location',r.atlas?'PNNL IM3 Open Source Data Center Atlas (from OpenStreetMap)':esc(r.loc_src||'curated from the sources below'))}
+    ${kv('Land cover','ESA WorldCover 2021 v200 (10 m)')}
+    ${kv('Reports',(r.harms||[]).length?`${r.harms.length} cited account${r.harms.length>1?'s':''}`:'none on file — no report found is not the same as no harm')}
+    ${kv('Last reviewed',esc(r.reviewed||''))}
+  </div>
+  ${src.length?`<div class="srcs" style="margin-top:8px">${src.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\/(www\.)?/,'').slice(0,80))}</a>`).join('')}</div>`:''}
+  <div class="extlinks">
+    <a href="https://www.google.com/maps/@${r.lat},${r.lon},2200m/data=!3m1!1e3" target="_blank" rel="noopener noreferrer">Satellite view (Google) ↗</a>
+    <a href="https://www.openstreetmap.org/?mlat=${r.lat}&amp;mlon=${r.lon}#map=15/${r.lat}/${r.lon}" target="_blank" rel="noopener noreferrer">OpenStreetMap ↗</a>
+  </div></div>`;
+  $('dbody').innerHTML=h;
+  $('dbody').scrollTop=0;
+  $('detail').classList.add('open');
+  document.querySelectorAll('.item').forEach(el=>el.classList.toggle('sel',el.dataset.id===id));
+}
+function dcMethodologyHTML(){
+  const D=window.FFDC, c=D.counts||{}, R=D.rule||{}, ev=D.evidence||[], uv=D.unverified||[];
+  const nAdj=k=>DC.filter(r=>r.adj===k).length, nApprox=DC.filter(r=>r.loc_prec==='area').length;
+  const cite=o=>o.u?` <a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.o||'source')}</a>${o.pd?` · ${esc(o.pd)}`:''}`
+    :o.o?` <span style="color:var(--muted)">(${esc(o.o)})</span>`:'';
+  return `
+  <p><b>Data centers × farmland</b> maps U.S. data centers — cloud, AI and crypto-mining — built directly
+  beside agricultural land, and the places where neighbors have publicly reported that a facility is
+  harming their animals: frightened and agitated livestock and pets, hens that stopped laying, animal deaths.</p>
+  <p>No verified report of livestock <b>stillbirths</b> tied to a specific data center has been found so far —
+  see <i>Claims we could not verify</i> below. If you have one documented by a news outlet or a public
+  record, it belongs on this map.</p>
+  <div class="warn"><b>Read every report as a report.</b> Entries marked with a red diamond are first-hand
+  accounts published by news outlets or in public records (lawsuits, hearings). They are <b>allegations, not
+  findings</b>: unless a record says so, no veterinarian, court or agency has established that the facility
+  caused the harm described. They are mapped because they are on the public record — and because the people
+  and animals living beside these sites have few other ways to be heard.</div>
+  <h3>What's in it right now</h3>
+  <table>
+    <tr><td>Data-center sites screened</td><td><b>${(D.n_screened||0).toLocaleString()}</b> — every U.S. site in the PNNL IM3 Open Source Data Center Atlas</td></tr>
+    <tr><td>Border cropland</td><td><b>${nAdj('crop')}</b></td></tr>
+    <tr><td>Border rural grassland (possible pasture / range)</td><td><b>${nAdj('grass')}</b></td></tr>
+    <tr><td>With published reports of animal harm</td><td><b>${c.harm||0}</b>${nApprox?` — ${nApprox} at an approximate location, because the sources don't identify the exact site`:''}</td></tr>
+    <tr><td>Generated</td><td>${esc(D.generated)}${D.reports_reviewed?` · reports reviewed ${esc(D.reports_reviewed)}`:''}</td></tr>
+  </table>
+  <h3>How “beside farmland” is measured</h3>
+  <ol>
+    <li><b>Sites.</b> Every data center in the <a href="https://im3.pnnl.gov/" target="_blank" rel="noopener noreferrer">IM3 Open Source
+        Data Center Atlas</a> (Pacific Northwest National Laboratory, v2026.02.09), built from OpenStreetMap.
+        Buildings within ~100 m of each other are merged into one site.</li>
+    <li><b>Land cover.</b> <a href="https://esa-worldcover.org/" target="_blank" rel="noopener noreferrer">ESA WorldCover 2021</a>
+        (10 m satellite land cover) is measured outward from each site's mapped footprint — within ¼ mile and
+        within 1 mile.</li>
+    <li><b>Borders cropland</b> when cropland is at least ${R.crop_q_pct}% of the land within ¼ mile — or a field of
+        ${R.min_field_ha}+ hectares lies within ${R.crop_field_m} m and cropland is at least ${R.crop_q_pct_with_field}% within ¼ mile.</li>
+    <li><b>Borders rural grassland</b> when grassland is at least ${R.grass_q_pct}% of the land within ¼ mile and the
+        area is no more than ${R.grass_max_built_mi_pct}% built-up within a mile. In farm country that is usually
+        pasture, hay or range, but a satellite cannot see whether animals graze there — so it is labeled
+        “possible pasture.”</li>
+  </ol>
+  <h3>How animal-harm reports are vetted</h3>
+  <ul>
+    <li>Only accounts published by a named news outlet or in a public record (court filing, public hearing,
+        government document) — not anonymous social-media posts.</li>
+    <li>Each entry carries a short verbatim quote, the outlet, the date and a link, so anyone can check it.</li>
+    <li>Private individuals are described by role (“a neighboring goat owner”), never named — the same scope
+        line the research-facility registry enforces.</li>
+    <li>Company responses and denials are included where they were reported, and so are neighbors who
+        say their animals were not affected.</li>
+    <li>“Sourcing: high / medium / low” rates how well an account is documented (several outlets, a lawsuit,
+        a regulator) — <i>not</i> how likely it is that the facility caused the harm.</li>
+    <li>When the sources don't identify the exact site, the marker has a dashed outline and shows only the
+        approximate area, and land cover is not measured for it.</li>
+    ${D.quotes_note?`<li>${esc(D.quotes_note)}</li>`:''}
+  </ul>
+  ${ev.length?`<h3>What the science does — and doesn't — say</h3><ul>${ev.map(e=>`<li>${esc(e.s)}${cite(e)}</li>`).join('')}</ul>
+    ${D.evidence_note?`<p style="color:var(--muted);font-size:11.5px">${esc(D.evidence_note)}</p>`:''}`:''}
+  ${uv.length?`<h3>Claims we could not verify</h3><ul>${uv.map(e=>`<li>${esc(e.s)}${cite(e)}</li>`).join('')}</ul>`:''}
+  <h3>Limits</h3>
+  <ul>
+    <li><b>OpenStreetMap is incomplete</b>, especially for rural crypto mines and campuses still under
+        construction. A site missing here may simply be unmapped — absence is not evidence of absence.</li>
+    <li>Satellite land cover is approximate (ESA's validation puts WorldCover's overall accuracy at roughly
+        three in four pixels worldwide). Use the Satellite view to look for yourself.</li>
+    <li>Being beside farmland is not, by itself, evidence that any animal has been harmed.</li>
+  </ul>
+  <h3>Sources &amp; licenses</h3>
+  <ul>
+    <li>Data-center locations: IM3 Open Source Data Center Atlas (PNNL), derived from
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>,
+        Open Database License (ODbL). This layer's derived data is offered under the ODbL as well.</li>
+    <li>Land cover: © ESA WorldCover project 2021 / contains modified Copernicus Sentinel data (2021)
+        processed by the ESA WorldCover consortium — CC BY 4.0.</li>
+    <li>Satellite basemap: USGS The National Map (public domain).</li>
+  </ul>
+  <h3>Take the data</h3>
+  <p><a href="datacenters_farmland.csv" download>Download the data-center × farmland CSV</a> — every site, its
+  land-cover measurements and every cited report.</p>
+  <p style="color:var(--muted);font-size:11.5px;margin-top:14px">Looking for the research-facility registry's
+  methodology? <a href="#" id="mswitch">Switch to the research-labs layer</a>.</p>`;
+}
+
+/* ---------------- layer switching & shared chrome ---------------- */
+function renderStats(){
+  if(mode==='dc'){
+    const c=window.FFDC.counts||{}, farm=DC.filter(r=>r.adj);
+    $('stats').innerHTML=
+      `<div class="stat"><b style="color:var(--danger)">${c.harm||0}</b><span>w/ reports</span></div>
+       <div class="stat"><b>${farm.length}</b><span>near farms</span></div>
+       <div class="stat"><b>${(window.FFDC.n_screened||DC.length).toLocaleString()}</b><span>screened</span></div>
+       <div class="stat"><b>${new Set(farm.map(r=>r.st)).size}</b><span>states</span></div>`;
+    return;
+  }
+  const fund=ROWS.reduce((s,r)=>s+Math.max(r.fund,r.nih),0);
+  const viol=ROWS.filter(r=>r.nviol).length;
+  const states=new Set(ROWS.map(r=>r.st)).size;
+  $('stats').innerHTML=
+    `<div class="stat"><b>${ROWS.length.toLocaleString()}</b><span>facilities</span></div>
+     <div class="stat"><b>${states}</b><span>states</span></div>
+     <div class="stat"><b>${viol}</b><span>w/ violations</span></div>
+     <div class="stat"><b>${usd(fund)}</b><span>federal $</span></div>`;
+}
+function renderLegend(){
+  const lg=$('legend');
+  if(mode==='dc'){
+    lg.innerHTML=`<div class="lhead" id="lhead"><span>Legend</span><span>▾</span></div>
+      <div class="lbody">${['harm','crop','grass','none'].map(k=>
+        `<div class="lrow"><span class="diamond" style="background:${DCT[k].color}"></span>${DCT[k].label}</div>`).join('')}
+        <div class="lrow"><span class="diamond" style="background:transparent;outline:1.5px dashed ${DCT.harm.color};outline-offset:-1px"></span>Approximate location</div>
+        <div class="lrow" style="margin-top:4px"><span style="display:inline-block;width:14px;border-top:2px dashed #e3a72f"></span>¼-mile &amp; 1-mile rings</div></div>`;
+  }else{
+    const tcount={};
+    for(const r of ROWS) tcount[r._t]=(tcount[r._t]||0)+1;
+    lg.innerHTML=`<div class="lhead" id="lhead"><span>Legend</span><span>▾</span></div>
+      <div class="lbody">${Object.keys(TYPES).filter(k=>tcount[k]).map(k=>
+        `<div class="lrow"><span class="dot" style="background:${TYPES[k].color}"></span>${TYPES[k].label}</div>`).join('')}
+        <div class="lrow" style="margin-top:4px"><span class="dot" style="background:transparent;border:2px solid #f05252"></span>has AWA violations</div>
+        <div class="lrow"><span class="dot" style="width:12px;height:12px;background:var(--muted2)"></span>larger = more federal $</div></div>`;
+  }
+  $('lhead').onclick=()=>lg.classList.toggle('min');
+}
+function renderChrome(){
+  $('footnote').innerHTML=mode==='dc'
+    ?`Data-center sites: <b>PNNL IM3 Open Source Data Center Atlas</b> (OpenStreetMap, ODbL) + cited reports.
+      Land cover: ESA WorldCover 2021. Animal-harm entries are neighbors' published accounts —
+      <i>reports, not findings</i>. <a href="#" id="aboutlink">Methodology &amp; caveats</a>`
+    :`Facility &amp; organization <b>public records only</b> — USDA APHIS · NIH RePORTER · inspection records.
+      Mice, rats &amp; birds are AWA-exempt, so this map is a <i>floor, not a ceiling</i>.
+      <a href="#" id="aboutlink">Methodology &amp; caveats</a>`;
+  $('mapnote').innerHTML=mode==='dc'
+    ?`<b>Read carefully:</b> red diamonds mark sites where neighbors have publicly reported harm to their
+      animals — accounts cited to news &amp; public records, not veterinary findings. Farmland adjacency is
+      measured from satellite land cover. OpenStreetMap misses many rural sites: absence is not evidence of absence.`
+    :`<b>Data caveat:</b> the Animal Welfare Act exempts mice, rats &amp; birds
+      (~95% of lab animals) — rodent-only labs appear here only when found via NIH/OLAW/public
+      records. Absence from this map is not evidence of absence.`;
+  $('aboutlink').onclick=openAbout;
+}
+function setSortOptions(){
+  $('sortsel').innerHTML=mode==='dc'
+    ?`<option value="harm">Sort: reports first</option><option value="crop">Sort: cropland share</option>
+      <option value="name">Sort: name</option><option value="dist">Sort: distance</option>`
+    :`<option value="name">Sort: name</option><option value="viol">Sort: violations</option>
+      <option value="fund">Sort: federal funding</option><option value="dist">Sort: distance</option>`;
+  $('sortsel').value=mode==='dc'?DF.sort:F.sort;
+}
+function setMode(m){
+  if(m===mode||(m==='dc'&&!DC.length)) return;
+  if($('detail').classList.contains('open')) closeDetail(false);
+  if(mode==='dc') DF.q=$('q').value.trim(); else F.q=$('q').value.trim();
+  mode=m;
+  document.querySelectorAll('.modetab').forEach(b=>{const on=b.dataset.mode===m;
+    b.classList.toggle('on',on); b.setAttribute('aria-selected',on?'true':'false');});
+  $('labctl').style.display=m==='labs'?'':'none';
+  $('dcctl').style.display=m==='dc'?'':'none';
+  $('q').value=m==='dc'?DF.q:F.q;
+  $('q').placeholder=m==='dc'?'Filter by name / operator / county…':'Filter by name / operator / city…';
+  $('brandsub').textContent=m==='dc'?'Data centers beside U.S. farmland':'U.S. Animal Research Facility Registry';
+  if(m==='dc'){
+    for(const id in markers) if(map.hasLayer(markers[id])) map.removeLayer(markers[id]);
+    map.attributionControl.addAttribution(DC_ATTR);
+  }else{
+    for(const id in dcMarkers) if(map.hasLayer(dcMarkers[id])) map.removeLayer(dcMarkers[id]);
+    clearRings();
+    map.attributionControl.removeAttribution(DC_ATTR);
+  }
+  setSortOptions(); renderStats(); renderLegend(); renderChrome();
+  try{history.replaceState(null,'',m==='dc'?'#layer=dc':location.pathname+location.search);}catch(e){}
+  render();
+}
+function setBase(b){
+  document.querySelectorAll('#basetog button').forEach(x=>x.classList.toggle('on',x.dataset.b===b));
+  if(b==='sat'){
+    if(!sat) sat=L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}',
+      {maxNativeZoom:16,maxZoom:19,attribution:'Imagery: <a href="https://www.usgs.gov/programs/national-geospatial-program/national-map" target="_blank" rel="noopener noreferrer">USGS The National Map</a>'});
+    if(map.hasLayer(tiles)) map.removeLayer(tiles);
+    if(!map.hasLayer(sat)) sat.addTo(map);
+  }else{
+    if(sat&&map.hasLayer(sat)) map.removeLayer(sat);
+    if(!map.hasLayer(tiles)) tiles.addTo(map);
+  }
+}
+function openAbout(e){
+  if(e&&e.preventDefault) e.preventDefault();
+  $('mtitle').textContent=mode==='dc'?'About the data centers × farmland layer':'About this dataset';
+  $('mbody').innerHTML=mode==='dc'?dcMethodologyHTML():methodologyHTML();
+  $('modalback').classList.add('open');
+  const ms=$('mswitch');
+  if(ms) ms.onclick=ev=>{ev.preventDefault();$('modalback').classList.remove('open');setMode(mode==='dc'?'labs':'dc');openAbout();};
+}
+function initDC(){
+  const D=window.FFDC;
+  if(!D||!D.sites||!D.sites.length){document.querySelector('.modetab[data-mode="dc"]').disabled=true;return;}
+  initDiamond();
+  DC=D.sites;
+  for(const r of DC){
+    r._d=null;
+    r._hay=[r.name,r.operator,r.op,r.county,r.city,r.st,(r.names||[]).join(' '),(r.animals||[]).join(' ')]
+      .filter(Boolean).join(' ').toLowerCase();
+  }
+  DC.sort((a,b)=>TIER_ORDER[b.tier]-TIER_ORDER[a.tier]); // draw order: reported-harm sites last = on top
+  buildDCMarkers();
+  const farm=DC.filter(r=>r.tier!=='none');
+  const sc={}; for(const r of DC) sc[r.st]=sc[r.st]||0; for(const r of farm) sc[r.st]++;
+  $('dstate').innerHTML='<option value="">All states</option>'+
+    Object.keys(sc).sort().map(s=>`<option value="${esc(s)}">${esc(s)} (${sc[s]})</option>`).join('');
+  const oc={}; for(const r of farm) if(r.op) oc[r.op]=(oc[r.op]||0)+1;
+  $('dop').innerHTML='<option value="">All operators</option>'+Object.keys(oc).sort((a,b)=>oc[b]-oc[a]||a.localeCompare(b))
+    .map(o=>`<option value="${esc(o)}">${esc(o)} (${oc[o]})</option>`).join('');
+  const hc={}; for(const r of DC) for(const t of new Set((r.harms||[]).map(h=>h.t))) hc[t]=(hc[t]||0)+1;
+  $('dharm').innerHTML='<option value="">Any reported harm</option>'+Object.keys(HARM).filter(k=>hc[k])
+    .map(k=>`<option value="${k}">${HARM[k]} (${hc[k]})</option>`).join('');
+  $('tabn-dc').textContent=`${DC.filter(r=>r.adj).length} beside farmland${D.counts&&D.counts.harm?` · ${D.counts.harm} w/ reports`:''}`;
+  $('dview').onchange=e=>{DF.view=e.target.value;render();};
+  $('dstate').onchange=e=>{DF.st=e.target.value;render();
+    if(DF.st){const rs=DC.filter(dcMatches);
+      if(rs.length) map.fitBounds(L.latLngBounds(rs.map(r=>[r.lat,r.lon])),{padding:[40,40],maxZoom:11});}};
+  $('dop').onchange=e=>{DF.op=e.target.value;render();};
+  $('dharm').onchange=e=>{DF.harm=e.target.value;render();};
+  $('dclear').onclick=()=>{
+    Object.assign(DF,{q:'',view:'farm',st:'',op:'',harm:'',sort:origin?'dist':'harm'});
+    $('q').value='';$('dview').value='farm';$('dstate').value='';$('dop').value='';$('dharm').value='';
+    $('sortsel').value=DF.sort;render();};
+  $('dbody').addEventListener('click',e=>{const a=e.target.closest('.tosat');if(a){e.preventDefault();setBase('sat');}});
 }
 
 /* ---------------- boot ---------------- */
@@ -686,16 +1233,9 @@ function init(){
   tiles=L.tileLayer(tileURL(),{attribution:'© OpenStreetMap · © CARTO · data: USDA APHIS, NIH RePORTER',
     subdomains:'abcd',maxZoom:19}).addTo(map);
   buildMarkers();
-
-  // stats
-  const fund=ROWS.reduce((s,r)=>s+Math.max(r.fund,r.nih),0);
-  const viol=ROWS.filter(r=>r.nviol).length;
-  const states=new Set(ROWS.map(r=>r.st)).size;
-  $('stats').innerHTML=
-    `<div class="stat"><b>${ROWS.length.toLocaleString()}</b><span>facilities</span></div>
-     <div class="stat"><b>${states}</b><span>states</span></div>
-     <div class="stat"><b>${viol}</b><span>w/ violations</span></div>
-     <div class="stat"><b>${usd(fund)}</b><span>federal $</span></div>`;
+  initDC();
+  $('tabn-labs').textContent=`${ROWS.length.toLocaleString()} facilities`;
+  renderStats();
 
   // filter options
   const tcount={};
@@ -711,19 +1251,16 @@ function init(){
   $('fspecies').innerHTML='<option value="">Any species</option>'+
     Object.keys(SPECIES_GROUPS).filter(k=>gcount[k]).map(k=>`<option value="${k}">${SPECIES_GROUPS[k].label} (${gcount[k]})</option>`).join('');
 
-  // legend
-  $('legend').innerHTML=`<div class="lhead" id="lhead"><span>Legend</span><span>▾</span></div>
-    <div class="lbody">${Object.keys(TYPES).filter(k=>tcount[k]).map(k=>
-      `<div class="lrow"><span class="dot" style="background:${TYPES[k].color}"></span>${TYPES[k].label}</div>`).join('')}
-      <div class="lrow" style="margin-top:4px"><span class="dot" style="background:transparent;border:2px solid #f05252"></span>has AWA violations</div>
-      <div class="lrow"><span class="dot" style="width:12px;height:12px;background:var(--muted2)"></span>larger = more federal $</div></div>`;
-  $('lhead').onclick=()=>$('legend').classList.toggle('min');
+  // legend, footnote, map note, sort options (all layer-aware)
+  renderLegend(); renderChrome(); setSortOptions();
 
   // events
+  document.querySelectorAll('.modetab').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+  document.querySelectorAll('#basetog button').forEach(b=>b.onclick=()=>setBase(b.dataset.b));
   $('go').onclick=screen;
   $('addr').addEventListener('keydown',e=>{if(e.key==='Enter')screen();});
   $('radius').onchange=()=>{if(origin){drawOrigin();render();}};
-  $('q').addEventListener('input',()=>{F.q=$('q').value.trim();render();});
+  $('q').addEventListener('input',()=>{const v=$('q').value.trim(); if(mode==='dc') DF.q=v; else F.q=v; render();});
   $('ftype').onchange=e=>{F.type=e.target.value;render();};
   $('fstate').onchange=e=>{F.st=e.target.value;render();
     if(F.st){const rs=ROWS.filter(r=>r.st===F.st);
@@ -737,12 +1274,10 @@ function init(){
     $('q').value='';$('ftype').value='';$('fstate').value='';$('fspecies').value='';$('fclass').value='';
     document.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));
     $('sortsel').value=F.sort;render();};
-  $('sortsel').onchange=e=>{F.sort=e.target.value;render();};
-  $('dback').onclick=closeDetail;
+  $('sortsel').onchange=e=>{if(mode==='dc') DF.sort=e.target.value; else F.sort=e.target.value; render();};
+  $('dback').onclick=()=>closeDetail();
   $('themebtn').onclick=()=>setTheme(theme==='dark'?'light':'dark');
-  const openAbout=e=>{e&&e.preventDefault();$('mbody').innerHTML=methodologyHTML();$('modalback').classList.add('open');};
   $('aboutbtn').onclick=openAbout;
-  $('aboutlink').onclick=openAbout;
   $('mclose').onclick=()=>$('modalback').classList.remove('open');
   $('modalback').onclick=e=>{if(e.target.id==='modalback')$('modalback').classList.remove('open');};
   document.addEventListener('keydown',e=>{
@@ -750,9 +1285,13 @@ function init(){
 
   render();
 
-  // permalink restore
-  const mfa=location.hash.match(/#f=([^&]+)/);
-  if(mfa){const id=decodeURIComponent(mfa[1]);
+  // permalink restore: #f=<lab id> · #dc=<data-center id> · #layer=dc
+  const hsh=location.hash;
+  const mdc=hsh.match(/#dc=([^&]+)/), mfa=hsh.match(/#f=([^&]+)/);
+  if(DC.length&&(mdc||/#layer=dc/.test(hsh))){
+    setMode('dc');
+    if(mdc){const id=decodeURIComponent(mdc[1]); if(DC.some(r=>r.id===id)) openDC(id,true);}
+  }else if(mfa){const id=decodeURIComponent(mfa[1]);
     if(ROWS.some(r=>r.id===id)){openDetail(id,true);}}
 }
 
