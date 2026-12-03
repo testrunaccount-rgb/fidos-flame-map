@@ -490,6 +490,7 @@ function buildMarkers(){ // `canvas` is created in init(), before the map
 }
 function refreshMap(rows){
   const want=new Set(rows.map(r=>r.id));
+  if(selId) want.add(selId); // an open report keeps its marker, even when the filters hide it (a permalink can open it)
   for(const r of ROWS){
     const m=markers[r.id], on=map.hasLayer(m);
     if(want.has(r.id)&&!on) m.addTo(map);
@@ -597,10 +598,13 @@ function renderVerdict(){
 function kv(k,v){return v?`<div class="k">${k}</div><div class="v">${v}</div>`:'';}
 function openDetail(id,fly){
   const r=ROWS.find(x=>x.id===id); if(!r) return;
-  if(selId&&markers[selId]) markers[selId].setStyle(markerStyle(ROWS.find(x=>x.id===selId),false));
+  if(selId&&markers[selId]){const p=ROWS.find(x=>x.id===selId);
+    markers[selId].setStyle(markerStyle(p,false));
+    if(!rowMatches(p)) map.removeLayer(markers[selId]);} // it was drawn only while its report was open
   selId=id;
   const m=markers[id];
-  if(m){m.setStyle(markerStyle(r,true)); m.bringToFront&&m.bringToFront();
+  if(m){if(!map.hasLayer(m)) m.addTo(map); // a permalink can open a lab the filters hide
+    m.setStyle(markerStyle(r,true)); m.bringToFront&&m.bringToFront();
     if(fly) map.flyTo([r.lat,r.lon],Math.max(map.getZoom(),11),{duration:.6});}
   try{history.replaceState(null,'','#f='+encodeURIComponent(id));}catch(e){}
   const t=TYPES[r._t]||TYPES.other;
