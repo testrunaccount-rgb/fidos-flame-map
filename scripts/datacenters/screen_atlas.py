@@ -7,9 +7,9 @@ Sites: atlas features (points, buildings, campuses) whose footprints lie within 
 other are merged into one site, chaining through neighbours; a multi-part campus is one feature, so all
 of it, and everything near any of its parts, is one site. A point has no mapped outline, so it gets a nominal 60 m-radius
 footprint. fp_kind says what a site's footprint is made of: "mapped" (outlines only), "mixed"
-(outlines plus nominal circles for points) or "point" (nominal circles only). Where a part of a site's
-footprint lies more than ~100 m from all its other parts, "parts" lists the centre of every part, so the
-map can measure an address's distance to the nearest one rather than to a centre between them.
+(outlines plus nominal circles for points) or "point" (nominal circles only). Where a site's footprint
+lies in groups of parts more than ~100 m apart, "parts" lists the centre of every part, so the map can also
+measure an address's distance to the nearest one, not only to a centre between them.
 
 usage: python scripts/datacenters/screen_atlas.py path/to/im3_open_source_data_center_atlas_v2026.02.09.gpkg
 """
@@ -57,9 +57,11 @@ for sid, grp in atlas.groupby("site"):
     camp = grp[grp.layer == "campus"]
     name = pick(camp.name) or pick(grp.name)
     c = foot_ll.centroid
-    # a part lying more than 2 x JOIN_M from all the others (only a campus mapped in pieces far apart)
-    pa = list(getattr(foot_alb, "geoms", [foot_alb]))
-    far = len(pa) > 1 and any(min(p.distance(q) for q in pa if q is not p) > 2 * JOIN_M for p in pa)
+    # parts in groups more than 2 x JOIN_M apart, grouped as sites are (only a campus mapped in pieces far apart)
+    pa = gpd.GeoSeries(list(getattr(foot_alb, "geoms", [foot_alb])))
+    a, b = pa.sindex.query(pa, predicate="dwithin", distance=2 * JOIN_M)
+    far = connected_components(coo_matrix((np.ones(len(a)), (a, b)), shape=(len(pa), len(pa))),
+                               directed=False)[0] > 1
     sites.append({
         "sid": int(sid), "name": name, "operator": pick(grp.operator),
         "st": pick(grp.state_abb), "county": pick(grp.county),

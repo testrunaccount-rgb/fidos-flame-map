@@ -146,6 +146,10 @@ def miles(a, b, c, d):
     x = math.sin((c - a) * r / 2) ** 2 + math.cos(a * r) * math.cos(c * r) * math.sin((d - b) * r / 2) ** 2
     return 3958.8 * 2 * math.atan2(math.sqrt(x), math.sqrt(1 - x))
 
+def site_mi(rep, s):  # as the map measures: to the site's centre or its nearest part, whichever is nearer
+    return min([miles(rep["lat"], rep["lon"], s["lat"], s["lon"])] +
+               [miles(rep["lat"], rep["lon"], q[0], q[1]) for q in s.get("parts", [])])
+
 screen = json.load(open(SCREEN, encoding="utf-8"))
 sites = []
 for s in screen["sites"]:
@@ -158,7 +162,8 @@ for s in screen["sites"]:
     sites.append({
         "id": f"osm-{ids[0]}", "name": name, "operator": s["operator"], "st": s["st"],
         "county": s["county"], "lat": s["lat"], "lon": s["lon"], "nb": s["n_buildings"],
-        # centre of each part of a site whose parts lie far apart: the map measures to the nearest
+        # centre of each part of a site whose parts lie far apart: the map measures to the nearest of
+        # these and the centre
         **({"parts": s["parts"]} if s.get("parts") else {}),
         "names": s["names"], "lc": {k: lc.get(k) for k in ("q", "mi", "crop_m", "grass_m")},
         "acres": lc.get("fp_acres"), "adj": adjacency(lc), "atlas": True,
@@ -185,10 +190,10 @@ if any(r.get("loc_prec") != "area" and not r.get("atlas_match") for r in reports
     from pyproj import Transformer
 for rep in reports["sites"]:
     if rep.get("atlas_match"):  # report is about an atlas site: attach to it
-        near = [s for s in atlas_sites if miles(rep["lat"], rep["lon"], s["lat"], s["lon"]) < 0.35]
+        near = [s for s in atlas_sites if site_mi(rep, s) < 0.35]
         if not near:
             sys.exit(f"{rep['id']}: atlas_match set but no atlas site within 0.35 mi")
-        tgt = min(near, key=lambda s: miles(rep["lat"], rep["lon"], s["lat"], s["lon"]))
+        tgt = min(near, key=lambda s: site_mi(rep, s))
         if id(tgt) in claimed:
             sys.exit(f"{rep['id']}: the nearest atlas site already carries {claimed[id(tgt)]}; "
                      "merge the two reports into one record")

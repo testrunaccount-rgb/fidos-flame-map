@@ -702,10 +702,14 @@ async function screen(){
     if(!d.length){alert('Address not found — try adding city and state.');return;}
     origin={lat:+d[0].lat,lon:+d[0].lon,label:d[0].display_name.split(',').slice(0,3).join(',')};
     for(const row of ROWS) row._d=miles(origin.lat,origin.lon,row.lat,row.lon);
-    // a site in parts far apart (a campus mapped in pieces) is as near as its nearest part
-    for(const row of DC) row._d=Math.min(miles(origin.lat,origin.lon,row.lat,row.lon),
-      ...(Array.isArray(row.parts)?row.parts:[]).filter(q=>Array.isArray(q)&&Number.isFinite(q[0])&&Number.isFinite(q[1]))
-        .map(q=>miles(origin.lat,origin.lon,q[0],q[1])));
+    // a site in parts far apart (a campus mapped in pieces) is as near as its centre or its nearest part, whichever
+    // is nearer; while an address is screened its diamond is drawn at that point, so a site in range is inside the ring
+    for(const row of DC){
+      let at=[row.lat,row.lon]; row._d=miles(origin.lat,origin.lon,row.lat,row.lon);
+      for(const q of (Array.isArray(row.parts)?row.parts:[]).filter(q=>Array.isArray(q)&&Number.isFinite(q[0])&&Number.isFinite(q[1]))){
+        const d=miles(origin.lat,origin.lon,q[0],q[1]); if(d<row._d){row._d=d;at=q;}}
+      if(row.parts&&dcMarkers[row.id]) dcMarkers[row.id].setLatLng(at);
+    }
     F.sort='dist'; DF.sort='dist'; $('sortsel').value='dist';
     drawOrigin();
     render();
@@ -724,7 +728,7 @@ function drawOrigin(){
 function clearScreen(){
   origin=null;
   for(const r of ROWS) r._d=null;
-  for(const r of DC) r._d=null;
+  for(const r of DC){r._d=null; if(r.parts&&dcMarkers[r.id]) dcMarkers[r.id].setLatLng([r.lat,r.lon]);}
   if(pin){map.removeLayer(pin);pin=null;} if(ring){map.removeLayer(ring);ring=null;}
   $('addr').value=''; F.sort='name'; DF.sort='harm'; $('sortsel').value=mode==='dc'?DF.sort:F.sort;
   render();
@@ -827,8 +831,8 @@ const DC_ATTR='sites: PNNL IM3 / <a href="https://www.openstreetmap.org/copyrigh
 const pct1=x=>`${(+x||0).toFixed(1).replace(/\.0$/,'')}%`; // one decimal: never rounds a share up to a threshold
 const fmtMi=d=>d<10?d.toFixed(1):String(Math.round(d));
 const cropQ=r=>((r.lc&&r.lc.q)||{}).crop||0;
-/* Screening distance. A site is measured from its centre, or from the nearest centre of its parts where they
-   lie far apart. A report with an approximate location is an area, not a point: it is in range when
+/* Screening distance. A site is measured from its centre or, where its parts lie far apart, from its nearest
+   part centre if that is nearer. A report with an approximate location is an area, not a point: it is in range when
    any part of that area is, and the distance shown (≈) is to the edge of that area. */
 const dcApprox=r=>r.loc_prec==='area';
 const dcReach=r=>Math.max(0,r._d-(dcApprox(r)?(r.loc_r||0)/1609.34:0)); // miles to the site, or to the edge of its area
