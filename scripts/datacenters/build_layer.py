@@ -158,6 +158,8 @@ for s in screen["sites"]:
     sites.append({
         "id": f"osm-{ids[0]}", "name": name, "operator": s["operator"], "st": s["st"],
         "county": s["county"], "lat": s["lat"], "lon": s["lon"], "nb": s["n_buildings"],
+        # centre of each part of a site whose parts lie far apart: the map measures to the nearest
+        **({"parts": s["parts"]} if s.get("parts") else {}),
         "names": s["names"], "lc": {k: lc.get(k) for k in ("q", "mi", "crop_m", "grass_m")},
         "acres": lc.get("fp_acres"), "adj": adjacency(lc), "atlas": True,
         # "mapped" outlines only / "mixed" outlines plus a nominal 60 m circle per atlas point /
@@ -219,7 +221,7 @@ for s in sites:
     s["op"] = norm_op(s.get("operator"))
 
 order = {"harm": 0, "crop": 1, "grass": 2, "none": 3}
-sites.sort(key=lambda s: (order[s["tier"]], s["st"], s["name"]))
+sites.sort(key=lambda s: (order[s["tier"]], s["st"], s["name"], s["id"]))  # ids are unique: a fixed order
 cnt = collections.Counter(s["tier"] for s in sites)
 out = {"generated": datetime.date.today().isoformat(), "rule": RULE,
        "atlas": "IM3 Open Source Data Center Atlas v2026.02.09 (PNNL; OpenStreetMap-derived, ODbL)",

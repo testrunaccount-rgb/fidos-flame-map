@@ -20469,6 +20469,16 @@
 "county": "Polk County",
 "lat": 41.51597,
 "lon": -93.71183,
+"parts": [
+[
+41.51478,
+-93.7197
+],
+[
+41.51701,
+-93.70492
+]
+],
 "n_features": 13,
 "n_buildings": 12,
 "fp_kind": "mapped",
@@ -30201,6 +30211,16 @@
 "county": "Caldwell County",
 "lat": 35.89474,
 "lon": -81.54651,
+"parts": [
+[
+35.89293,
+-81.54617
+],
+[
+35.89841,
+-81.54722
+]
+],
 "n_features": 1,
 "n_buildings": 0,
 "fp_kind": "mapped",

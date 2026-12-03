@@ -7,7 +7,9 @@ Sites: atlas features (points, buildings, campuses) whose footprints lie within 
 other are merged into one site, chaining through neighbours; a multi-part campus is one feature, so all
 of it, and everything near any of its parts, is one site. A point has no mapped outline, so it gets a nominal 60 m-radius
 footprint. fp_kind says what a site's footprint is made of: "mapped" (outlines only), "mixed"
-(outlines plus nominal circles for points) or "point" (nominal circles only).
+(outlines plus nominal circles for points) or "point" (nominal circles only). Where a part of a site's
+footprint lies more than ~100 m from all its other parts, "parts" lists the centre of every part, so the
+map can measure an address's distance to the nearest one rather than to a centre between them.
 
 usage: python scripts/datacenters/screen_atlas.py path/to/im3_open_source_data_center_atlas_v2026.02.09.gpkg
 """
@@ -29,6 +31,11 @@ for lyr in ("point", "building", "campus"):
     g = gpd.read_file(GPKG, layer=lyr); g["layer"] = lyr; parts.append(g)
 atlas = gpd.GeoDataFrame(pd.concat(parts, ignore_index=True), crs=parts[0].crs)
 atlas = atlas.drop_duplicates(subset=["layer", "id"]).reset_index(drop=True)  # county-straddling dupes
+bad = atlas.geometry.isna() | atlas.geometry.is_empty
+if bad.any():  # a feature with no geometry can be neither placed nor measured
+    print(f"skipping {int(bad.sum())} atlas feature(s) with no geometry: {sorted(atlas.id[bad].astype(str))}",
+          file=sys.stderr)
+    atlas = atlas[~bad].reset_index(drop=True)
 
 alb = atlas.to_crs(5070)
 fp = alb.geometry.where(alb.geom_type != "Point", alb.geometry.buffer(60))
@@ -50,10 +57,14 @@ for sid, grp in atlas.groupby("site"):
     camp = grp[grp.layer == "campus"]
     name = pick(camp.name) or pick(grp.name)
     c = foot_ll.centroid
+    # a part lying more than 2 x JOIN_M from all the others (only a campus mapped in pieces far apart)
+    pa = list(getattr(foot_alb, "geoms", [foot_alb]))
+    far = len(pa) > 1 and any(min(p.distance(q) for q in pa if q is not p) > 2 * JOIN_M for p in pa)
     sites.append({
         "sid": int(sid), "name": name, "operator": pick(grp.operator),
         "st": pick(grp.state_abb), "county": pick(grp.county),
         "lat": round(c.y, 5), "lon": round(c.x, 5),
+        **({"parts": [[round(q.centroid.y, 5), round(q.centroid.x, 5)] for q in foot_ll.geoms]} if far else {}),
         "n_features": int(len(grp)), "n_buildings": int((grp.layer == "building").sum()),
         # what the footprint is made of: outlines only, outlines plus point circles, or point circles only
         "fp_kind": (lambda pt: "point" if pt.all() else "mixed" if pt.any() else "mapped")(
