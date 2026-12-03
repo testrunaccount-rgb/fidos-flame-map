@@ -1378,7 +1378,14 @@ function init(){
 
   render();
 
-  // permalink restore: #f=<lab id> · #dc=<data-center id> · #layer=dc
+  restoreFromHash();
+  // A permalink pasted into an open tab, or an in-page link to one, changes only the hash. The page's own hash
+  // writes go through history.replaceState, which fires no hashchange, so this cannot loop.
+  window.addEventListener('hashchange',restoreFromHash);
+}
+
+/* permalink restore: #f=<lab id> · #dc=<data-center id> · #layer=dc — at boot and on every hashchange */
+function restoreFromHash(){
   const hsh=location.hash;
   const mdc=hsh.match(/#dc=([^&]+)/), mfa=hsh.match(/#f=([^&]+)/);
   const dec=s=>{try{return decodeURIComponent(s);}catch(e){return null;}}; // a mangled link opens the map, no error
@@ -1386,7 +1393,8 @@ function init(){
     setMode('dc');
     if(mdc){const id=dec(mdc[1]); if(id&&DC.some(r=>r.id===id)) openDC(id,true);}
   }else if(mfa){const id=dec(mfa[1]);
-    if(id&&ROWS.some(r=>r.id===id)){openDetail(id,true);}}
+    // setMode: an open tab may be showing the data-center layer (a no-op at boot, which starts on labs)
+    if(id&&ROWS.some(r=>r.id===id)){setMode('labs'); openDetail(id,true);}}
 }
 
 /* Boot at the very end, after every declaration is initialized (TDZ lesson). */
